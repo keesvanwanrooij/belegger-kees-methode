@@ -1,8 +1,8 @@
 # AI-prompts voor aandelenonderzoek
 
-De [promptbibliotheek](prompts-library.md) bevat alle prompts op één pagina, per stap van mijn [analyseproces](../../03-Analyseproces/README.md): van de top 50 bij het screenen en de fasen van de snelle analyse tot de outline van een onderzoeksrapport. Ze zijn kort en zeggen wat er moet gebeuren. Elke prompt levert één bestand op met vaste koppen, en ze horen bij een vaste projectinstructie die op dezelfde pagina staat.
+De [promptbibliotheek](prompts-library.md) bevat alle prompts op één pagina, per stap van mijn [analyseproces](../../03-Analyseproces/README.md): van de top 50 bij het screenen en de fasen van de snelle analyse tot de outline van een onderzoeksrapport. Elke prompt is een gewone vraag met een paar punten en de kop waarmee het antwoord begint. Ze horen bij één projectinstructie die op dezelfde pagina staat, en ze werken in een chatbot en in een AI coding agent zoals Claude Code.
 
-Vul bedrijf, ticker en de gevraagde invoer in en gebruik de prompt in een gesprek waarin de vaste regels als projectinstructie staan. Beoordeel eerst of je privégegevens en volledige beschermde rapporten mag delen.
+Vul bedrijf, ticker en de gevraagde invoer in en gebruik de prompt in een gesprek waarin de projectinstructie staat. Beoordeel eerst of je privégegevens en volledige beschermde rapporten mag delen.
 
 AI zoekt, ordent, rekent na en denkt tegen. De zes cijfers die een waardering dragen controleer ik altijd zelf bij de bron, en het oordeel is van mij. Hoe ik dat verantwoord staat in [hoofdstuk 10](../../02-Manifesto/10-AI-Werkwijze.md) en in de [redactionele werkwijze](../../01-Docs/01-Redactionele-Werkwijze.md). De prompts zijn werkversies; ik verbeter ze na elk gebruik.
 
@@ -14,4 +14,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
