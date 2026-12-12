@@ -12,7 +12,7 @@ Ik werk met twee fasen waarin ik gegevens verzamel en het bedrijf leer kennen, e
 |---|---|---|
 | 0. Datasnapshot | Identiteit, koersdatum, beurs, valuta, handelbaarheid en kerncijfers | Check 1 |
 | 1. Lezen en overtypen | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening en een eerste omgekeerde DCF | Check 8 |
-| 2. Business snap | Verdienmodel, balans en winstgevendheid | Checks 3, 6 en 7 |
+| 2. Business model | Verdienmodel, balans en winstgevendheid | Checks 3, 6 en 7 |
 | 3. Markt en groeiruimte | Groeidragers, omzetplafond en operationele hefboom | Checks 2 en 4 |
 | 4. Waardering | Verhouding tussen prijs en verwachtingen | Checks 5 en 10 |
 | 5. Prijs-kwaliteitmatrix | Risico, kwaliteit, prijs en vergelijking met andere kansen | Check 9 en vragen 11 tot en met 14 |
@@ -48,7 +48,7 @@ Tijdens het lezen typ ik de prestatieparameters over in Excel. Dat zijn de maats
 
 Met die cijfers reken ik een eerste forecast en een eerste omgekeerde DCF: welke groei van de vrije kasstroom vraagt de koers? Dit is de grootste fase van de snelle analyse, want alles wat daarna komt bouwt op deze kennis. Snap ik de cijfers na het overtypen nog steeds niet, dan is dat zelf een reden om te stoppen.
 
-### Fase 2: business snap
+### Fase 2: business model
 
 Ik probeer het verdienmodel in gewone taal te beschrijven. Welke klant betaalt waarvoor? Welke kosten zijn daarvoor nodig? Waar komt de winst vandaan en wat kan de continuïteit bedreigen?
 

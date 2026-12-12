@@ -24,13 +24,13 @@ Ik werk met één Excel-werkboek en één Word-document.
 
 Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aantal hotels of winkels, dan zet ik die op een extra tabblad.
 
-**Word: `Snelle-Analyse.docx`.** Hierin schrijf ik mijn oordeel per onderwerp: incheck, datasnapshot, business snap, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, management, checks, pre-mortem en keuze. De hoofdstukken hebben geen nummers.
+**Word: `Snelle-Analyse.docx`.** Hierin schrijf ik mijn oordeel per onderwerp: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, management, checks, pre-mortem en keuze. De hoofdstukken hebben geen nummers.
 
 | Fase | Waar | Wat ik onderzoek | Checks |
 | --- | --- | --- | --- |
 | 0. Datasnapshot | main, Word | Identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
 | 1. Lezen en overtypen | financials, notes | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom en een eerste omgekeerde DCF | 8 |
-| 2. Business snap | Word | Verdienmodel in gewone taal, balans en financiering, winstgevendheid | 3, 6, 7 |
+| 2. Business model | Word | Verdienmodel in gewone taal, balans en financiering, winstgevendheid | 3, 6, 7 |
 | 3. Markt en groeiruimte | Word, eventueel een extra tabblad | Groeidragers, plafond, operationele hefboom, concurrentie | 2, 4 |
 | 4. Waardering | financials, Word | De forecast bijstellen, de omgekeerde DCF opnieuw, P/E zonder eenmalige posten, PEG en EV/FCF van sectorgenoten | 5, 10 |
 | 5. Prijs-kwaliteitmatrix | Word | De bear case van de markt, scores voor prijs en kwaliteit, vergelijking met andere kansen | 9, en vragen 11 tot en met 14 |
@@ -49,7 +49,7 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
    - **Een eerste omgekeerde DCF.** Ik reken terug welke groei van de aangepaste vrije kasstroom de koers inprijst, met de [korte route](../02-Manifesto/06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom). Die groei leg ik naast mijn eerste forecast.
 
    Sluiten de cijfers niet aan of snap ik ze na het overtypen nog niet, dan is dat check 8 en kan ik hier al stoppen.
-3. **Fase 2, business snap.** Ik beschrijf in drie tot vijf zinnen wie betaalt, waarvoor en waarom die terugkomt. Na fase 1 lukt dat meestal snel. Lukt het niet, dan is dat een uitkomst. Daarna kijk ik naar de balans: schuld, rente, looptijden, cash en of het bedrijf twee slechte jaren kan financieren.
+3. **Fase 2, business model.** Ik beschrijf in drie tot vijf zinnen wie betaalt, waarvoor en waarom die terugkomt. Na fase 1 lukt dat meestal snel. Lukt het niet, dan is dat een uitkomst. Daarna kijk ik naar de balans: schuld, rente, looptijden, cash en of het bedrijf twee slechte jaren kan financieren.
 4. **Fase 3, markt en groeiruimte.** Ik zoek per prestatieparameter de grens. Hoeveel vestigingen passen er in de markt, en welk marktaandeel is daarvoor nodig? Drie tot vijf keer de omzet in tien jaar is de vraag die ik stel. Het plafond gebruik ik daarna om mijn forecast te toetsen.
 5. **Fase 4, waardering.** Ik stel de forecast bij met wat fase 2 en 3 hebben opgeleverd en reken de omgekeerde DCF opnieuw. Daarnaast leg ik de P/E en de verwachte winstgroei naast elkaar. Rente-inkomsten of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken, dus ik reken de P/E ook zonder die posten. De EV/FCF uit mijn eindwaarde leg ik naast die van sectorgenoten. Mijn forecast geeft één modelwaarde per aandeel, met de aannames en de rekendatum erbij. Dat is geen koersdoel. Een bear en een bull reken ik in de snelle analyse niet, want een goede base maken is al moeilijk genoeg. Een bear en een bull worden daarna al snel willekeurig, en dan ben ik aan het gokken. Die scenario's horen bij de [uitgebreide analyse](03-Uitgebreid-Analyseren.md).
 6. **Fase 5, prijs-kwaliteitmatrix.** Ik zoek de bear case die de markt al heeft voordat ik er zelf een bedenk. Dan geef ik een score van 1 tot 10 voor kwaliteit (hoe goed is het bedrijf) en van 1 tot 10 voor prijs (hoe laag is de waardering tegenover de eigen historie en vergelijkbare bedrijven, waarbij een hoge score een lage prijs is). Een goed bedrijf kan duur zijn en een slecht bedrijf goedkoop, dus ik zoek de combinatie van twee hoge scores. De scores en de modelwaarde zet ik in mijn overzicht van de prijs-kwaliteitmatrix.

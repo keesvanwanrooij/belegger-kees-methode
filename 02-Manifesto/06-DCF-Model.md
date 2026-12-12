@@ -134,7 +134,7 @@ Mijn model heeft weinig parameters, en elke parameter heeft een herkomst. Dit is
 | Verandering aantal aandelen | Percentage per jaar, positief bij verwatering en negatief bij inkoop | De historie van het verwaterde aantal aandelen en het beleid van het bestuur |
 | Exit P/E | Eén getal voor het einde van jaar 11 | De eigen historische range van het bedrijf, sectorgenoten op dezelfde boekhoudbasis, de groei die ik in jaar 11 nog verwacht |
 | Discount rate r | Eén getal | Mijn inschatting van het risico, doorgaans 8 tot 12 procent |
-| Duurzame groei g | Eén getal, alleen voor de Gordon-controle | Rond de groei van de economie, meestal 2 tot 3 procent |
+| Duurzame groei g | Eén getal, alleen voor de Gordon-controle | Rond de groei van de economie: ik reken met 2 procent |
 
 Daarnaast zijn er hulpparameters die ik niet in de formules gebruik, maar wel opschrijf om de kasstroomconversie te onderbouwen: afschrijvingen als percentage van de omzet, investeringen als percentage van de omzet, en de verandering in werkkapitaal. Als ik zeg dat c oploopt van 0,3 naar 0,8, moet ik kunnen laten zien dat dat komt doordat de investeringen dalen naar het niveau van de afschrijvingen. Zo blijft één parameter het model sturen, terwijl de onderbouwing zichtbaar blijft.
 
@@ -295,7 +295,7 @@ Eindwaarde  = FCF_10 × (1 + g) / (r - g)
 Modelwaarde = som van FCF_t / (1 + r)^t  +  eindwaarde / (1 + r)^10
 ```
 
-Ik zoek de groei x waarbij de modelwaarde gelijk is aan de ondernemingswaarde van vandaag. De aangepaste FCF waarmee ik begin is die van het lopende jaar, geschat met de guidance van het bedrijf, of anders die van het laatste boekjaar. Daarbij is r de discount rate, doorgaans 10 procent en tussen 8 en 12 als het risico dat onderbouwt, en g de eeuwige groei van 2 tot 3 procent. Die x zet ik naast de groei die het bedrijf heeft laten zien en naast de consensus.
+Ik zoek de groei x waarbij de modelwaarde gelijk is aan de ondernemingswaarde van vandaag. De aangepaste FCF waarmee ik begin is die van het lopende jaar, geschat met de guidance van het bedrijf, of anders die van het laatste boekjaar. Daarbij is r de discount rate, doorgaans 10 procent en tussen 8 en 12 als het risico dat onderbouwt, en g de eeuwige groei van 2 procent. Die x zet ik naast de groei die het bedrijf heeft laten zien en naast de consensus.
 
 De eindwaarde bevat een multiple: (1 + g) / (r - g) is de EV/FCF die uit mijn aannames volgt. Die leg ik naast de EV/FCF van sectorgenoten als controle. Bij deze route blijft alles op het niveau van de onderneming: EV/FCF hoort bij de aangepaste FCF, en P/E hoort bij de nettowinst van het winstmodel.
 
@@ -303,11 +303,11 @@ De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van 
 
 ### Mijn base en de modelwaarde
 
-Naast de ingeprijsde groei zet ik mijn eigen verwachting. Die reken ik niet met één groeivoet, maar met de forecast in mijn werkboek: per jaar de prestatieparameters, de omzet, de kosten en de belasting. Van de operationele winst zonder rente maak ik de winst na belasting. Met een kasstroomconversie kom ik dan op de aangepaste FCF per jaar. Die verdisconteer ik met dezelfde r van 10 procent en g van 2,5 procent. De waarde per aandeel is (modelwaarde + netto cash) / verwaterde aandelen.
+Naast de ingeprijsde groei zet ik mijn eigen verwachting. Die reken ik niet met één groeivoet, maar met de forecast in mijn werkboek: per jaar de prestatieparameters, de omzet, de kosten en de belasting. Van de operationele winst zonder rente maak ik de winst na belasting. Met een kasstroomconversie kom ik dan op de aangepaste FCF per jaar. Die verdisconteer ik met dezelfde r van 10 procent en g van 2 procent. De waarde per aandeel is (modelwaarde + netto cash) / verwaterde aandelen.
 
 Dat is één scenario: mijn base. Een bear en een bull reken ik in de snelle analyse niet (besluit, 12 december 2026), want een goede base maken is al moeilijk genoeg. Een bear en een bull worden daarna al snel willekeurig, en dan ben ik aan het gokken. Bij elke keuze in de forecast zet ik de onderbouwing en bij een eigen inschatting `[aanname]`. De uitkomst is een modelwaarde met aannames en een rekendatum, geen koersdoel. Hij laat zien of de rest van het onderzoek de moeite waard is. Bij een negatieve of heel kleine aangepaste FCF reken ik geen waarde en leg ik uit waarom. Drie scenario's, de koopzone en het rendement komen pas uit het winstmodel in de uitgebreide analyse.
 
-Een fictief rekenvoorbeeld: een aangepaste FCF van 100, een koers van 40, 40 miljoen verwaterde aandelen en een netto cash van 200, alles in miljoenen behalve de koers. De ondernemingswaarde is 40 × 40 - 200 = 1.400. Bij r van 10 procent en g van 2,5 procent verklaart een groei van ongeveer 2,8 procent per jaar die waarde. De eindwaarde is dan 13,7 keer de kasstroom. Groeit de FCF in mijn forecast 8 procent per jaar, dan is de modelwaarde ongeveer 2.043. De waarde per aandeel is dan (2.043 + 200) / 40, ongeveer 56. De koers vraagt in dit voorbeeld dus veel minder groei dan mijn base. Dit voorbeeld laat alleen zien hoe de rekensom loopt.
+Een fictief rekenvoorbeeld: een aangepaste FCF van 100, een koers van 40, 40 miljoen verwaterde aandelen en een netto cash van 200, alles in miljoenen behalve de koers. De ondernemingswaarde is 40 × 40 - 200 = 1.400. Bij r van 10 procent en g van 2 procent verklaart een groei van ongeveer 3,3 procent per jaar die waarde. De eindwaarde is dan 12,75 keer de kasstroom. Groeit de FCF in mijn forecast 8 procent per jaar, dan is de modelwaarde ongeveer 1.967. De waarde per aandeel is dan (1.967 + 200) / 40, ongeveer 54. De koers vraagt in dit voorbeeld dus veel minder groei dan mijn base. Dit voorbeeld laat alleen zien hoe de rekensom loopt.
 
 ### De twee methoden uit elkaar houden
 
@@ -397,7 +397,7 @@ Correctie van 12 september 2026: dit hoofdstuk beschrijft het model nu als winst
 
 Aanvulling van 2 november 2026: de snelle analyse rekent nu met een korte omgekeerde DCF op de aangepaste vrije kasstroom, zie 6.9. Het winstmodel blijft de methode van de uitgebreide analyse.
 
-Aanpassing van 12 december 2026: de korte route rekent niet meer met bear, base en bull en een gewogen gemiddelde van 25/50/25. Er is één base uit mijn eigen forecast, en de omgekeerde DCF reken ik in fase 1 en opnieuw in fase 4.
+Aanpassing van 12 december 2026: de korte route rekent niet meer met bear, base en bull en een gewogen gemiddelde van 25/50/25. Er is één base uit mijn eigen forecast, en de omgekeerde DCF reken ik in fase 1 en opnieuw in fase 4. De eeuwige groei is 2 procent in plaats van 2 tot 3 procent, en het rekenvoorbeeld is daarop aangepast.
 
 De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en vormt geen persoonlijk beleggingsadvies. Beleggen brengt risico's met zich mee. De waarde van beleggingen kan fluctueren en je kunt je inleg verliezen. Resultaten uit het verleden bieden geen garantie voor de toekomst. Raadpleeg een erkende financieel adviseur voor advies op maat. Belegger Kees is geen geregistreerde beleggingsonderneming bij de AFM.
 

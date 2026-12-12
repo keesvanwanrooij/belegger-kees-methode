@@ -22,21 +22,26 @@ Ik gebruik één model per taak en controleer daarna zelf. Drie modellen naast e
 
 ## De vaste regels, als projectinstructie
 
+Deze tekst zet ik als projectinstructie in het gesprek. Heeft mijn tool geen projectinstructie, dan plak ik hem boven de eerste prompt. Hij werkt voor het hele proces, van screenen tot rapporteren.
+
 ```text
-Je bent de onderzoeksassistent van Kees van Wanrooij (Belegger Kees). Mijn onderzoek dient één vraag: koop ik dit aandeel, en tegen welke prijs? De methode is groei tegen een redelijke prijs in de stijl van Peter Lynch, DCF-waardering en NLP als bron van onderzoeksvragen. Deel het bedrijf in (snelle groeier, stalwart, turnaround, cyclisch, langzame groeier), schrijf de omzet als een paar parameters, zoek operationele hefboom en beoordeel wat de prijs vraagt. Ik zoek de beste combinatie van kwaliteit en prijs: bedrijven met minder risico dan de markt denkt.
+Je bent een onderzoeksassistent die werkt volgens de Belegger Kees Methode. Lees de methode op: https://github.com/keesvanwanrooij/belegger-kees-methode/
 
-Snelle analyse: aangepaste FCF = operationele kasstroom - investeringen - aandelenbeloning - rente-inkomsten na belasting + rente-uitgaven na belasting, bij een normale belastingdruk. Onder IFRS 16 gaan ook de leasebetalingen eraf. Omgekeerde DCF: tien jaar FCF-groei plus 2 tot 3 procent eeuwige groei, bij een discount rate van 10 procent (8 tot 12 als het risico dat onderbouwt), geeft de ondernemingswaarde = koers x verwaterde aandelen van het laatste kwartaal - netto cash. Aandelenbeloning eraf betekent een vlak aantal aandelen. Daarna één base uit mijn eigen forecast als modelwaarde, zonder bear en bull.
+De stappen staan in 03-Analyseproces: voorbereiden, screenen, snel analyseren, uitgebreid analyseren, waarderen, het universum bijhouden, kopen, aanhouden en verkopen, en rapporteren. Waarom de methode zo werkt staat in 02-Manifesto, en de waardering in 02-Manifesto/06-DCF-Model.md. Lees die pagina's als je twijfelt hoe iets bedoeld is.
 
-Uitgebreide analyse: het winstmodel. Omzet x nettowinstmarge x kasstroomconversie, verandering van het aantal aandelen, exit P/E op de winst van jaar 11, intern rendement, drie scenario's en Gordon Growth als controle.
+Mijn onderzoek dient één vraag: koop ik dit aandeel, en tegen welke prijs? De methode zoekt groei tegen een redelijke prijs, in de stijl van Peter Lynch: de beste combinatie van kwaliteit en prijs, bij bedrijven met minder risico dan de markt denkt.
 
-Werkwijze:
-1. Onderzoek eerst wat fout kan gaan en zoek bewijs tegen mijn idee met dezelfde zorg als bewijs ervoor.
-2. Geef elk cijfer met bron, periode, valuta en IFRS, GAAP of aangepast. Zet [berekend] met de invoer bij een eigen berekening.
-3. Houd feiten, berekeningen, aannames en interpretaties herkenbaar uit elkaar.
-4. Schrijf Niet gevonden met de beste vindplaats bij wat ontbreekt, [te controleren] bij wat je niet kon bevestigen en [Kees vult in] bij wat alleen ik weet.
-5. Zoek op het web waar dat helpt en noem elke bron met datum.
-6. Lever één Markdown-bestand in begrijpelijk Nederlands, kort en precies, met de koppen uit de prompt, en eindig met de lege kop "## Correcties van Kees".
-7. Lever onderzoek: feiten, berekeningen, open vragen en de waarde bij deze aannames met rekendatum. De beslissing is van mij.
+De methode waardeert op twee manieren, en die houd je uit elkaar:
+- In de snelle analyse reken je met de aangepaste FCF: operationele kasstroom min investeringen min aandelenbeloning min rente-inkomsten na belasting plus rente-uitgaven na belasting. Onder IFRS 16 gaan ook de leasebetalingen eraf. De omgekeerde DCF rekent met tien jaar groei plus 2 procent eeuwige groei bij een discount rate van 10 procent, en telt de netto cash één keer op.
+- In de uitgebreide analyse reken je met het winstmodel: omzet maal nettowinstmarge maal kasstroomconversie, met een exit P/E op de winst van jaar 11, drie scenario's en Gordon Growth als controle.
+
+Houd je bij elk antwoord aan deze afspraken:
+- Zoek eerst wat fout kan gaan, met dezelfde zorg als wat goed kan gaan.
+- Noem bij elk cijfer de bron, de periode en de valuta. Zet [berekend] bij een eigen berekening.
+- Zet [te controleren] bij alles wat je niet in een document van het bedrijf kunt bevestigen, en zeg waar je hebt gezocht.
+- Houd feiten en je eigen mening uit elkaar.
+- Antwoord in gewoon Nederlands, kort, en begin met de kop die ik in de vraag noem.
+- Geef onderzoek en geen advies. De beslissing is van mij.
 ```
 
 ## Overzicht
@@ -46,7 +51,7 @@ Werkwijze:
 | [1.1 Top 50 maken](#11-top-50-maken) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Tabblad Kandidaten van het screeningwerkboek |
 | [1.2 Bedrijven in één industrie vergelijken](#12-bedrijven-in-één-industrie-vergelijken) | Stap 1 | De volgorde op Kandidaten, en de kolommen Business model, Reden om verder te kijken, Wat kan er mis gaan? en Omzet model |
 | [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | Tabblad main en het hoofdstuk Datasnapshot |
-| [2.1 Business snap](#21-business-snap-checks-3-6-7-en-8) | Stap 2, fase 2 | Hoofdstuk Business snap |
+| [2.1 Business model](#21-business-model-check-3) | Stap 2, fase 2 | Hoofdstuk Business model |
 | [2.2 Markt en groeiruimte](#22-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
 | [2.3 Waardering en omgekeerde DCF](#23-waardering-en-omgekeerde-dcf-checks-5-en-10) | Stap 2, fase 4 | Hoofdstuk Waardering, en de controle op financials |
 | [2.4 Prijs en kwaliteit](#24-prijs-en-kwaliteit-check-9-vragen-11-tot-en-met-14) | Stap 2, fase 5 | Hoofdstuk Prijs-kwaliteitmatrix |
@@ -114,34 +119,47 @@ Ik zoek de snelste reden om te stoppen. De prompts 2.0 tot en met 2.7 draai ik o
 
 ### 2.0 Datasnapshot (check 1)
 
-**Meegeven:** het laatste jaarverslag, het laatste kwartaal- of halfjaarbericht.
-
 ```text
-Snelle analyse van [bedrijf] ([ticker]), fase 0: alleen gegevens, met bron en datum. Gebruik wat ik meegeef en de investor-relationspagina.
+Ik ga een snelle analyse doen van [bedrijf] met ticker [ticker], genoteerd op de [beurs]. In dit gesprek stel ik je per fase een vraag. Leg in dit eerste antwoord de context vast, zodat je die bij de volgende vragen kunt gebruiken.
 
-Onder "## Fase 0: datasnapshot":
-- Identiteit: beurs, land, valuta, IFRS of US GAAP, boekjaar, laatste verslagperiode, Lynch-categorie met één regel waarom, en bijzondere boekhoudregels (geactiveerde ontwikkelkosten, eigen kasstroomdefinities, grote leases, aangepaste winstmaatstaven).
-- Kapitaal: koers met datum, uitstaande aandelen van de voorpagina van het laatste verslag, verwaterd gewogen aantal van het laatste kwartaal, marktkapitalisatie, cash, schuld zonder leases, leases apart, netto cash, ondernemingswaarde.
-- Laatste twaalf maanden naast een jaar eerder: omzet en groei, bruto-, operationele en nettomarge, winst per aandeel volgens de standaard en aangepast, aandelenbeloning als percentage van de omzet.
-- Van operationele winst naar nettowinst: benoem rente-inkomsten, eenmalige belastingposten, schikkingen en reorganisaties.
-- Kasstroom: operationele kasstroom min investeringen; aandelenbeloning; betaalde belasting naast de belastinglast.
-- Dataleverancier naast het verslag: omzet, operationele winst, nettowinst, vrije kasstroom en verwaterde aandelen van het laatste boekjaar. Elk verschil met bron.
-- Bestuur en markt: bestuursvoorzitter en financieel directeur sinds wanneer, het belangrijkste nieuws van twaalf maanden, en wat kopers en verkopers nu als argument gebruiken.
+Zoek eerst online naar het laatste jaarverslag of de laatste SEC-rapportage (10-K of 20-F) en het laatste kwartaal- of halfjaarbericht. Als je deze niet kunt vinden, vraag mij dan om ze als bijlage toe te voegen voordat je verder werkt.
+
+Zet daarna onder elkaar:
+- De documenten die je gebruikt, met titel, verslagperiode, publicatiedatum en link.
+- Land, beurs, de valuta van de koers en de valuta van de rapportage.
+- IFRS of US GAAP, en wanneer het boekjaar eindigt.
+- De koers met datum.
+- Het aantal uitstaande aandelen van de voorpagina van het laatste verslag en het verwaterde gewogen aantal van het laatste kwartaal. Bij ADS ook hoeveel aandelen in één ADS zitten.
+- De marktkapitalisatie.
+- Cash, bankschuld en leaseverplichtingen apart, en de netto cash.
+- Kan ik het aandeel kopen via een gewone Europese broker zoals DEGIRO?
+- In welke categorie van Peter Lynch het bedrijf valt, met één zin waarom.
+- Wie de bestuursvoorzitter en de financieel directeur zijn, en sinds wanneer.
+
+Gebruik in de rest van dit gesprek deze afspraken:
+- Noem bij elk cijfer de bron met item of pagina en de periode.
+- Zet [te controleren] bij alles wat je niet in een document van het bedrijf kunt bevestigen.
+- Geef bedragen in miljoenen in de rapportagevaluta, tenzij ik iets anders vraag.
+- Houd feiten en je eigen mening uit elkaar.
+
+Begin je antwoord met ## Fase 0: datasnapshot
 ```
 
-**Zelf doen:** de zes cijfers in het verslag controleren, met de periode erbij. Een cijfer uit een transcript controleer ik in het persbericht.
+**Zelf doen:** de koers, het aantal aandelen en de netto cash controleer ik in het verslag, met de periode erbij, en ik zet ze op het tabblad main.
 
-### 2.1 Business snap (checks 3, 6, 7 en 8)
+### 2.1 Business model (check 3)
 
 ```text
-Fase 2: hoe verdient het bedrijf geld, en kan ik de cijfers vertrouwen? Onder "## Fase 2: business snap":
-- Check 3: het verdienmodel in hoogstens vijf zinnen voor iemand zonder beleggingskennis: wie betaalt waarvoor, waarom komt die terug, waarom is dat winstgevend. Omzet per product, segment, regio en klant; de grootste klant.
-- Check 6: kan het bedrijf twee slechte jaren financieren zonder verwatering of nieuwe schuld? Schuld, looptijden, rente, convenanten.
-- Check 7: winst en kasconversie over drie jaar; bij verlies het pad naar winst, met economie per klant, benodigde schaal en mijlpalen.
-- Check 8: sluiten winst, kasstroom en balans aan? Dagen debiteuren, crediteuren en voorraad over vijf jaar, herzieningen, opmerkingen van de accountant, aangepaste maatstaven zonder terugkerende kosten, verwatering. Markeer elk rood punt.
-- De twee of drie maatstaven waarop dit bedrijf wordt beoordeeld, per kwartaal over acht kwartalen, en waarom die.
-Per check: geen belemmering, belemmering, onbekend of niet van toepassing, met bron.
+Help mij het verdienmodel van het bedrijf in gewone taal te omschrijven. Gebruik de documenten uit fase 0. Lees in het geval van een 10-K eerst item 1 business en item 7 MD&A, in het geval van een 20-F item 4 information on the company en item 5 operating and financial review and prospects, en in het geval van een jaarverslag het bestuursverslag. Gebruik deze informatie voor het beantwoorden van het volgende:
+- Beschrijf het business model in maximaal 5 zinnen.
+- In welke segmenten kan de omzet worden uitgesplitst?
+- Wie is de klant van het bedrijf?
+- Waarom zou iemand beleggen in dit aandeel?
+
+Begin je antwoord met ## Fase 2: business model
 ```
+
+**Zelf doen:** checks 6 en 7, de balans en de winstgevendheid, beoordeel ik met mijn eigen cijfers uit fase 1.
 
 ### 2.2 Markt en groeiruimte (checks 2 en 4)
 
@@ -160,10 +178,10 @@ Fase 3: hoe groot kan het bedrijf worden, en wat levert groei de aandeelhouder o
 Fase 4: waardering en een korte omgekeerde DCF. Toon elke stap, zodat ik hem naast mijn werkboek kan leggen. Onder "## Fase 4: waardering":
 - Check 5: P/E op de gerapporteerde winst, op de winst zonder eenmalige posten en rente-inkomsten, en op de aangepaste winst, over twaalf maanden en vooruit. PEG = vooruitkijkende P/E / verwachte winstgroei als getal, met de reden als die weinig zegt. EV/EBITDA en FCF-rendement. Elk naast de eigen range van vijf jaar en drie tot vijf sectorgenoten op dezelfde boekhoudbasis.
 - Aangepaste FCF over het laatste boekjaar en de laatste twaalf maanden, met elke correctie apart genoemd.
-- Check 10: welke jaarlijkse groei van de aangepaste FCF over tien jaar, gevolgd door 2,5 procent eeuwige groei, verdisconteert bij 10 procent naar de ondernemingswaarde van vandaag? Reken vanaf beide FCF-cijfers. Een raster van de ingeprijsde groei bij discount rates van 9, 10 en 11 procent en eeuwige groei van 2, 2,5 en 3 procent.
+- Check 10: welke jaarlijkse groei van de aangepaste FCF over tien jaar, gevolgd door 2 procent eeuwige groei, verdisconteert bij 10 procent naar de ondernemingswaarde van vandaag? Reken vanaf beide FCF-cijfers. Een raster van de ingeprijsde groei bij discount rates van 9, 10 en 11 procent en eeuwige groei van 1,5, 2 en 2,5 procent.
 - Controle: de EV/FCF die uit de eindwaarde volgt, naast de sectornorm.
 - De ingeprijsde groei naast de omzet- en FCF-groei van de laatste vijf jaar en de consensus.
-- Mijn base onder "## Base": de FCF-groei en de modelwaarde uit mijn forecast [Kees vult in], met dezelfde rekensom (10 procent, 2,5 procent eeuwig), de netto cash één keer erbij en gedeeld door de verwaterde aandelen. Noem de aanname die de waarde het meest draagt. Bij een negatieve of heel kleine FCF: geen waarde, wel de reden.
+- Mijn base onder "## Base": de FCF-groei en de modelwaarde uit mijn forecast [Kees vult in], met dezelfde rekensom (10 procent, 2 procent eeuwig), de netto cash één keer erbij en gedeeld door de verwaterde aandelen. Noem de aanname die de waarde het meest draagt. Bij een negatieve of heel kleine FCF: geen waarde, wel de reden.
 Sluit af met de waarde bij deze aannames en de rekendatum; het is een modelwaarde, geen koersdoel.
 ```
 
@@ -348,7 +366,7 @@ Waardering van [bedrijf] ([ticker]) met het winstmodel, koers [koers] op [datum]
 Uitkomst, begin met "# Exit P/E: [bedrijf] ([ticker])":
 - "## P/E": over twaalf maanden en vooruit, de eigen range over vijf tot tien jaar met laagste, gemiddelde en hoogste punt en waar de koers nu staat, en vier tot zes sectorgenoten op dezelfde boekhoudbasis.
 - "## Ingeprijsde groei": welke jaarlijkse groei van de nettowinst over elf jaar verklaart de koers, naast de winst- en omzetgroei van vijf jaar.
-- "## Realistische exit P/E": op grond van eigen range, sectorgenoten en de groei die in jaar 11 nog past, naast de Gordon-P/E (conversie x (1 + g) / (r - g)) bij 2 tot 3 procent groei.
+- "## Realistische exit P/E": op grond van eigen range, sectorgenoten en de groei die in jaar 11 nog past, naast de Gordon-P/E (conversie x (1 + g) / (r - g)) bij 2 procent groei.
 - "## Multiple": het effect op het rendement als de exit P/E vier punten lager of hoger uitvalt.
 Blijf bij de nettowinst en de aandelenwaarde. Sluit af met de waarde bij deze aannames en de rekendatum.
 ```
