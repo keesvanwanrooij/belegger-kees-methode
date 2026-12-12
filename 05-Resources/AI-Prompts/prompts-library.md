@@ -51,14 +51,15 @@ Houd je bij elk antwoord aan deze afspraken:
 | [1.1 Top 50 maken](#11-top-50-maken) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Tabblad Kandidaten van het screeningwerkboek |
 | [1.2 Bedrijven in één industrie vergelijken](#12-bedrijven-in-één-industrie-vergelijken) | Stap 1 | De volgorde op Kandidaten, en de kolommen Business model, Reden om verder te kijken, Wat kan er mis gaan? en Omzet model |
 | [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | Tabblad main en het hoofdstuk Datasnapshot |
-| [2.1 Business model](#21-business-model-check-3) | Stap 2, fase 2 | Hoofdstuk Business model |
-| [2.2 Markt en groeiruimte](#22-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
-| [2.3 Waardering en omgekeerde DCF](#23-waardering-en-omgekeerde-dcf-checks-5-en-10) | Stap 2, fase 4 | Hoofdstuk Waardering, en de controle op financials |
-| [2.4 Prijs en kwaliteit](#24-prijs-en-kwaliteit-check-9-vragen-11-tot-en-met-14) | Stap 2, fase 5 | Hoofdstuk Prijs-kwaliteitmatrix |
-| [2.5 Management](#25-management-vragen-15-en-16) | Stap 2, fase 6 | Hoofdstuk Management |
-| [2.6 Pre-mortem](#26-pre-mortem) | Stap 2, afsluiting | Hoofdstuk Pre-mortem |
-| [2.7 Checks en keuze](#27-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
-| [2.8 Kandidaten vergelijken](#28-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
+| [2.1 Lezen en overtypen](#21-lezen-en-overtypen-checks-8-en-10) | Stap 2, fase 1 | Tabblad financials: prestatieparameters, jaarrekening, forecast en omgekeerde DCF |
+| [2.2 Business model](#22-business-model-check-3) | Stap 2, fase 2 | Hoofdstuk Business model |
+| [2.3 Markt en groeiruimte](#23-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
+| [2.4 Waardering en omgekeerde DCF](#24-waardering-en-omgekeerde-dcf-checks-5-en-10) | Stap 2, fase 4 | Hoofdstuk Waardering, en de controle op financials |
+| [2.5 Prijs en kwaliteit](#25-prijs-en-kwaliteit-check-9-vragen-11-tot-en-met-14) | Stap 2, fase 5 | Hoofdstuk Prijs-kwaliteitmatrix |
+| [2.6 Management](#26-management-vragen-15-en-16) | Stap 2, fase 6 | Hoofdstuk Management |
+| [2.7 Pre-mortem](#27-pre-mortem) | Stap 2, afsluiting | Hoofdstuk Pre-mortem |
+| [2.8 Checks en keuze](#28-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
+| [2.9 Kandidaten vergelijken](#29-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
 | [3.1 Dekking en analistengat](#31-dekking-en-analistengat) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), hulpmiddel, ook bij stap 2 | Tabblad Analisten en mijn onderzoeksvragen |
 | [3.2 Onderzoeksvragen](#32-onderzoeksvragen) | Stap 3, hulpmiddel | De volgorde van mijn onderzoek |
 | [3.3 Businessmodel en parameters](#33-businessmodel-en-parameters) | Stap 3, fase 2 | Parameters |
@@ -73,7 +74,7 @@ Houd je bij elk antwoord aan deze afspraken:
 | [7.1 Rapport voorbereiden](#71-rapport-voorbereiden) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De outline van het rapport |
 | [7.2 Tweede lezer](#72-tweede-lezer) | Stap 7 | Mijn correctielijst voor publicatie |
 
-Bij nieuwe kwartaalcijfers gebruik ik 2.0 opnieuw, en bij een signaal dat afgaat ook 2.6.
+Bij nieuwe kwartaalcijfers gebruik ik 2.0 en 2.1 opnieuw, en bij een signaal dat afgaat ook 2.7.
 
 ## Stap 1. Screenen
 
@@ -115,14 +116,14 @@ Uitkomst, begin met "# Vergelijking [industrie]":
 
 ## Stap 2. Snel analyseren
 
-Ik zoek de snelste reden om te stoppen. De prompts 2.0 tot en met 2.7 draai ik op volgorde in één gesprek. Fase 1, lezen en overtypen, heeft geen prompt, want dat doe ik zelf. Prompt 2.1 begint pas als de cijfers in mijn werkboek staan. Een fase met een duidelijke belemmering bij een directe check stuurt mij meteen naar 2.7.
+Ik zoek de snelste reden om te stoppen. Het nummer van de prompt is het nummer van de fase, en ik draai ze op volgorde in één gesprek. Een fase met een duidelijke belemmering bij een directe check stuurt mij meteen naar 2.8.
 
 ### 2.0 Datasnapshot (check 1)
 
 ```text
 Ik ga een snelle analyse doen van [bedrijf] met ticker [ticker], genoteerd op de [beurs]. In dit gesprek stel ik je per fase een vraag. Leg in dit eerste antwoord de context vast, zodat je die bij de volgende vragen kunt gebruiken.
 
-Zoek eerst online naar het laatste jaarverslag of de laatste SEC-rapportage (10-K of 20-F) en het laatste kwartaal- of halfjaarbericht. Als je deze niet kunt vinden, vraag mij dan om ze als bijlage toe te voegen voordat je verder werkt.
+Zoek eerst online naar de jaarverslagen of SEC-rapportages (10-K of 20-F) die samen de laatste vijf boekjaren dekken, en naar de kwartaal- of halfjaarberichten van de laatste twee jaar. Als je deze niet kunt vinden, vraag mij dan om ze als bijlage toe te voegen voordat je verder werkt.
 
 Zet daarna onder elkaar:
 - De documenten die je gebruikt, met titel, verslagperiode, publicatiedatum en link.
@@ -147,7 +148,31 @@ Begin je antwoord met ## Fase 0: datasnapshot
 
 **Zelf doen:** de koers, het aantal aandelen en de netto cash controleer ik in het verslag, met de periode erbij, en ik zet ze op het tabblad main.
 
-### 2.1 Business model (check 3)
+### 2.1 Lezen en overtypen (checks 8 en 10)
+
+**Zelf doen:** ik lees de kwartaalberichten en het deel van het jaarverslag waarin het bedrijf zichzelf uitlegt. Daarna zet ik per deel de getallen in Excel en controleer ik ze tegen het verslag.
+
+```text
+Help mij de cijfers van het bedrijf in mijn werkboek te zetten, zodat ik een eerste omgekeerde DCF kan doen. Gebruik de documenten uit fase 0. Neem elk getal exact over uit de verslagen van het bedrijf en niet uit een dataleverancier. Zet kosten, rente-uitgaven en belasting als positief getal.
+
+Gebruik in elke tabel de kolommen van mijn werkboek: eerst de acht kwartalen van de laatste twee boekjaren, dan de laatste vijf boekjaren. Ontbreekt een kwartaal, laat de cel dan leeg en zeg waarom.
+
+Lever het in vijf delen. Wacht na elk deel tot ik "verder" typ, zodat ik de getallen kan controleren en in Excel kan zetten.
+
+Deel 1, prestatieparameters. De maatstaven waarmee het bedrijf zichzelf meet in de kwartaalberichten, zoals het aantal vestigingen, de capaciteit, de prijs per eenheid en de bezetting. Splits het aantal vestigingen waar het kan in twee segmenten, bijvoorbeeld franchise en eigen beheer.
+
+Deel 2, resultatenrekening. Omzet per segment, de kostenregels zoals het bedrijf ze rapporteert, operationele winst, rente-inkomsten, rente-uitgaven, overige baten en lasten, winst voor belasting, belasting en nettowinst. Controleer of de omzet en de nettowinst optellen tot het totaal in het verslag en noem elk verschil.
+
+Deel 3, kasstroom en balans, alleen per jaar. Operationele kasstroom, investeringen en aandelenbeloning, en daarmee de aangepaste FCF per jaar met elke stap apart. De balans zoals het bedrijf hem rapporteert, met een controle of activa en passiva gelijk zijn. Geef voor het laatste kwartaal apart: cash, kortlopende beleggingen, geblokkeerde cash, bankschuld, leaseschulden en geld dat het bedrijf voor anderen vasthoudt, zoals borg of geld van franchisenemers.
+
+Deel 4, van historie naar forecast. Reken per jaar de verhoudingen uit: de groei van het aantal vestigingen, de omzet per gemiddelde vestiging, elke kostenpost als percentage van de omzet en de effectieve belastingdruk. Zoek de guidance van het bedrijf voor het lopende jaar. Stel daarna voor het lopende jaar en de tien jaren daarna per parameter een waarde voor, met in één zin waarom. Markeer elke eigen keuze met [aanname].
+
+Deel 5, omgekeerde DCF. Neem de aangepaste FCF van het lopende jaar als start. Reken de ondernemingswaarde van vandaag uit: koers maal verwaterde aandelen min netto cash. Zoek de jaarlijkse groei over tien jaar die bij een discount rate van 10 procent en 2 procent eeuwige groei die ondernemingswaarde verklaart. Reken daarnaast met de forecast uit deel 4 de modelwaarde per aandeel uit. Zet de ingeprijsde groei naast de groei in de forecast en naast de groei van de laatste vijf jaar.
+
+Begin je antwoord met ## Fase 1: lezen en overtypen
+```
+
+### 2.2 Business model (check 3)
 
 ```text
 Help mij het verdienmodel van het bedrijf in gewone taal te omschrijven. Gebruik de documenten uit fase 0. Lees in het geval van een 10-K eerst item 1 business en item 7 MD&A, in het geval van een 20-F item 4 information on the company en item 5 operating and financial review and prospects, en in het geval van een jaarverslag het bestuursverslag. Gebruik deze informatie voor het beantwoorden van het volgende:
@@ -159,9 +184,9 @@ Help mij het verdienmodel van het bedrijf in gewone taal te omschrijven. Gebruik
 Begin je antwoord met ## Fase 2: business model
 ```
 
-**Zelf doen:** checks 6 en 7, de balans en de winstgevendheid, beoordeel ik met mijn eigen cijfers uit fase 1.
+**Zelf doen:** checks 6 en 7, de balans en de winstgevendheid, beoordeel ik met de cijfers uit fase 1.
 
-### 2.2 Markt en groeiruimte (checks 2 en 4)
+### 2.3 Markt en groeiruimte (checks 2 en 4)
 
 ```text
 Fase 3: hoe groot kan het bedrijf worden, en wat levert groei de aandeelhouder op? Onder "## Fase 3: markt en groeiruimte":
@@ -172,7 +197,7 @@ Fase 3: hoe groot kan het bedrijf worden, en wat levert groei de aandeelhouder o
 - Check 4: operationele marge terwijl de omzet groeide, vaste tegenover variabele kosten, groei per aandeel na verwatering.
 ```
 
-### 2.3 Waardering en omgekeerde DCF (checks 5 en 10)
+### 2.4 Waardering en omgekeerde DCF (checks 5 en 10)
 
 ```text
 Fase 4: waardering en een korte omgekeerde DCF. Toon elke stap, zodat ik hem naast mijn werkboek kan leggen. Onder "## Fase 4: waardering":
@@ -187,7 +212,7 @@ Sluit af met de waarde bij deze aannames en de rekendatum; het is een modelwaard
 
 **Zelf doen:** de uitkomst vergelijken met de omgekeerde DCF op financials, en verschillen uitzoeken.
 
-### 2.4 Prijs en kwaliteit (check 9, vragen 11 tot en met 14)
+### 2.5 Prijs en kwaliteit (check 9, vragen 11 tot en met 14)
 
 ```text
 Fase 5, onder "## Fase 5: prijs en kwaliteit":
@@ -199,7 +224,7 @@ Fase 5, onder "## Fase 5: prijs en kwaliteit":
 - Twee losse scores van 1 tot 10, elk met de twee of drie feiten erachter. Kwaliteit: concurrentievoordeel, groeiruimte, financiële gezondheid, bestuur. Prijs: waardering tegenover eigen historie en sectorgenoten, 10 is heel laag geprijsd.
 ```
 
-### 2.5 Management (vragen 15 en 16)
+### 2.6 Management (vragen 15 en 16)
 
 ```text
 Fase 6: beoordeel het bestuur op wat het deed. Onder "## Fase 6: management":
@@ -209,7 +234,7 @@ Fase 6: beoordeel het bestuur op wat het deed. Onder "## Fase 6: management":
 - Vraag 16: taal in de laatste twee calls: verdwenen maatstaven, verschoven termijnen, onbeantwoorde vragen. Observaties met citaat en vindplaats, elk met de vraag die ze oproepen.
 ```
 
-### 2.6 Pre-mortem
+### 2.7 Pre-mortem
 
 ```text
 Pre-mortem: het is drie jaar later en deze belegging is duidelijk tegengevallen. Vertel het meest waarschijnlijke verhaal, concreet en nuchter: wat gebeurde er, wanneer werd het zichtbaar, wat deed het met omzet, marge of kasstroom, en hoe reageerde de markt? Welke aanname brak als eerste? Geef daarna drie tot vijf vroege signalen, elk met een drempel en het bericht of de call waar het zichtbaar wordt. Het verhaal is verzonnen om mijn redenering te testen: zet dat erboven. Onder "## Pre-mortem".
@@ -217,7 +242,7 @@ Pre-mortem: het is drie jaar later en deze belegging is duidelijk tegengevallen.
 
 **Zelf doen:** alleen de signalen en drempels gaan mijn dossier in.
 
-### 2.7 Checks en keuze
+### 2.8 Checks en keuze
 
 ```text
 Sluit de snelle analyse af.
@@ -226,7 +251,7 @@ Sluit de snelle analyse af.
 - "## Correcties op de data": veld, waarde, bron.
 ```
 
-### 2.8 Kandidaten vergelijken
+### 2.9 Kandidaten vergelijken
 
 ```text
 Zet deze kandidaten op volgorde voor mijn volgende twintig onderzoeksuren: [namen en tickers, hoogstens tien], met per bedrijf mijn notitie [wat ik weet en welke zorg ik heb]. Gebruik per bedrijf de twee losse scores van 1 tot 10 voor kwaliteit en prijs, met P/E, koers-omzet, PEG en EV/EBITDA tegenover eigen historie en sectorgenoten. Ik zoek twee hoge scores: een goed bedrijf kan duur zijn en een zwak bedrijf goedkoop.

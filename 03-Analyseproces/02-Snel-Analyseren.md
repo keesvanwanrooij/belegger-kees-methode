@@ -2,7 +2,7 @@
 
 De snelle analyse is er om zo snel mogelijk te ontdekken of ik moet stoppen. Ze beantwoordt één vraag: wil ik ongeveer twintig uur verder onderzoek aan dit bedrijf besteden, of staat er een betere kandidaat op mijn lijst? Ik pak de bovenste naam van de top 50 uit [stap 1](01-Screenen.md). Valt die af, dan pak ik de volgende.
 
-Eerst lees ik hoe het bedrijf zichzelf uitlegt en typ ik de cijfers over. Pas daarna ga ik oordelen, want zonder dat gevoel voor het bedrijf blijven de checks oppervlakkig.
+Eerst lees ik hoe het bedrijf zichzelf uitlegt en zet ik de cijfers in Excel. Pas daarna ga ik oordelen, want zonder dat gevoel voor het bedrijf blijven de checks oppervlakkig.
 
 ## Doel
 
@@ -29,7 +29,7 @@ Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aant
 | Fase | Waar | Wat ik onderzoek | Checks |
 | --- | --- | --- | --- |
 | 0. Datasnapshot | main, Word | Identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
-| 1. Lezen en overtypen | financials, notes | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom en een eerste omgekeerde DCF | 8 |
+| 1. Lezen en overtypen | financials, notes | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom en een eerste omgekeerde DCF | 8, 10 |
 | 2. Business model | Word | Verdienmodel in gewone taal, balans en financiering, winstgevendheid | 3, 6, 7 |
 | 3. Markt en groeiruimte | Word, eventueel een extra tabblad | Groeidragers, plafond, operationele hefboom, concurrentie | 2, 4 |
 | 4. Waardering | financials, Word | De forecast bijstellen, de omgekeerde DCF opnieuw, P/E zonder eenmalige posten, PEG en EV/FCF van sectorgenoten | 5, 10 |
@@ -41,15 +41,15 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
 ## Hoe ik de fasen doe
 
 1. **Fase 0, datasnapshot.** Ik vul main in met de koers, het aantal aandelen en de wisselkoers. In Word schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij.
-2. **Fase 1, lezen en overtypen.** Dit is de grootste fase, want hier leer ik het bedrijf kennen. Ik doe vijf dingen op volgorde.
+2. **Fase 1, lezen en overtypen.** Dit is de grootste fase, want hier leer ik het bedrijf kennen. Prompt 2.1 zet de getallen in vijf delen voor mij klaar. Ik zet ze per deel in Excel en controleer ze tegen het verslag, want juist door dat controleren krijg ik gevoel voor het bedrijf. Het lezen doe ik zelf.
    - **Lezen.** De kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bedrijf zelf uitlegt wat het doet. In een 20-F zijn dat Item 4 en Item 5, in een 10-K Item 1 en Item 7, en in een Europees jaarverslag het bestuursverslag.
-   - **De prestatieparameters overtypen.** Bovenaan financials zet ik de maatstaven waarmee het bedrijf zichzelf meet, per kwartaal en over vijf jaar. Bij een hotelketen zijn dat het aantal hotels, de kamers, de prijs per kamer en de bezetting. Ik typ ze met de hand over, want juist daardoor krijg ik gevoel voor het bedrijf.
+   - **De prestatieparameters overtypen.** Bovenaan financials zet ik de maatstaven waarmee het bedrijf zichzelf meet, per kwartaal en over vijf jaar. Bij een hotelketen zijn dat het aantal hotels, de kamers, de prijs per kamer en de bezetting.
    - **De jaarrekening overtypen.** De resultatenrekening per kwartaal en per jaar, en de kasstroom en de balans per jaar. Daaronder reken ik de aangepaste vrije kasstroom uit en een paar regels over solvabiliteit en liquiditeit. Wat mij opvalt, zoals een vreemde belastingdruk of hoe nieuwe vestigingen worden betaald, schrijf ik in notes.
-   - **De parameters en de forecast.** Uit de historie reken ik de verhoudingen uit, zoals kosten als percentage van de omzet. Daarmee schat ik het lopende jaar tot aan de guidance van het bedrijf, en daarna tien jaar vooruit. De keuzes die ik maak krijgen een gele cel.
+   - **De parameters en de forecast.** Uit de historie reken ik de verhoudingen uit, zoals kosten als percentage van de omzet. Daarmee schat ik het lopende jaar tot aan de guidance van het bedrijf, en daarna tien jaar vooruit. De prompt stelt waarden voor met [aanname] erbij, maar de keuze in de gele cel is van mij.
    - **Een eerste omgekeerde DCF.** Ik reken terug welke groei van de aangepaste vrije kasstroom de koers inprijst, met de [korte route](../02-Manifesto/06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom). Die groei leg ik naast mijn eerste forecast.
 
    Sluiten de cijfers niet aan of snap ik ze na het overtypen nog niet, dan is dat check 8 en kan ik hier al stoppen.
-3. **Fase 2, business model.** Ik beschrijf in drie tot vijf zinnen wie betaalt, waarvoor en waarom die terugkomt. Na fase 1 lukt dat meestal snel. Lukt het niet, dan is dat een uitkomst. Daarna kijk ik naar de balans: schuld, rente, looptijden, cash en of het bedrijf twee slechte jaren kan financieren.
+3. **Fase 2, business model.** Ik beschrijf het verdienmodel in hoogstens vijf zinnen, met de segmenten, wie de klant is en waarom iemand in dit aandeel zou beleggen. Na fase 1 lukt dat meestal snel. Lukt het niet, dan is dat een uitkomst. Daarna kijk ik naar de balans: schuld, rente, looptijden, cash en of het bedrijf twee slechte jaren kan financieren.
 4. **Fase 3, markt en groeiruimte.** Ik zoek per prestatieparameter de grens. Hoeveel vestigingen passen er in de markt, en welk marktaandeel is daarvoor nodig? Drie tot vijf keer de omzet in tien jaar is de vraag die ik stel. Het plafond gebruik ik daarna om mijn forecast te toetsen.
 5. **Fase 4, waardering.** Ik stel de forecast bij met wat fase 2 en 3 hebben opgeleverd en reken de omgekeerde DCF opnieuw. Daarnaast leg ik de P/E en de verwachte winstgroei naast elkaar. Rente-inkomsten of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken, dus ik reken de P/E ook zonder die posten. De EV/FCF uit mijn eindwaarde leg ik naast die van sectorgenoten. Mijn forecast geeft één modelwaarde per aandeel, met de aannames en de rekendatum erbij. Dat is geen koersdoel. Een bear en een bull reken ik in de snelle analyse niet, want een goede base maken is al moeilijk genoeg. Een bear en een bull worden daarna al snel willekeurig, en dan ben ik aan het gokken. Die scenario's horen bij de [uitgebreide analyse](03-Uitgebreid-Analyseren.md).
 6. **Fase 5, prijs-kwaliteitmatrix.** Ik zoek de bear case die de markt al heeft voordat ik er zelf een bedenk. Dan geef ik een score van 1 tot 10 voor kwaliteit (hoe goed is het bedrijf) en van 1 tot 10 voor prijs (hoe laag is de waardering tegenover de eigen historie en vergelijkbare bedrijven, waarbij een hoge score een lage prijs is). Een goed bedrijf kan duur zijn en een slecht bedrijf goedkoop, dus ik zoek de combinatie van twee hoge scores. De scores en de modelwaarde zet ik in mijn overzicht van de prijs-kwaliteitmatrix.
@@ -58,7 +58,7 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
 
 ## Prompts
 
-De prompts staan in [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) en ik gebruik ze op volgorde in één gesprek. Fase 0 is prompt 2.0. Fase 1 heeft geen prompt, want het lezen en overtypen doe ik zelf. Fase 2 tot en met 6 zijn de prompts 2.1 tot en met 2.5, de pre-mortem is 2.6 en de checks en de keuze zijn 2.7. Bij een duidelijke belemmering ga ik meteen naar 2.7. Prompt 2.8 gebruik ik als ik meerdere kandidaten vergelijk. Heeft een bedrijf veel dekking, dan helpt [prompt 3.1, dekking en analistengat](../05-Resources/AI-Prompts/prompts-library.md#31-dekking-en-analistengat) al bij fase 5. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
+De prompts staan in [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) en ik gebruik ze op volgorde in één gesprek, met de projectinstructie erboven. Het nummer van de prompt is het nummer van de fase: fase 0 is prompt 2.0, fase 1 is 2.1 en zo verder tot fase 6 met 2.6. De pre-mortem is 2.7 en de checks en de keuze zijn 2.8. Bij een duidelijke belemmering ga ik meteen naar 2.8. Prompt 2.9 gebruik ik als ik meerdere kandidaten vergelijk. Heeft een bedrijf veel dekking, dan helpt [prompt 3.1, dekking en analistengat](../05-Resources/AI-Prompts/prompts-library.md#31-dekking-en-analistengat) al bij fase 5. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
 
 ## Checks
 

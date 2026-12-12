@@ -44,7 +44,7 @@ Naast de koers en de marktkapitalisatie leg ik de periode van de bedrijfsgegeven
 
 Voordat ik iets vind van een bedrijf, wil ik weten hoe het zichzelf uitlegt. Ik lees de kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bestuur beschrijft wat het bedrijf doet en hoe het jaar ging. Bij een Amerikaanse notering zijn dat in een 20-F Item 4 en Item 5, en in een 10-K Item 1 en Item 7.
 
-Tijdens het lezen typ ik de prestatieparameters over in Excel. Dat zijn de maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, de prijs per kamer of de bezetting. Daarna typ ik de resultatenrekening, de kasstroom en de balans over. Dat is veel werk, maar juist door het overtypen krijg ik gevoel voor het bedrijf. Ik zie welke post groeit, welke kosten meebewegen en waar een cijfer opeens niet past.
+Daarna komen de prestatieparameters in Excel. Dat zijn de maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, de prijs per kamer of de bezetting. Daarna volgen de resultatenrekening, de kasstroom en de balans. AI zet die getallen voor mij klaar, maar ik controleer ze zelf tegen het verslag, want juist daardoor krijg ik gevoel voor het bedrijf. Ik zie welke post groeit, welke kosten meebewegen en waar een cijfer opeens niet past.
 
 Met die cijfers reken ik een eerste forecast en een eerste omgekeerde DCF: welke groei van de vrije kasstroom vraagt de koers? Dit is de grootste fase van de snelle analyse, want alles wat daarna komt bouwt op deze kennis. Snap ik de cijfers na het overtypen nog steeds niet, dan is dat zelf een reden om te stoppen.
 
@@ -90,7 +90,7 @@ Ik lees en luister openbare communicatie terug. Ik noteer een citaat met vindpla
 
 ## 4.4 AI tijdens de snelle analyse
 
-AI helpt mij sneller informatie te verzamelen en te analyseren. Ik kan het gebruiken voor een datasnapshot, een eerste beschrijving van het verdienmodel, een samenvatting van argumenten en hulp bij berekeningen. Het lezen en overtypen in fase 1 doe ik zelf, want daar zit het leren.
+AI helpt mij sneller informatie te verzamelen en te analyseren. Ik kan het gebruiken voor een datasnapshot, een eerste beschrijving van het verdienmodel, een samenvatting van argumenten en hulp bij berekeningen. In fase 1 zet AI de getallen klaar, maar het lezen en het controleren doe ik zelf, want daar zit het leren.
 
 De [promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) volgt deze onderdelen. Ik vraag om onderscheid tussen gevonden informatie, afgeleide berekeningen, aannames en wat niet kon worden vastgesteld.
 
