@@ -4,9 +4,9 @@ Dit zijn de prompts waarmee ik AI inzet in mijn aandelenonderzoek, in de volgord
 
 ## Zo schrijf ik een prompt
 
-Ik schrijf een prompt zoals ik een vraag aan een collega stel. Eerst zeg ik waarmee ik hulp wil, dan waar het antwoord staat, dan de vragen die ik beantwoord wil hebben en tot slot met welke kop het antwoord begint. Die kop is ook de naam van het hoofdstuk in mijn eigen document, zodat ik het antwoord meteen kan plaatsen.
+Ik schrijf een prompt die duidelijk uitlegt wat er gedaan moet worden. Ook bouwt elke prompt voort op de informatie uit de vorige prompt, waardoor ze achter elkaar gebruikt kunnen worden.
 
-Twee regels zijn belangrijker dan de rest. Korter is beter zolang ik geen informatie verlies, want in een lange prompt raakt de hoofdzaak zoek. En ik zeg wat er wel moet gebeuren, want een verbod werkt slecht. "Verzin geen cijfers" doet minder dan "Zet [te controleren] bij alles wat je niet in een document van het bedrijf kunt bevestigen".
+Hierbij is een kortere prompt die nog steeds de belangrijkste informatie bevat beter. Vaak krijg je als je door AI prompts laat schrijven lange verhalen die alles dichttimmeren. Maar juist ruimte open laten zorgt er in mijn ervaring voor dat de resultaten beter worden.
 
 ## Zo gebruik ik ze
 
@@ -96,8 +96,6 @@ Help mij van de bijgevoegde lijst [bron: undercovered-lijst van Seeking Alpha of
 Begin je antwoord met # Top 50, [datum]
 ```
 
-**Zelf doen:** ik controleer of ik het aandeel bij DEGIRO kan kopen. Mijn eigen nieuwsgierigheid telt ook mee, en wijkt die af van de lijst, dan volg ik haar.
-
 ### 1.2 Bedrijven in één industrie vergelijken
 
 ```text
@@ -147,11 +145,7 @@ Gebruik in de rest van dit gesprek deze afspraken:
 Begin je antwoord met ## Fase 0: datasnapshot
 ```
 
-**Zelf doen:** de koers, het aantal aandelen en de netto cash controleer ik in het verslag, met de periode erbij, en ik zet ze op het tabblad main.
-
 ### 2.1 Lezen en overtypen (checks 8 en 10)
-
-**Zelf doen:** ik lees de kwartaalberichten en het deel van het jaarverslag waarin het bedrijf zichzelf uitlegt. Daarna zet ik per deel de getallen in Excel en controleer ik ze tegen het verslag.
 
 ```text
 Help mij de cijfers van het bedrijf in mijn werkboek te zetten, zodat ik een eerste omgekeerde DCF kan doen. Gebruik de documenten uit fase 0. Neem elk getal exact over uit de verslagen van het bedrijf en niet uit een dataleverancier. Zet kosten, rente-uitgaven en belasting als positief getal.
@@ -185,8 +179,6 @@ Help mij het verdienmodel van het bedrijf in gewone taal te omschrijven. Gebruik
 Begin je antwoord met ## Fase 2: business model
 ```
 
-**Zelf doen:** checks 6 en 7, de balans en de winstgevendheid, beoordeel ik met de cijfers uit fase 1.
-
 ### 2.3 Markt en groeiruimte (checks 2 en 4)
 
 ```text
@@ -215,8 +207,6 @@ Zet de ingeprijsde groei naast de groei in de forecast, de groei van de laatste 
 Begin je antwoord met ## Fase 4: waardering
 ```
 
-**Zelf doen:** ik leg de uitkomst naast de omgekeerde DCF op financials en zoek elk verschil uit.
-
 ### 2.5 Prijs-kwaliteitmatrix (check 9, vragen 11 tot en met 14)
 
 ```text
@@ -229,8 +219,6 @@ Help mij het bedrijf een plek te geven in mijn prijs-kwaliteitmatrix. Zoek eerst
 
 Begin je antwoord met ## Fase 5: prijs-kwaliteitmatrix
 ```
-
-**Zelf doen:** vraag 12, waar mijn eigen inzicht iets toevoegt, beantwoord ik zelf.
 
 ### 2.6 Management (vragen 15 en 16)
 
@@ -248,23 +236,44 @@ Begin je antwoord met ## Fase 6: management
 ### 2.7 Pre-mortem
 
 ```text
-Help mij met een pre-mortem. Stel je voor dat het drie jaar later is en deze belegging duidelijk is tegengevallen. Zet bovenaan dat het verhaal verzonnen is om mijn redenering te testen. Beantwoord daarna het volgende:
-- Wat is het meest waarschijnlijke verhaal? Vertel concreet en nuchter wat er gebeurde, wanneer het zichtbaar werd, wat het deed met omzet, marge of kasstroom, en hoe de markt reageerde.
-- Welke aanname brak als eerste?
-- Welke drie tot vijf vroege signalen had ik kunnen zien? Geef bij elk signaal een drempel en het bericht of de call waarin het zichtbaar wordt.
+Help mij met een pre-mortem. Stel je voor dat het drie jaar later is en de belegging in dit aandeel flink is tegengevallen. Schrijf het meest waarschijnlijke verhaal over hoe dat is gebeurd, en zet erboven dat het verhaal verzonnen is. Beantwoord daarna het volgende:
+- Wat ging er mis, en wanneer werd het zichtbaar?
+- Wat deed het met de omzet, de marge of de kasstroom, en hoe reageerde de koers?
+- Welke aanname uit mijn analyse klopte als eerste niet?
+- Welke drie tot vijf signalen had ik eerder kunnen zien? Geef bij elk signaal een drempel en waar ik het kan volgen, zoals een kwartaalbericht of een call.
 
 Begin je antwoord met ## Pre-mortem
 ```
 
-**Zelf doen:** alleen de signalen en drempels gaan mijn dossier in.
-
 ### 2.8 Checks en keuze
 
 ```text
-Help mij de snelle analyse af te sluiten. Gebruik alles uit dit gesprek. Beantwoord het volgende:
-- Wat is de uitkomst van de tien checks en de zes vragen? Geef per check één regel met de uitkomst (geen belemmering, belemmering, onbekend of niet van toepassing), waarom, de bron en wat het betekent voor mijn keuze.
-- Wat stel je voor: verder onderzoeken, later terugkomen of stoppen? Leg het uit in maximaal tien regels. Noem bij verder onderzoeken de belangrijkste open vraag, bij later terugkomen ook de datum en bij stoppen welke check de doorslag gaf.
-- Welke cijfers uit eerdere antwoorden moet ik verbeteren? Noem het veld, de juiste waarde en de bron.
+Help mij alle checks van de Belegger Kees Methode te doen. Het zijn tien directe No Go checks en zes aanvullende vragen, en ze staan in 03-Analyseproces/Bijlagen/02-NoGo-Checks.md. Gebruik alles uit dit gesprek en zoek alleen online als een antwoord nog ontbreekt.
+
+Dit zijn de checks:
+- Kan ik de beoogde positie praktisch uitvoeren?
+- Hoe groot kan het bedrijf worden? Alleen autonome groei telt, en die moet dubbelcijferig zijn.
+- Begrijp ik hoe het bedrijf geld verdient?
+- Wat levert extra omzet de aandeelhouder op?
+- Wat zegt een eerste waarderingsvergelijking?
+- Kan het bedrijf een tegenvaller financieren?
+- Werkt het verdienmodel, of is een geloofwaardig pad zichtbaar?
+- Kan ik de financiële informatie voldoende begrijpen en controleren?
+- Welke risico's en verwachtingen zijn al zichtbaar in de markt?
+- Welke aannames vraagt de prijs?
+- Wie kijkt er al naar dit bedrijf?
+- Waar kan mijn eigen inzicht iets toevoegen?
+- Hoeveel ruimte heeft het bedrijf bij prijs en kosten?
+- Hoe herhaalbaar is de omzet?
+- Hoe worden kapitaal en belangen behandeld?
+- Wat valt mij op in de taal?
+
+Beantwoord het volgende:
+- Wat is per check de uitkomst: geen belemmering, belemmering, onbekend of niet van toepassing? Geef in één regel waarom, met de bron.
+- Is er een belemmering die groot genoeg is om te stoppen?
+- Welke checks zijn nog onbekend, en wat heb ik nodig om ze te beantwoorden?
+- Wat stel je voor: verder onderzoeken, later terugkomen of stoppen? Leg het uit in maximaal tien regels, met de belangrijkste open vraag.
+- Welke cijfers uit eerdere antwoorden moet ik verbeteren?
 
 Begin je antwoord met ## Checks en keuze
 ```
@@ -272,10 +281,11 @@ Begin je antwoord met ## Checks en keuze
 ### 2.9 Kandidaten vergelijken
 
 ```text
-Help mij deze kandidaten op volgorde te zetten voor mijn volgende twintig onderzoeksuren: [namen en tickers, maximaal tien]. Dit is per bedrijf mijn notitie: [wat ik weet en welke zorg ik heb]. Ik zoek twee hoge scores, want een goed bedrijf kan duur zijn en een zwak bedrijf goedkoop. Beantwoord het volgende:
-- Wat is per bedrijf de score van 1 tot 10 voor kwaliteit en voor prijs? Geef bij elke score de twee of drie feiten erachter met bron. Gebruik voor prijs de P/E, de koers-omzetverhouding, de PEG en de EV/EBITDA tegenover de eigen historie en sectorgenoten.
-- Wat is de volgorde van meest naar minst aantrekkelijk? Geef per bedrijf één zin waarom het daar staat en welke vraag die plek het sterkst kan veranderen.
-- Welke twee bedrijven lijken mijn volgende twintig uur het meest waard, en wat heb ik nodig om zelf te kiezen?
+Help mij deze kandidaten op volgorde te zetten: [namen en tickers, maximaal tien]. Ik wil weten welk bedrijf mijn volgende twintig uur onderzoek het meest waard is. Gebruik de snelle analyses die ik meegeef en mijn notitie per bedrijf: [wat ik weet en welke zorg ik heb]. Ik zoek twee hoge scores, want een goed bedrijf kan duur zijn en een zwak bedrijf goedkoop. Beantwoord het volgende:
+- Welke score van 1 tot 10 krijgt elk bedrijf voor kwaliteit en voor prijs? Geef bij elke score de twee of drie feiten erachter. Bij prijs is 10 een lage waardering tegenover de eigen historie en sectorgenoten.
+- Hoe verhoudt de koers zich per bedrijf tot de modelwaarde en de ingeprijsde groei?
+- Wat is de volgorde van meest naar minst aantrekkelijk, met per bedrijf één zin waarom?
+- Welke vraag kan de volgorde het meest veranderen?
 
 Begin je antwoord met # Volgorde kandidaten, [datum]
 ```
@@ -302,8 +312,6 @@ Help mij uitzoeken wat de markt over [bedrijf] ([ticker]) gelooft en welke vrage
 
 Begin je antwoord met # Dekking en analistengat: [bedrijf] ([ticker])
 ```
-
-**Zelf doen:** ik lees eerst de open vragen en daarna wat er op de calls gebeurde. Een vaag citaat controleer ik in het transcript. Dat niemand een vraag stelde, bewijst niet dat niemand keek, want analisten kunnen het antwoord elders hebben gehoord.
 
 ### 3.2 Onderzoeksvragen
 
@@ -399,8 +407,6 @@ Help mij de aanname te vinden die de waarde van [bedrijf] ([ticker]) het meest b
 
 Begin je antwoord met # Hefboom: [bedrijf] ([ticker])
 ```
-
-**Zelf doen:** ik zet de grenzen naast mijn parameters voordat ik ze invul. Een parameter verander ik alleen met een reden die binnen die grenzen past.
 
 ### 4.2 Exit P/E en ingeprijsde groei
 
