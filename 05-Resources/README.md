@@ -2,7 +2,7 @@
 
 Hier vind je materiaal waarmee je de Belegger Kees Methode kunt toepassen en beter kunt begrijpen.
 
-- [Templates](Templates/README.md): vijf Excel-werkboeken en twee Word-sjablonen, als werkversie.
+- [Templates](Templates/README.md): vijf Excel-werkboeken en drie Word-sjablonen, als werkversie.
 - [Screeners](Screeners/README.md): acht universums en drie landenlijsten in TradingView, met filters en kolommen.
 - [Sectoren en industrieën](Sectoren/README.md): alle 21 sectoren en 130 industrieën uit TradingView, met hun kenmerken en waar ik als belegger op let.
 - [AI-prompts](AI-Prompts/README.md): korte prompts per stap van het analyseproces, op één pagina.

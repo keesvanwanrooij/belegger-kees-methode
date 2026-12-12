@@ -9,7 +9,7 @@ Begin bij de filosofie en de NLP-uitgangspunten. Daarna volg je mijn werk van ee
 | [Beleggingsfilosofie: GARP en NLP bij Belegger Kees](01-Beleggingsfilosofie.md) | 🟡 Gevorderd | 19 min |
 | [NLP en beleggen: tien presupposities die ik gebruik](02-NLP-Presupposities.md) | 🟡 Gevorderd | 9 min |
 | [Aandelen screenen: mijn selectie van groeibedrijven](03-Screening-Systeem.md) | 🟡 Gevorderd | 8 min |
-| [Snelle aandelenanalyse: kiezen waar ik tijd aan besteed](04-Snelle-Analyse.md) | 🟡 Gevorderd | 9 min |
+| [Snelle aandelenanalyse: kiezen waar ik tijd aan besteed](04-Snelle-Analyse.md) | 🟡 Gevorderd | 10 min |
 | [Uitgebreide aandelenanalyse: van bedrijfsmodel tot rapport](05-Uitgebreide-Analyse.md) | 🔴 Expert | 9 min |
 | [DCF, exit multiple en intern rendement uitgelegd](06-DCF-Model.md) | 🔴 Expert | 25 min |
 | [Het aandelenuniversum beheren](07-Universum-Beheren.md) | 🟡 Gevorderd | 5 min |

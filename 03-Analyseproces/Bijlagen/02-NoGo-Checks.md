@@ -68,7 +68,7 @@ Ik hoef niet ieder tegenargument te weerleggen. Soms ligt het verschil in prijs,
 
 Een [verkorte omgekeerde DCF](../../02-Manifesto/06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom) op de aangepaste vrije kasstroom helpt mij onderzoeken welke groei nodig is om de koers te verklaren. Ik houd andere aannames zichtbaar constant. De koers onthult niet één unieke set marktverwachtingen.
 
-Ik zet de ingeprijsde groei naast wat het bedrijf heeft laten zien, en mijn bear, base en bull met het gewogen gemiddelde naast risico en alternatieven. Een vaste veiligheidsmarge of technische toets bepaalt niet automatisch of ik door moet. Voor een volledige waardering gebruik ik het winstmodel uit het [DCF-hoofdstuk](../../02-Manifesto/06-DCF-Model.md).
+Ik zet de ingeprijsde groei naast wat het bedrijf heeft laten zien en naast mijn eigen forecast, en de modelwaarde uit die forecast naast risico en alternatieven. Een vaste veiligheidsmarge of technische toets bepaalt niet automatisch of ik door moet. Voor een volledige waardering gebruik ik het winstmodel uit het [DCF-hoofdstuk](../../02-Manifesto/06-DCF-Model.md).
 
 ## Zes aanvullende onderzoeksvragen
 
@@ -114,4 +114,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

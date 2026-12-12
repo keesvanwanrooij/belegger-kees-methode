@@ -51,7 +51,7 @@ Alles in mijn analyseproces is een richtlijn. Ik mag ervan afwijken als de situa
 
 De elf hoofdstukken, de procedures, de bronnen en de prompts zijn leesbaar in Markdown. De documentatie is een werkversie die ik verder wil verbeteren door haar te gebruiken.
 
-De werkset bestaat uit **vijf Excel-werkboeken en twee Word-sjablonen**: universum, screening, snelle analyse, uitgebreide analyse en portefeuille, plus een blogpost en een onderzoeksrapport. Ze staan bij [Templates](05-Resources/Templates/README.md) als werkversie: de formules zijn in Excel gecontroleerd, een echte doorloop van de methode moet ze nog toetsen.
+De werkset bestaat uit **vijf Excel-werkboeken en drie Word-sjablonen**: universum, screening, snelle analyse, uitgebreide analyse en portefeuille, plus het oordeel bij de snelle analyse, een blogpost en een onderzoeksrapport. Ze staan bij [Templates](05-Resources/Templates/README.md) als werkversie: de formules zijn in Excel gecontroleerd, een echte doorloop van de methode moet ze nog toetsen.
 
 Er staat nog geen volledig uitgewerkt, gecontroleerd onderzoeksrapport in de openbare onderzoeksmap. Historische voorbeelden uit mijn eigen beleggingsreis staan met context in de [beleggingsfilosofie](02-Manifesto/01-Beleggingsfilosofie.md). De [Belegger Kees Insider Screener](05-Resources/Hulpmiddelen/README.md) is in ontwikkeling en wordt hier niet als werkende koppeling aangeboden.
 

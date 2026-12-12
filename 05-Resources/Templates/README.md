@@ -1,6 +1,6 @@
-# Templates: vijf Excel-werkboeken en twee Word-sjablonen
+# Templates: vijf Excel-werkboeken en drie Word-sjablonen
 
-Dit zijn de bestanden waarin ik mijn methode uitvoer. Elk Excel-werkboek begint met een tabblad Lees mij dat zegt waar het bestand voor is, hoe je het gebruikt en wat de kleuren betekenen. De uitleg staat daar, niet boven de tabellen, zodat alleen de kopregel vastgezet hoeft te zijn.
+Dit zijn de bestanden waarin ik mijn methode uitvoer. Elk Excel-werkboek begint met een tabblad Lees mij dat zegt waar het bestand voor is, hoe je het gebruikt en wat de kleuren betekenen. De uitleg staat daar, niet boven de tabellen, zodat alleen de kopregel vastgezet hoeft te zijn. Het werkboek voor de snelle analyse is de uitzondering: daar staat de uitleg bovenaan het tabblad notes, want zo werk ik er zelf in.
 
 Ik kopieer een template naar mijn privé werkmap, geef de kopie de naam van het bedrijf of de ronde, en vul die kopie in. De templates hier blijven leeg.
 
@@ -10,9 +10,10 @@ Ik kopieer een template naar mijn privé werkmap, geef de kopie de naam van het 
 | --- | --- | --- | --- |
 | [01-Universum.xlsx](01-Universum.xlsx) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) | Eén rij per bedrijf met onderzoeksfase, reden om te volgen, gekoppelde koersdata, een mini-waardering en de koopzone bij mijn rendementseis; een overzicht met tellingen en signalen; een onderhoudslijst | Werkversie, formules gecontroleerd |
 | [02-Screening.xlsx](02-Screening.xlsx) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Kandidaten met ticker, DeGiro-code, land, screener, sector, industrie, businessmodel, reden, risico en omzetmodel, met marktgegevens via het gegevenstype Aandelen; wisselkoersen op Fiat; een automatisch overzicht op Ronde; de acht universums en drie landenlijsten uit de [screeners](../Screeners/screeners.md) | Werkversie, in gebruik bij de ronde van september 2026 |
-| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | De zes fasen van de snelle analyse, de zestien checks, de verkorte omgekeerde DCF op de aangepaste vrije kasstroom en de pre-mortem | Werkversie, formules gecontroleerd |
+| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Drie tabbladen. main heeft de koers en het aantal aandelen. financials heeft de prestatieparameters, de jaarrekening per kwartaal en per jaar, de modelparameters, een forecast van tien jaar, de waardering en de omgekeerde DCF op de aangepaste vrije kasstroom. notes is voor wat ik las en welke keuzes ik maakte | Werkversie, gemaakt uit het werkboek van mijn eerste echte snelle analyse (december 2026) |
 | [04-Uitgebreide-Analyse.xlsx](04-Uitgebreide-Analyse.xlsx) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) en [4](../../03-Analyseproces/04-Waarderen.md) | Historie, ondernemingswaarde, drie scenario's, het model uit hoofdstuk 6.7, gevoeligheid, rode vlaggen, analisten, technisch en instap, controles | Werkversie, formules gecontroleerd |
 | [05-Portefeuille.xlsx](05-Portefeuille.xlsx) | [Stap 6](../../03-Analyseproces/06-Kopen-Aanhouden-Verkopen.md) | Posities met these, verkoopregel en signalen; transacties; cash en inleg | Werkversie, formules gecontroleerd |
+| [Snelle-Analyse.docx](Snelle-Analyse.docx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Mijn oordeel bij de snelle analyse: incheck, datasnapshot, business snap, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, management, de zestien checks, pre-mortem en keuze | Werkversie |
 | [Blogpost.docx](Blogpost.docx) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De korte aandelenanalyse: aanleiding, verdienmodel, cijfers, parametermodel, zorgen, open vraag, vraag aan de lezer, positie | Werkversie |
 | [Onderzoeksrapport.docx](Onderzoeksrapport.docx) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De acht hoofdstukken uit [hoofdstuk 9](../../02-Manifesto/09-Rapportage.md), een correctietabel en de publicatiecontrole | Werkversie |
 
@@ -31,7 +32,7 @@ Ik bouw mijn Excel-modellen met de standaardkleuren van Excel, zodat ik bij elk 
 
 De kleuren gelden alleen voor getallen. Tekst, zoals een ticker, een ISIN of een sectorindeling, blijft zwart en zonder opvulling. De kopregel is vet en staat vast, zonder het venster te splitsen. Lees mij legt deze kleuren in elk werkboek uit.
 
-De vijf templates hieronder hebben deze kleuren nog niet. Daarin is lichtblauw een invoercel, geen kleur een formule, lichtgeel een controlecel die In orde toont of een melding geeft, en grijs een kopregel. Ik zet ze om wanneer ik ze in Excel bijwerk.
+Het werkboek voor de snelle analyse heeft deze kleuren al. De andere vier hebben ze nog niet. Daarin is lichtblauw een invoercel, geen kleur een formule, lichtgeel een controlecel die In orde toont of een melding geeft, en grijs een kopregel. Ik zet ze om wanneer ik ze in Excel bijwerk.
 
 Het screeningwerkboek wijkt daarvan af. Dat heb ik zelf ingericht zoals ik een ronde werkelijk doe: geen kleurcodes, geen keuzelijsten en geen velden die mij tijdens het screenen niet helpen kiezen. Ik vul alleen Kandidaten in; Ronde rekent zichzelf uit.
 
@@ -63,4 +64,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 13 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

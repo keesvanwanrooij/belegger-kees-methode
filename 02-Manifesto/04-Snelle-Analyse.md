@@ -4,18 +4,21 @@ De snelle analyse is er om zo snel mogelijk te ontdekken of ik moet stoppen. Zo 
 
 De uitkomst is een volgorde van voorkeuren. Sommige bedrijven vallen af, andere blijven interessant voor later en één of enkele kandidaten krijgen meer aandacht. Je kunt deze analyse ook gebruiken om jouw eigen aandacht bewuster te verdelen.
 
-## 4.1 Zes fasen om een eerste beeld te vormen
+## 4.1 Zeven fasen om een eerste beeld te vormen
 
-Ik werk met een datafase en vijf beoordelingsfasen. Samen geven ze mij een eerste beeld van het bedrijf, de prijs, het risico en mijn eigen begrip. De [tien No Go checks en zes aanvullende vragen](../03-Analyseproces/Bijlagen/02-NoGo-Checks.md) kan ik hierbij gebruiken.
+Ik werk met twee fasen waarin ik gegevens verzamel en het bedrijf leer kennen, en vijf fasen waarin ik oordeel. Samen geven ze mij een eerste beeld van het bedrijf, de prijs, het risico en mijn eigen begrip. De [tien No Go checks en zes aanvullende vragen](../03-Analyseproces/Bijlagen/02-NoGo-Checks.md) kan ik hierbij gebruiken.
 
 | Fase | Wat ik onderzoek | Verband met de checks |
 |---|---|---|
 | 0. Datasnapshot | Identiteit, koersdatum, beurs, valuta, handelbaarheid en kerncijfers | Check 1 |
-| 1. Business snap | Verdienmodel, balans, winstgevendheid en kwaliteit van de cijfers | Checks 3, 6, 7 en 8 |
-| 2. Markt en groeiruimte | Groeidragers, omzetplafond en operationele hefboom | Checks 2 en 4 |
-| 3. Waardering | Verhouding tussen prijs en verwachtingen | Checks 5 en 10 |
-| 4. Prijs-kwaliteitmatrix | Verwacht intern rendement, risico en vergelijking met andere kansen | Check 9 en vragen 11 tot en met 14 |
-| 5. Management | Kapitaalallocatie, eigen belang en openbare communicatie | Vragen 15 en 16 |
+| 1. Lezen en overtypen | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening en een eerste omgekeerde DCF | Check 8 |
+| 2. Business snap | Verdienmodel, balans en winstgevendheid | Checks 3, 6 en 7 |
+| 3. Markt en groeiruimte | Groeidragers, omzetplafond en operationele hefboom | Checks 2 en 4 |
+| 4. Waardering | Verhouding tussen prijs en verwachtingen | Checks 5 en 10 |
+| 5. Prijs-kwaliteitmatrix | Risico, kwaliteit, prijs en vergelijking met andere kansen | Check 9 en vragen 11 tot en met 14 |
+| 6. Management | Kapitaalallocatie, eigen belang en openbare communicatie | Vragen 15 en 16 |
+
+De cijfers staan in één Excel-werkboek en mijn oordeel per onderwerp schrijf ik in één Word-document. Hoe dat eruitziet staat in [stap 2 van het analyseproces](../03-Analyseproces/02-Snel-Analyseren.md).
 
 Er staat geen kolom met fasen die automatisch beslissen. Het gaat om het totaalbeeld. Als één onderwerp een groot probleem oplevert, kan dat voldoende reden zijn om te stoppen. Een andere uitkomst kan aanleiding zijn om een bedrijf te blijven volgen.
 
@@ -23,13 +26,13 @@ Er staat geen kolom met fasen die automatisch beslissen. Het gaat om het totaalb
 
 Na de snelle analyse schrijf ik op hoe ik de kandidaat vergelijk met de andere kansen. Daarbij benoem ik wat mij aantrekt, waar de onzekerheid zit en welke vraag ik met verder onderzoek wil beantwoorden.
 
-Ik gebruik de prijs-kwaliteitmatrix als hulpmiddel. Een hoog verwacht intern rendement helpt alleen als ik voldoende vertrouwen heb in de aannames. Een minder spectaculair scenario kan mij meer aanspreken wanneer de risico's beter te begrijpen zijn.
+Ik gebruik de prijs-kwaliteitmatrix als hulpmiddel. Een hoge modelwaarde helpt alleen als ik voldoende vertrouwen heb in de aannames. Een minder spectaculaire uitkomst kan mij meer aanspreken wanneer de risico's beter te begrijpen zijn.
 
 De plek in de matrix is voorlopig. Ik kan na tien uur onderzoek een andere inschatting hebben dan na twee uur. Dat is precies waarom ik deze stap gebruik: ik wil mijn tijd besteden waar de combinatie van kans, risico en leeropbrengst mij het meest overtuigt.
 
 Ik kan de keuze bijvoorbeeld vastleggen als verder onderzoeken, volgen of afvallen. Een puntentotaal bepaalt die keuze niet. Ook een woord als Go zegt alleen dat ik verder wil met het onderzoek, niet dat er een aankoop uit moet volgen.
 
-## 4.3 Hoe ik de zes fasen gebruik
+## 4.3 Hoe ik de zeven fasen gebruik
 
 ### Fase 0: datasnapshot
 
@@ -37,7 +40,15 @@ Ik verzamel de gegevens waarmee ik weet naar welk aandeel ik kijk. Dat klinkt ee
 
 Naast de koers en de marktkapitalisatie leg ik de periode van de bedrijfsgegevens vast. Ik maak onderscheid tussen een boekjaar, een kwartaal en de laatste twaalf maanden. Waar informatie ontbreekt, zet ik dat erbij.
 
-### Fase 1: business snap
+### Fase 1: lezen en overtypen
+
+Voordat ik iets vind van een bedrijf, wil ik weten hoe het zichzelf uitlegt. Ik lees de kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bestuur beschrijft wat het bedrijf doet en hoe het jaar ging. Bij een Amerikaanse notering zijn dat in een 20-F Item 4 en Item 5, en in een 10-K Item 1 en Item 7.
+
+Tijdens het lezen typ ik de prestatieparameters over in Excel. Dat zijn de maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, de prijs per kamer of de bezetting. Daarna typ ik de resultatenrekening, de kasstroom en de balans over. Dat is veel werk, maar juist door het overtypen krijg ik gevoel voor het bedrijf. Ik zie welke post groeit, welke kosten meebewegen en waar een cijfer opeens niet past.
+
+Met die cijfers reken ik een eerste forecast en een eerste omgekeerde DCF: welke groei van de vrije kasstroom vraagt de koers? Dit is de grootste fase van de snelle analyse, want alles wat daarna komt bouwt op deze kennis. Snap ik de cijfers na het overtypen nog steeds niet, dan is dat zelf een reden om te stoppen.
+
+### Fase 2: business snap
 
 Ik probeer het verdienmodel in gewone taal te beschrijven. Welke klant betaalt waarvoor? Welke kosten zijn daarvoor nodig? Waar komt de winst vandaan en wat kan de continuïteit bedreigen?
 
@@ -45,31 +56,31 @@ Daarna kijk ik naar de balans en kasstroom. Schuld is pas goed te beoordelen als
 
 Cijfers zijn voor mij informatie, ongeacht waar ik ze tegenkom. Ik beoordeel wel waar ze vandaan komen en hoe zwaar ik erop kan leunen. Een onbekende herkomst kan een aanwijzing opleveren die ik verder wil uitzoeken. Het maakt het cijfer nog geen vaststaand gegeven.
 
-### Fase 2: markt en groeiruimte
+### Fase 3: markt en groeiruimte
 
 Ik schrijf de belangrijkste groeidragers uit. Bij een sportschoolketen kijk ik bijvoorbeeld naar clubs, leden per club en opbrengst per lid. Bij iedere variabele vraag ik mij af wat de ontwikkeling mogelijk maakt en waar de begrenzing zit.
 
 Ook kijk ik naar de kosten en investeringen die met die groei samenhangen. Nieuwe locaties openen kan omzet toevoegen, terwijl jonge locaties de gemiddelde marge tijdelijk drukken. Het onderscheid tussen bestaande en nieuwe activiteiten helpt om dat te begrijpen.
 
-Een marktschatting van het bedrijf zelf kan nuttig zijn. Ik wil wel weten hoe de markt is afgebakend en of een onafhankelijke bron een vergelijkbaar beeld geeft.
+Een marktschatting van het bedrijf zelf kan nuttig zijn. Ik wil wel weten hoe de markt is afgebakend en of een onafhankelijke bron een vergelijkbaar beeld geeft. Het plafond dat ik zo vind, gebruik ik daarna om mijn forecast uit fase 1 te toetsen.
 
-### Fase 3: waardering
+### Fase 4: waardering
 
-Ik onderzoek welke verwachtingen bij de huidige prijs kunnen passen. Eerst kijk ik of de koers-winstverhouding iets zegt: rente-inkomsten op een grote kaspositie of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken terwijl het dat zonder die posten niet is. Daarna gebruik ik een verkorte omgekeerde DCF op de aangepaste vrije kasstroom: welke groei over tien jaar verklaart de ondernemingswaarde van vandaag?
+Ik onderzoek welke verwachtingen bij de huidige prijs kunnen passen. Eerst kijk ik of de koers-winstverhouding iets zegt, want rente-inkomsten op een grote kaspositie of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken. Zonder die posten is het dat soms niet. Daarna stel ik mijn forecast uit fase 1 bij met wat ik in fase 2 en 3 heb geleerd. Ik reken de omgekeerde DCF op de aangepaste vrije kasstroom opnieuw: welke groei over tien jaar verklaart de ondernemingswaarde van vandaag?
 
 Er is niet één unieke verwachting uit een beurskoers af te lezen. Verschillende combinaties van groei, risico en eindwaarde kunnen dezelfde prijs geven. Ik gebruik deze berekening om mijn vragen scherper te maken.
 
-Daarna reken ik drie scenario's: bear (het slechtste jaar uit de geschiedenis van het bedrijf op de huidige kostenbasis), base (mijn eerste eigen verwachting) en bull (de doelen van het bedrijf worden gehaald), met een gewogen gemiddelde van 25, 50 en 25 procent. Dat is een modelwaarde, geen koersdoel. Het [waarderingshoofdstuk](06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom) legt uit hoe ik dat reken, en waarom de uitgebreide analyse een ander model gebruikt.
+Mijn forecast geeft één modelwaarde. Dat is geen koersdoel, maar de uitkomst van mijn aannames op een rekendatum. Een bear en een bull reken ik in de snelle analyse niet. Een goede base maken is al moeilijk genoeg, en een bear en een bull worden daarna al snel willekeurig. Dan ben ik eigenlijk aan het gokken. Het [waarderingshoofdstuk](06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom) legt uit hoe ik reken, en waarom de uitgebreide analyse een ander model met drie scenario's gebruikt.
 
-### Fase 4: prijs-kwaliteitmatrix
+### Fase 5: prijs-kwaliteitmatrix
 
-Ik vergelijk het aandeel met andere kansen op mijn lijst. Hoeveel rendement volgt uit mijn scenario en hoeveel vertrouwen heb ik in de ontwikkeling die daarvoor nodig is?
+Ik vergelijk het aandeel met andere kansen op mijn lijst. Hoe verhoudt de koers zich tot mijn modelwaarde en hoeveel vertrouwen heb ik in de ontwikkeling die daarvoor nodig is?
 
 Ik onderzoek ook het negatieve verhaal rond het aandeel, de bear case. Die zoek ik waar mogelijk in bestaande analyses en openbare argumenten. Ik wil begrijpen welke zorgen terecht zijn en welke risico's naar mijn inschatting te zwaar worden gewogen.
 
 Als ik het marktverhaal niet overtuigend kan weerleggen, betekent dat niet automatisch dat de markt bewezen gelijk heeft. Het betekent dat mijn eigen onderbouwing op dat punt nog niet voldoende is.
 
-### Fase 5: management
+### Fase 6: management
 
 Ik vergelijk doelen van het bestuur met wat later is gerealiseerd. Ook kijk ik naar investeringen, overnames, aandeleninkoop, beloning en insidertransacties.
 
@@ -79,7 +90,7 @@ Ik lees en luister openbare communicatie terug. Ik noteer een citaat met vindpla
 
 ## 4.4 AI tijdens de snelle analyse
 
-AI helpt mij sneller informatie te verzamelen en te analyseren. Ik kan het gebruiken voor een datasnapshot, een eerste beschrijving van het verdienmodel, een samenvatting van argumenten en hulp bij berekeningen.
+AI helpt mij sneller informatie te verzamelen en te analyseren. Ik kan het gebruiken voor een datasnapshot, een eerste beschrijving van het verdienmodel, een samenvatting van argumenten en hulp bij berekeningen. Het lezen en overtypen in fase 1 doe ik zelf, want daar zit het leren.
 
 De [promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) volgt deze onderdelen. Ik vraag om onderscheid tussen gevonden informatie, afgeleide berekeningen, aannames en wat niet kon worden vastgesteld.
 
@@ -113,6 +124,8 @@ De watchlist gebruik ik voor een afgerond dossier met een koopzone waarvoor de p
 
 Bijgewerkt op 10 september 2026: de verplichte puntenscore en automatische uitsluiting per fase zijn vervangen door vergelijking, voorkeur en een expliciete onderzoeksvraag.
 
+Bijgewerkt op 12 december 2026: er is een nieuwe fase 1, lezen en overtypen, en de fasen daarna schuiven één plek op. De snelle analyse rekent niet meer met bear, base en bull maar met één onderbouwde base. De cijfers staan in één werkboek en het oordeel in één Word-document.
+
 ## Verder lezen
 
 [Alle hoofdstukken](README.md) · [De Belegger Kees Methode](../README.md) · [Bronnen en redactionele werkwijze](../01-Docs/README.md)
@@ -121,4 +134,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

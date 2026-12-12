@@ -12,9 +12,9 @@ Minder dan vijftig overtuigende namen kan ook een goede uitkomst zijn. Ik vul de
 
 Ik weet of ik moet stoppen. Blijft de kandidaat overeind, dan begrijp ik de eerste kans en de belangrijkste belemmeringen voldoende om te kiezen of ik hier mijn volgende ongeveer twintig onderzoeksuren aan wil besteden. Ik vergelijk de kandidaat met de andere mogelijkheden.
 
-De zes gebruikelijke onderdelen zijn gegevensoverzicht, bedrijfsmodel, markt en groeiruimte, eerste waardering, prijs-kwaliteitafweging en bestuur. Een belangrijke vroege bevinding kan verdere uitwerking overbodig maken.
+De zeven gebruikelijke onderdelen zijn gegevensoverzicht, lezen en overtypen, bedrijfsmodel, markt en groeiruimte, eerste waardering, prijs-kwaliteitafweging en bestuur. Na het overtypen staan de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom, een forecast en de omgekeerde DCF in het werkboek. Een belangrijke vroege bevinding kan verdere uitwerking overbodig maken.
 
-Ik sluit af met mijn afweging, belangrijkste onzekerheid, voorkeursvolgorde en volgende stap. Voor dieper onderzoek werk ik doorgaans een pre-mortem uit: een geloofwaardig bedacht verhaal waarin het tegenvalt, met gebeurtenis, periode, meetbaar gevolg en vroeg signaal.
+Ik sluit in het Word-document af met mijn afweging, belangrijkste onzekerheid, voorkeursvolgorde en volgende stap. Voor dieper onderzoek werk ik doorgaans een pre-mortem uit: een geloofwaardig bedacht verhaal waarin het tegenvalt, met gebeurtenis, periode, meetbaar gevolg en vroeg signaal.
 
 ## Uitgebreide analyse
 
@@ -42,7 +42,7 @@ Een intern bruikbaar dossier is nog niet automatisch publicatieklaar. Voor een o
 
 ## Tijd en uitzonderingen
 
-Het kiezen uit de lijst moet snel gaan en een snelle analyse kost enkele uren. Dieper onderzoek kan ongeveer twintig uur vragen en soms aanzienlijk meer. Tijdsindicaties helpen mij kiezen; zij zijn geen verplichte tijdslimieten.
+Het kiezen uit de lijst moet snel gaan en een snelle analyse kost ongeveer acht uur. Dieper onderzoek kan ongeveer twintig uur vragen en soms aanzienlijk meer. Tijdsindicaties helpen mij kiezen; zij zijn geen verplichte tijdslimieten.
 
 Als een andere uitkomst of volgorde beter past, leg ik uit waarom. Dan blijft de methode een bruikbaar hulpmiddel.
 
@@ -54,4 +54,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

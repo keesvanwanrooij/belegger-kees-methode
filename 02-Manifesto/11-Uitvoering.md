@@ -8,7 +8,7 @@ Tijd is mijn grootste bezit. Ik besteed mijn analysetijd aan vragen die mijn afw
 
 Ik hoef niet eerst ieder hulpmiddel perfect te maken. Ik kan beginnen met een kandidaat, een duidelijk geformuleerde vraag en een plek om informatie en mijn afweging vast te leggen.
 
-De werkwijze gebruikt vijf Excel-werkboeken en twee Word-sjablonen: universum, screening, snelle analyse, uitgebreide analyse en portefeuille, plus een blogpost en een onderzoeksrapport. Technische analyse is een tabblad in de uitgebreide analyse.
+De werkwijze gebruikt vijf Excel-werkboeken en drie Word-sjablonen: universum, screening, snelle analyse, uitgebreide analyse en portefeuille, plus het oordeel bij de snelle analyse, een blogpost en een onderzoeksrapport. Technische analyse is een tabblad in de uitgebreide analyse.
 
 Ze staan bij [Templates](../05-Resources/Templates/README.md) als werkversie. De formules zijn in Excel gecontroleerd; een echte doorloop van de methode moet nog laten zien wat er in de praktijk ontbreekt. Ik maak dat onderscheid zichtbaar, zodat een lezer weet wat al te gebruiken is en wat nog getoetst wordt.
 
@@ -26,7 +26,7 @@ Bij de start van een werksessie kijk ik wat de meeste aandacht verdient. Is er b
 
 Ik gebruik die vragen als volgorde van aandacht, niet als een lijst die altijd boven mijn eigen oordeel staat. Een nieuwe gebeurtenis kan de prioriteit veranderen.
 
-In twintig minuten kan ik een bron controleren of een concrete vraag uitwerken. Voor een snelle analyse reserveer ik doorgaans enkele uren. Daarna beslis ik of ik ongeveer twintig uur verder onderzoek aan deze kandidaat wil besteden, vergeleken met de alternatieven.
+In twintig minuten kan ik een bron controleren of een concrete vraag uitwerken. Voor een snelle analyse reserveer ik ongeveer acht uur, waarvan het lezen en overtypen het grootste deel is. Daarna beslis ik of ik ongeveer twintig uur verder onderzoek aan deze kandidaat wil besteden, vergeleken met de alternatieven.
 
 Die twintig uur is geen beloofde doorlooptijd voor ieder aandeel. Een ingewikkeld bedrijf of een belangrijk open punt kan veel meer tijd vragen. Ik wil dan bewust besluiten of de extra tijd nog zinvol is.
 
@@ -80,4 +80,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

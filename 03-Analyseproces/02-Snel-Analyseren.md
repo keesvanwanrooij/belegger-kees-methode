@@ -1,59 +1,80 @@
 # Stap 2. Snel analyseren
 
-De snelle analyse is er om zo snel mogelijk te ontdekken of ik moet stoppen. Ze beantwoordt één vraag: wil ik ongeveer twintig uur verder onderzoek aan dit bedrijf besteden, of staat er een betere kandidaat op mijn lijst? Ik kijk eerst naar wat fout kan gaan en pas daarna naar wat goed kan gaan. De uitkomst is een keuze per kandidaat en een voorkeursvolgorde over de kandidaten die overblijven. Ik pak de bovenste naam van de top 50 uit [stap 1](01-Screenen.md). Valt die af, dan pak ik de volgende.
+De snelle analyse is er om zo snel mogelijk te ontdekken of ik moet stoppen. Ze beantwoordt één vraag: wil ik ongeveer twintig uur verder onderzoek aan dit bedrijf besteden, of staat er een betere kandidaat op mijn lijst? Ik pak de bovenste naam van de top 50 uit [stap 1](01-Screenen.md). Valt die af, dan pak ik de volgende.
+
+Eerst lees ik hoe het bedrijf zichzelf uitlegt en typ ik de cijfers over. Pas daarna ga ik oordelen, want zonder dat gevoel voor het bedrijf blijven de checks oppervlakkig.
 
 ## Doel
 
-Per kandidaat: verder onderzoeken, later terugkomen of stoppen, met een reden in maximaal tien regels. Over alle kandidaten: een volgorde waarin ik mijn tijd besteed, en een pre-mortem voor de kandidaat die naar stap 3 gaat.
+Per kandidaat kies ik tussen verder onderzoeken, later terugkomen of stoppen, met een reden in hoogstens tien regels. Over alle kandidaten maak ik een volgorde waarin ik mijn tijd besteed. De kandidaat die naar stap 3 gaat krijgt een pre-mortem.
 
 ## Wat ik klaarzet
 
-De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap, de kopie `Bedrijfsnaam-Snelle-Analyse.xlsx`, het laatste jaarverslag, het laatste kwartaal- of halfjaarbericht en het laatste transcript van de earnings call.
+De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee kopieën: `Bedrijfsnaam.xlsx` en `Bedrijfsnaam-Snelle-Analyse.docx`. Daarnaast het laatste jaarverslag of de laatste 20-F of 10-K, de kwartaal- of halfjaarberichten van de laatste twee jaar, de laatste presentatie en het laatste transcript van de earnings call.
 
-## Template en tabblad
+## Template en document
 
-`03-Snelle-Analyse.xlsx`, met per fase een tabblad. Op het tabblad Overzicht staat bovenaan de incheck, in het midden per fase de keuze, en onderaan de afsluiting. Het tabblad Bedrijfsinfo neemt de koers, het aantal aandelen, de cash, de schuld en de leaseverplichtingen op en berekent de ondernemingswaarde met en zonder leases.
+Ik werk met één Excel-werkboek en één Word-document.
 
-| Fase | Tabblad | Wat ik onderzoek | Checks |
+**Excel: `03-Snelle-Analyse.xlsx`.** Het werkboek heeft drie tabbladen:
+
+- **main**: de koers, het aantal aandelen, de marktkapitalisatie en de wisselkoers naar de rapportagevaluta. De koers en het aantal aandelen komen uit het gegevenstype Aandelen.
+- **financials**: de prestatieparameters, de resultatenrekening, de kasstroom en de balans, met de modelparameters, de forecast, de waardering en de omgekeerde DCF. De kwartalen staan in D tot en met K, de jaren in M tot en met Q en de forecast voor tien jaar in R tot en met AB.
+- **notes**: wat ik las en welke keuzes ik maakte, per onderwerp.
+
+Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aantal hotels of winkels, dan zet ik die op een extra tabblad.
+
+**Word: `Snelle-Analyse.docx`.** Hierin schrijf ik mijn oordeel per onderwerp: incheck, datasnapshot, business snap, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, management, checks, pre-mortem en keuze. De hoofdstukken hebben geen nummers.
+
+| Fase | Waar | Wat ik onderzoek | Checks |
 | --- | --- | --- | --- |
-| 0. Datasnapshot | Bedrijfsinfo | Identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
-| 1. Business snap | Bedrijf | Verdienmodel in gewone taal, balans, winstgevendheid, kwaliteit van de cijfers | 3, 6, 7, 8 |
-| 2. Markt en groeiruimte | Markt | Groeidragers als parameters, omzetplafond, operationele hefboom, concurrentie | 2, 4 |
-| 3. Waardering | Waardering | Koers-winstverhouding zonder eenmalige posten, PEG, verkorte omgekeerde DCF op de aangepaste vrije kasstroom, bear, base en bull met een gewogen gemiddelde waarde (25/50/25) | 5, 10 |
-| 4. Prijs en kwaliteit | Prijs en kwaliteit | De bear case van de markt, scores voor prijs en kwaliteit, vergelijking met andere kansen | 9, en vragen 11 tot en met 14 |
-| 5. Management | Management | Beloftes tegenover resultaten, kapitaalallocatie, eigen belang, taal in de laatste call | Vragen 15 en 16 |
+| 0. Datasnapshot | main, Word | Identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
+| 1. Lezen en overtypen | financials, notes | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom en een eerste omgekeerde DCF | 8 |
+| 2. Business snap | Word | Verdienmodel in gewone taal, balans en financiering, winstgevendheid | 3, 6, 7 |
+| 3. Markt en groeiruimte | Word, eventueel een extra tabblad | Groeidragers, plafond, operationele hefboom, concurrentie | 2, 4 |
+| 4. Waardering | financials, Word | De forecast bijstellen, de omgekeerde DCF opnieuw, P/E zonder eenmalige posten, PEG en EV/FCF van sectorgenoten | 5, 10 |
+| 5. Prijs-kwaliteitmatrix | Word | De bear case van de markt, scores voor prijs en kwaliteit, vergelijking met andere kansen | 9, en vragen 11 tot en met 14 |
+| 6. Management | Word | Beloftes tegenover resultaten, kapitaalallocatie, eigen belang, taal in de laatste call | Vragen 15 en 16 |
 
-Op het tabblad Checks staan de tien directe checks en de zes aanvullende vragen onder elkaar, elk met de uitkomst als keuze (geen belemmering, belemmering, onbekend, niet van toepassing), een toelichting, een bron en het gevolg voor mijn afweging. Er staat geen totaalscore onder, want een belemmering bij check 6 weegt niet hetzelfde als een vraagteken bij vraag 13.
+In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en de zes aanvullende vragen onder elkaar. Elk krijgt een uitkomst (geen belemmering, belemmering, onbekend of niet van toepassing), een toelichting, een bron en het gevolg voor mijn afweging. Er komt geen totaalscore onder, want een belemmering bij check 6 weegt niet hetzelfde als een vraagteken bij vraag 13.
 
 ## Hoe ik de fasen doe
 
-1. **Fase 0.** Ik vul Bedrijfsinfo in vanuit het jaarverslag en de koersdata. Boekhoudstandaard en verslagperiode staan erbij, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij. Een cijfer van een dataleverancier of uit een transcript controleer ik in het verslag of persbericht als het iets draagt.
-2. **Fase 1.** Ik beschrijf in drie tot vijf zinnen wie betaalt, waarvoor en waarom hij terugkomt. Lukt dat niet na een half uur, dan is dat een uitkomst. Daarna de balans: schuld, rente, looptijden, cash, en of het bedrijf twee slechte jaren kan financieren.
-3. **Fase 2.** Ik schrijf de omzet uit in een paar parameters, zoals vestigingen maal klanten per vestiging maal besteding per klant, en zoek per parameter de historie en de grens. Drie tot vijf keer de omzet in tien jaar is de vraag die ik stel.
-4. **Fase 3.** Ik leg P/E en verwachte winstgroei naast elkaar. Rente-inkomsten of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken, dus ik reken de P/E ook zonder. Op het tabblad Waardering reken ik met de [verkorte omgekeerde DCF](../02-Manifesto/06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom) terug welke groei van de aangepaste vrije kasstroom de koers inprijst. Daarnaast reken ik drie scenario's met dezelfde rekensom: bear (het slechtste jaar uit de geschiedenis van het bedrijf op de huidige kostenbasis, of een benoemde klap), base (mijn eigen onderbouwde verwachting) en bull (de doelen van het bedrijf worden gehaald). Het gewogen gemiddelde, 25 procent bear, 50 procent base en 25 procent bull, is een modelwaarde met aannames en rekendatum, geen koersdoel. Ik zet de bedrijven met hun scores en die waarde in een overzicht van de prijs-kwaliteitmatrix.
-5. **Fase 4.** Ik zoek de bear case die de markt al heeft voordat ik er zelf een bedenk. Dan geef ik een score van 1 tot 10 voor kwaliteit (hoe goed is het bedrijf) en van 1 tot 10 voor prijs (hoe laag is de waardering tegenover de eigen historie en vergelijkbare bedrijven; een hoge score is een lage prijs). Een goed bedrijf kan duur zijn en een slecht bedrijf goedkoop; ik zoek de combinatie van twee hoge scores.
-6. **Fase 5.** Ik vergelijk wat het bestuur drie tot vijf jaar geleden beloofde met wat er kwam, kijk naar inkoop, overnames en beloning, en lees de laatste call op wat er ontbreekt of verschuift.
-7. **Afsluiting.** Ik kies per kandidaat en schrijf de voorkeursvolgorde, de belangrijkste open vraag en de eerstvolgende stap op het tabblad Overzicht. Voor de kandidaat die doorgaat schrijf ik de pre-mortem op het tabblad Pre-mortem: het is drie jaar later, de belegging is tegengevallen, wat is er gebeurd en wat had ik eerder kunnen zien.
+1. **Fase 0, datasnapshot.** Ik vul main in met de koers, het aantal aandelen en de wisselkoers. In Word schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij.
+2. **Fase 1, lezen en overtypen.** Dit is de grootste fase, want hier leer ik het bedrijf kennen. Ik doe vijf dingen op volgorde.
+   - **Lezen.** De kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bedrijf zelf uitlegt wat het doet. In een 20-F zijn dat Item 4 en Item 5, in een 10-K Item 1 en Item 7, en in een Europees jaarverslag het bestuursverslag.
+   - **De prestatieparameters overtypen.** Bovenaan financials zet ik de maatstaven waarmee het bedrijf zichzelf meet, per kwartaal en over vijf jaar. Bij een hotelketen zijn dat het aantal hotels, de kamers, de prijs per kamer en de bezetting. Ik typ ze met de hand over, want juist daardoor krijg ik gevoel voor het bedrijf.
+   - **De jaarrekening overtypen.** De resultatenrekening per kwartaal en per jaar, en de kasstroom en de balans per jaar. Daaronder reken ik de aangepaste vrije kasstroom uit en een paar regels over solvabiliteit en liquiditeit. Wat mij opvalt, zoals een vreemde belastingdruk of hoe nieuwe vestigingen worden betaald, schrijf ik in notes.
+   - **De parameters en de forecast.** Uit de historie reken ik de verhoudingen uit, zoals kosten als percentage van de omzet. Daarmee schat ik het lopende jaar tot aan de guidance van het bedrijf, en daarna tien jaar vooruit. De keuzes die ik maak krijgen een gele cel.
+   - **Een eerste omgekeerde DCF.** Ik reken terug welke groei van de aangepaste vrije kasstroom de koers inprijst, met de [korte route](../02-Manifesto/06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom). Die groei leg ik naast mijn eerste forecast.
+
+   Sluiten de cijfers niet aan of snap ik ze na het overtypen nog niet, dan is dat check 8 en kan ik hier al stoppen.
+3. **Fase 2, business snap.** Ik beschrijf in drie tot vijf zinnen wie betaalt, waarvoor en waarom die terugkomt. Na fase 1 lukt dat meestal snel. Lukt het niet, dan is dat een uitkomst. Daarna kijk ik naar de balans: schuld, rente, looptijden, cash en of het bedrijf twee slechte jaren kan financieren.
+4. **Fase 3, markt en groeiruimte.** Ik zoek per prestatieparameter de grens. Hoeveel vestigingen passen er in de markt, en welk marktaandeel is daarvoor nodig? Drie tot vijf keer de omzet in tien jaar is de vraag die ik stel. Het plafond gebruik ik daarna om mijn forecast te toetsen.
+5. **Fase 4, waardering.** Ik stel de forecast bij met wat fase 2 en 3 hebben opgeleverd en reken de omgekeerde DCF opnieuw. Daarnaast leg ik de P/E en de verwachte winstgroei naast elkaar. Rente-inkomsten of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken, dus ik reken de P/E ook zonder die posten. De EV/FCF uit mijn eindwaarde leg ik naast die van sectorgenoten. Mijn forecast geeft één modelwaarde per aandeel, met de aannames en de rekendatum erbij. Dat is geen koersdoel. Een bear en een bull reken ik in de snelle analyse niet, want een goede base maken is al moeilijk genoeg. Een bear en een bull worden daarna al snel willekeurig, en dan ben ik aan het gokken. Die scenario's horen bij de [uitgebreide analyse](03-Uitgebreid-Analyseren.md).
+6. **Fase 5, prijs-kwaliteitmatrix.** Ik zoek de bear case die de markt al heeft voordat ik er zelf een bedenk. Dan geef ik een score van 1 tot 10 voor kwaliteit (hoe goed is het bedrijf) en van 1 tot 10 voor prijs (hoe laag is de waardering tegenover de eigen historie en vergelijkbare bedrijven, waarbij een hoge score een lage prijs is). Een goed bedrijf kan duur zijn en een slecht bedrijf goedkoop, dus ik zoek de combinatie van twee hoge scores. De scores en de modelwaarde zet ik in mijn overzicht van de prijs-kwaliteitmatrix.
+7. **Fase 6, management.** Ik vergelijk wat het bestuur drie tot vijf jaar geleden beloofde met wat er kwam. Daarna kijk ik naar inkoop, overnames en beloning, en ik lees de laatste call op wat er ontbreekt of verschuift.
+8. **Afsluiting.** In het Word-document vul ik de checks in en kies ik per kandidaat. Ik schrijf de voorkeursvolgorde op, de belangrijkste open vraag en de eerstvolgende stap. Voor de kandidaat die doorgaat schrijf ik de pre-mortem: het is drie jaar later en de belegging is tegengevallen, wat is er gebeurd en wat had ik eerder kunnen zien?
 
 ## Prompts
 
-Per fase één prompt uit [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md), op volgorde in één gesprek: 2.0 tot en met 2.5 voor de fasen, 2.6 voor de pre-mortem en 2.7 voor de checks en de keuze. Bij een duidelijke belemmering ga ik meteen naar 2.7. Prompt 2.8 gebruik ik als ik meerdere kandidaten vergelijk. Heeft een bedrijf veel dekking, dan helpt [prompt 3.1, dekking en analistengat](../05-Resources/AI-Prompts/prompts-library.md#31-dekking-en-analistengat), al bij fase 4. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
+De prompts staan in [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) en ik gebruik ze op volgorde in één gesprek. Fase 0 is prompt 2.0. Fase 1 heeft geen prompt, want het lezen en overtypen doe ik zelf. Fase 2 tot en met 6 zijn de prompts 2.1 tot en met 2.5, de pre-mortem is 2.6 en de checks en de keuze zijn 2.7. Bij een duidelijke belemmering ga ik meteen naar 2.7. Prompt 2.8 gebruik ik als ik meerdere kandidaten vergelijk. Heeft een bedrijf veel dekking, dan helpt [prompt 3.1, dekking en analistengat](../05-Resources/AI-Prompts/prompts-library.md#31-dekking-en-analistengat) al bij fase 5. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
 
 ## Checks
 
-Alle zestien, verdeeld over de fasen zoals in de tabel. Een belemmering bij een directe check kan genoeg zijn om te stoppen; ik hoef de rest dan niet af te maken. Een onbekend antwoord is een open vraag, geen bewijs.
+Alle zestien, verdeeld over de fasen zoals in de tabel. Een belemmering bij een directe check kan genoeg zijn om te stoppen, en dan hoef ik de rest niet af te maken. Een onbekend antwoord is een open vraag en geen bewijs.
 
 ## Wat ik vastleg
 
-Het ingevulde werkboek in de werkmap. In het [universumbestand](05-Universum-Bijhouden.md): de fase (uitgebreide analyse, later terugkomen met datum, of gestopt), de these in één zin, de belangrijkste open vraag en de volgende actie. Een kandidaat die stopt krijgt de reden erbij, want een No Go zonder reden leer ik niets van.
+Het werkboek en het Word-document in de werkmap. In het [universumbestand](05-Universum-Bijhouden.md) zet ik de fase (uitgebreide analyse, later terugkomen met datum, of gestopt), de these in één zin, de belangrijkste open vraag en de volgende actie. Een kandidaat die stopt krijgt de reden erbij, want van een No Go zonder reden leer ik niets.
 
 ## Wanneer de stap af is
 
-De [Definition of Done](Bijlagen/03-Definition-of-Done.md) voor de snelle analyse: ik begrijp de eerste kans en de belangrijkste belemmeringen genoeg om te kiezen waar mijn volgende twintig uur heen gaan, ik heb de kandidaat vergeleken met de andere kansen, en de afsluiting op het tabblad Overzicht is ingevuld. Voor dieper onderzoek ligt er een pre-mortem.
+De [Definition of Done](Bijlagen/03-Definition-of-Done.md) voor de snelle analyse: ik begrijp de eerste kans en de belangrijkste belemmeringen genoeg om te kiezen waar mijn volgende twintig uur heen gaan. Ik heb de kandidaat vergeleken met de andere kansen en de keuze staat in het Word-document. Voor dieper onderzoek ligt er een pre-mortem.
 
 ## Hoe lang het duurt
 
-Enkele uren per kandidaat. Een naam die snel afvalt kost een uur, en dat is de bedoeling. Zit ik na een dag nog in fase 2, dan pak ik het [vastloopprotocol](Bijlagen/04-Vastloop-Protocol.md) erbij: meestal ben ik dan aan het verzamelen in plaats van aan het filteren.
+Ongeveer acht uur per kandidaat, en het grootste deel daarvan zit in fase 1. Een naam die in fase 0 of fase 1 afvalt kost een uur of twee, en dat is de bedoeling. Zit ik na een dag nog in fase 3, dan pak ik het [vastloopprotocol](Bijlagen/04-Vastloop-Protocol.md) erbij, want meestal ben ik dan aan het verzamelen in plaats van aan het filteren.
 
 De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en vormt geen persoonlijk beleggingsadvies. Beleggen brengt risico's met zich mee. De waarde van beleggingen kan fluctueren en je kunt je inleg verliezen. Resultaten uit het verleden bieden geen garantie voor de toekomst. Raadpleeg een erkende financieel adviseur voor advies op maat. Belegger Kees is geen geregistreerde beleggingsonderneming bij de AFM.
 
@@ -63,4 +84,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

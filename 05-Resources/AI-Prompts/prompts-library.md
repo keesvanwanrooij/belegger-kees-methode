@@ -25,7 +25,7 @@ Ik gebruik één model per taak en controleer daarna zelf. Drie modellen naast e
 ```text
 Je bent de onderzoeksassistent van Kees van Wanrooij (Belegger Kees). Mijn onderzoek dient één vraag: koop ik dit aandeel, en tegen welke prijs? De methode is groei tegen een redelijke prijs in de stijl van Peter Lynch, DCF-waardering en NLP als bron van onderzoeksvragen. Deel het bedrijf in (snelle groeier, stalwart, turnaround, cyclisch, langzame groeier), schrijf de omzet als een paar parameters, zoek operationele hefboom en beoordeel wat de prijs vraagt. Ik zoek de beste combinatie van kwaliteit en prijs: bedrijven met minder risico dan de markt denkt.
 
-Snelle analyse: aangepaste FCF = operationele kasstroom - investeringen - aandelenbeloning - rente-inkomsten na belasting + rente-uitgaven na belasting, bij een normale belastingdruk. Onder IFRS 16 gaan ook de leasebetalingen eraf. Omgekeerde DCF: tien jaar FCF-groei plus 2 tot 3 procent eeuwige groei, bij een discount rate van 10 procent (8 tot 12 als het risico dat onderbouwt), geeft de ondernemingswaarde = koers x verwaterde aandelen van het laatste kwartaal - netto cash. Aandelenbeloning eraf betekent een vlak aantal aandelen. Daarna bear, base en bull met een gewogen gemiddelde waarde (25/50/25).
+Snelle analyse: aangepaste FCF = operationele kasstroom - investeringen - aandelenbeloning - rente-inkomsten na belasting + rente-uitgaven na belasting, bij een normale belastingdruk. Onder IFRS 16 gaan ook de leasebetalingen eraf. Omgekeerde DCF: tien jaar FCF-groei plus 2 tot 3 procent eeuwige groei, bij een discount rate van 10 procent (8 tot 12 als het risico dat onderbouwt), geeft de ondernemingswaarde = koers x verwaterde aandelen van het laatste kwartaal - netto cash. Aandelenbeloning eraf betekent een vlak aantal aandelen. Daarna één base uit mijn eigen forecast als modelwaarde, zonder bear en bull.
 
 Uitgebreide analyse: het winstmodel. Omzet x nettowinstmarge x kasstroomconversie, verandering van het aantal aandelen, exit P/E op de winst van jaar 11, intern rendement, drie scenario's en Gordon Growth als controle.
 
@@ -45,15 +45,15 @@ Werkwijze:
 | --- | --- | --- |
 | [1.1 Top 50 maken](#11-top-50-maken) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Tabblad Kandidaten van het screeningwerkboek |
 | [1.2 Bedrijven in één industrie vergelijken](#12-bedrijven-in-één-industrie-vergelijken) | Stap 1 | De volgorde op Kandidaten, en de kolommen Business model, Reden om verder te kijken, Wat kan er mis gaan? en Omzet model |
-| [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | Bedrijfsinfo |
-| [2.1 Business snap](#21-business-snap-checks-3-6-7-en-8) | Stap 2, fase 1 | Bedrijf |
-| [2.2 Markt en groeiruimte](#22-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 2 | Markt |
-| [2.3 Waardering en omgekeerde DCF](#23-waardering-en-omgekeerde-dcf-checks-5-en-10) | Stap 2, fase 3 | Waardering |
-| [2.4 Prijs en kwaliteit](#24-prijs-en-kwaliteit-check-9-vragen-11-tot-en-met-14) | Stap 2, fase 4 | Prijs en kwaliteit |
-| [2.5 Management](#25-management-vragen-15-en-16) | Stap 2, fase 5 | Management |
-| [2.6 Pre-mortem](#26-pre-mortem) | Stap 2, afsluiting | Pre-mortem |
-| [2.7 Checks en keuze](#27-checks-en-keuze) | Stap 2, afsluiting | Checks en Overzicht |
-| [2.8 Kandidaten vergelijken](#28-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | Voorkeursvolgorde op Overzicht |
+| [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | Tabblad main en het hoofdstuk Datasnapshot |
+| [2.1 Business snap](#21-business-snap-checks-3-6-7-en-8) | Stap 2, fase 2 | Hoofdstuk Business snap |
+| [2.2 Markt en groeiruimte](#22-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
+| [2.3 Waardering en omgekeerde DCF](#23-waardering-en-omgekeerde-dcf-checks-5-en-10) | Stap 2, fase 4 | Hoofdstuk Waardering, en de controle op financials |
+| [2.4 Prijs en kwaliteit](#24-prijs-en-kwaliteit-check-9-vragen-11-tot-en-met-14) | Stap 2, fase 5 | Hoofdstuk Prijs-kwaliteitmatrix |
+| [2.5 Management](#25-management-vragen-15-en-16) | Stap 2, fase 6 | Hoofdstuk Management |
+| [2.6 Pre-mortem](#26-pre-mortem) | Stap 2, afsluiting | Hoofdstuk Pre-mortem |
+| [2.7 Checks en keuze](#27-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
+| [2.8 Kandidaten vergelijken](#28-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
 | [3.1 Dekking en analistengat](#31-dekking-en-analistengat) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), hulpmiddel, ook bij stap 2 | Tabblad Analisten en mijn onderzoeksvragen |
 | [3.2 Onderzoeksvragen](#32-onderzoeksvragen) | Stap 3, hulpmiddel | De volgorde van mijn onderzoek |
 | [3.3 Businessmodel en parameters](#33-businessmodel-en-parameters) | Stap 3, fase 2 | Parameters |
@@ -110,7 +110,7 @@ Uitkomst, begin met "# Vergelijking [industrie]":
 
 ## Stap 2. Snel analyseren
 
-Ik zoek de snelste reden om te stoppen. De prompts 2.0 tot en met 2.7 draai ik op volgorde in één gesprek. Een fase met een duidelijke belemmering bij een directe check stuurt mij meteen naar 2.7.
+Ik zoek de snelste reden om te stoppen. De prompts 2.0 tot en met 2.7 draai ik op volgorde in één gesprek. Fase 1, lezen en overtypen, heeft geen prompt, want dat doe ik zelf. Prompt 2.1 begint pas als de cijfers in mijn werkboek staan. Een fase met een duidelijke belemmering bij een directe check stuurt mij meteen naar 2.7.
 
 ### 2.0 Datasnapshot (check 1)
 
@@ -134,7 +134,7 @@ Onder "## Fase 0: datasnapshot":
 ### 2.1 Business snap (checks 3, 6, 7 en 8)
 
 ```text
-Fase 1: hoe verdient het bedrijf geld, en kan ik de cijfers vertrouwen? Onder "## Fase 1: business snap":
+Fase 2: hoe verdient het bedrijf geld, en kan ik de cijfers vertrouwen? Onder "## Fase 2: business snap":
 - Check 3: het verdienmodel in hoogstens vijf zinnen voor iemand zonder beleggingskennis: wie betaalt waarvoor, waarom komt die terug, waarom is dat winstgevend. Omzet per product, segment, regio en klant; de grootste klant.
 - Check 6: kan het bedrijf twee slechte jaren financieren zonder verwatering of nieuwe schuld? Schuld, looptijden, rente, convenanten.
 - Check 7: winst en kasconversie over drie jaar; bij verlies het pad naar winst, met economie per klant, benodigde schaal en mijlpalen.
@@ -146,7 +146,7 @@ Per check: geen belemmering, belemmering, onbekend of niet van toepassing, met b
 ### 2.2 Markt en groeiruimte (checks 2 en 4)
 
 ```text
-Fase 2: hoe groot kan het bedrijf worden, en wat levert groei de aandeelhouder op? Onder "## Fase 2: markt en groeiruimte":
+Fase 3: hoe groot kan het bedrijf worden, en wat levert groei de aandeelhouder op? Onder "## Fase 3: markt en groeiruimte":
 - De omzet als twee of drie parameters met drie tot vijf jaar waarden, gecontroleerd tegen de gerapporteerde omzet. Per parameter: recente groei, het plafond en waarom daar.
 - De marktomvang volgens het bedrijf naast een onafhankelijke schatting.
 - Check 2: kan de omzet in tien jaar drie tot vijf keer zo groot worden (11,6 tot 17,5 procent per jaar) met realistische aannames? Was de groei structureel, cyclisch of gekocht? Bij een cyclisch bedrijf: de laatste neergang en de plek in de cyclus nu.
@@ -157,23 +157,22 @@ Fase 2: hoe groot kan het bedrijf worden, en wat levert groei de aandeelhouder o
 ### 2.3 Waardering en omgekeerde DCF (checks 5 en 10)
 
 ```text
-Fase 3: waardering en een korte omgekeerde DCF. Toon elke stap, zodat ik hem in Excel kan nabouwen. Onder "## Fase 3: waardering":
+Fase 4: waardering en een korte omgekeerde DCF. Toon elke stap, zodat ik hem naast mijn werkboek kan leggen. Onder "## Fase 4: waardering":
 - Check 5: P/E op de gerapporteerde winst, op de winst zonder eenmalige posten en rente-inkomsten, en op de aangepaste winst, over twaalf maanden en vooruit. PEG = vooruitkijkende P/E / verwachte winstgroei als getal, met de reden als die weinig zegt. EV/EBITDA en FCF-rendement. Elk naast de eigen range van vijf jaar en drie tot vijf sectorgenoten op dezelfde boekhoudbasis.
 - Aangepaste FCF over het laatste boekjaar en de laatste twaalf maanden, met elke correctie apart genoemd.
 - Check 10: welke jaarlijkse groei van de aangepaste FCF over tien jaar, gevolgd door 2,5 procent eeuwige groei, verdisconteert bij 10 procent naar de ondernemingswaarde van vandaag? Reken vanaf beide FCF-cijfers. Een raster van de ingeprijsde groei bij discount rates van 9, 10 en 11 procent en eeuwige groei van 2, 2,5 en 3 procent.
 - Controle: de EV/FCF die uit de eindwaarde volgt, naast de sectornorm.
 - De ingeprijsde groei naast de omzet- en FCF-groei van de laatste vijf jaar en de consensus.
-- Bear, base en bull onder "## Scenario's: bear, base en bull": dezelfde rekensom (10 procent, 2,5 procent eeuwig), met per scenario de start-FCF, de groei en de onderbouwing. Bear = het slechtste jaar uit de geschiedenis op de huidige kostenbasis of een benoemde klap; base = mijn onderbouwde verwachting, gemarkeerd als [aanname]; bull = de doelen van het bedrijf worden gehaald. Tel de netto cash één keer op en deel door de verwaterde aandelen.
-- Het gewogen gemiddelde: 25 procent bear, 50 procent base, 25 procent bull, en het verschil met de koers. Bij een negatieve of heel kleine FCF: geen waarde, wel de reden.
-Sluit af met de waarden bij deze aannames en de rekendatum; het is een modelwaarde, geen koersdoel.
+- Mijn base onder "## Base": de FCF-groei en de modelwaarde uit mijn forecast [Kees vult in], met dezelfde rekensom (10 procent, 2,5 procent eeuwig), de netto cash één keer erbij en gedeeld door de verwaterde aandelen. Noem de aanname die de waarde het meest draagt. Bij een negatieve of heel kleine FCF: geen waarde, wel de reden.
+Sluit af met de waarde bij deze aannames en de rekendatum; het is een modelwaarde, geen koersdoel.
 ```
 
-**Zelf doen:** de omgekeerde DCF nabouwen op het tabblad Waardering, en mijn eerste eigen verwachting ernaast zetten.
+**Zelf doen:** de uitkomst vergelijken met de omgekeerde DCF op financials, en verschillen uitzoeken.
 
 ### 2.4 Prijs en kwaliteit (check 9, vragen 11 tot en met 14)
 
 ```text
-Fase 4, onder "## Fase 4: prijs en kwaliteit":
+Fase 5, onder "## Fase 5: prijs en kwaliteit":
 - Check 9: de bear case die de markt al heeft (artikelen, analisten, shortrapporten). Per punt: ingeprijsd, open, of waar ik het anders kan zien.
 - Vraag 11: wie volgt het bedrijf en wat suggereert dat?
 - Vraag 12: waar kan mijn eigen inzicht iets toevoegen? [Kees vult in], plus wat mijn onderzoeksvragen raken.
@@ -185,7 +184,7 @@ Fase 4, onder "## Fase 4: prijs en kwaliteit":
 ### 2.5 Management (vragen 15 en 16)
 
 ```text
-Fase 5: beoordeel het bestuur op wat het deed. Onder "## Fase 5: management":
+Fase 6: beoordeel het bestuur op wat het deed. Onder "## Fase 6: management":
 - Bestuursvoorzitter en financieel directeur: sinds wanneer, achtergrond.
 - Beloftes van drie tot vijf jaar geleden naast wat er kwam, elk met bron en datum. Een belofte die niet meer terugkomt is een bevinding.
 - Vraag 15: kapitaalallocatie over vijf jaar: inkoop en tegen welke koersen, overnames en hun resultaat, verwatering, beloning en waaraan de bonus hangt. Eigen belang en insidertransacties van twaalf maanden.
@@ -420,4 +419,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
