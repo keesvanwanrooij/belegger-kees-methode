@@ -266,10 +266,14 @@ Help mij met een pre-mortem. Stel je voor dat het drie jaar later is en de beleg
 - Wat ging er mis, en wanneer werd het zichtbaar?
 - Wat deed het met de omzet, de marge of de kasstroom, en hoe reageerde de koers?
 - Welke aanname uit mijn analyse klopte als eerste niet?
-- Welke drie tot vijf signalen had ik eerder kunnen zien? Geef bij elk signaal een drempel en waar ik het kan volgen, zoals een kwartaalbericht of een call.
+- Welke drie tot vijf signalen had ik eerder kunnen zien? Geef bij elk signaal een drempel, waar ik het kan volgen, zoals een kwartaalbericht of een call, en of het een leidende of een volgende indicator is.
 
 Begin je antwoord met ## Pre-mortem
 ```
+
+**De signalen volgen.** De signalen uit de pre-mortem zet ik op een eigen tabblad signalen in het werkboek van het bedrijf. Per signaal staan daar de drempel, de bron en per kwartaal de waarde, met een regel die zelf aangeeft of de drempel geraakt is. Na elk kwartaalbericht vul ik de volgende kolom in. Zo zie ik vroeg of mijn verhaal begint te schuiven, en niet pas als de koers het mij vertelt.
+
+Ik volg twee soorten indicatoren. Een leidende indicator loopt vooruit op de cijfers, zoals de pijplijn van nieuwe vestigingen, het aantal ondertekeningen of de groei per klant. Een volgende indicator laat zien wat er al gebeurd is, zoals de omzetgroei, de marge, de aandelenbeloning en het aantal aandelen. Een leidend signaal is mijn vroege waarschuwing en een volgend signaal bevestigt het. Een geraakte drempel is voor mij een reden om de analyse opnieuw te doen met prompt 2.0 en 2.8, en daarna kies ik of ik verkoop.
 
 ### 2.9 Checks en keuze
 
