@@ -12,7 +12,7 @@ Hierbij is een kortere prompt die nog steeds de belangrijkste informatie bevat b
 
 1. Ik zet de projectinstructie hieronder in het gesprek, of plak hem boven de eerste prompt.
 2. Ik kopieer de prompt en vul de vierkante haken in.
-3. Het antwoord zet ik in mijn eigen document. Bij de snelle analyse is dat het Word-document, onder het hoofdstuk met dezelfde naam als de kop. Zie ik in de bron iets anders dan het model schreef, dan verbeter ik het daar meteen.
+3. Het antwoord komt in mijn eigen document. Bij de snelle analyse is dat het Word-document, of bij een agent het markdownbestand `JJJJ-MM-DD-snelle-analyse.md`, onder het hoofdstuk met dezelfde naam als de kop. Een agent werkt dat document en het werkboek na elke stap zelf bij, want dat staat in de projectinstructie. Zie ik in de bron iets anders dan het model schreef, dan verbeter ik het daar meteen.
 4. Moet ik drie keer hetzelfde verbeteren, dan pas ik de prompt aan.
 
 Ik gebruik één model per taak en controleer daarna zelf. Drie modellen naast elkaar leverden mij vooral meer tekst en meer fouten op. De zes cijfers die mijn waardering dragen controleer ik altijd bij de bron: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld. Wat AI voor mij doet staat in [hoofdstuk 10](../../02-Manifesto/10-AI-Werkwijze.md), en het oordeel is van mij.
@@ -30,7 +30,7 @@ Bij de snelle analyse werk ik in één werkboek, gemaakt uit het [sjabloon](../T
 | notes | Wat ik las, welke bronnen ik koos en welke keuzes ik maakte, per onderwerp. |
 | Een extra tabblad | Een eigen berekening die niet in financials past, zoals een plafond in aantal vestigingen of de historische multiples. |
 
-Notes en vragen houd ik bij terwijl ik onderzoek, van prompt 2.0 tot en met 2.9. Na elk antwoord zet ik een gekozen bron of aanname in notes en de onbeantwoorde vragen in vragen. Elke prompt van stap 2 sluit daarom af met de kop Onbeantwoorde vragen, in dezelfde groepen als het tabblad: operationeel, financieel en cijfers, management en beloning, kapitaalallocatie, markt en concurrentie, en waardering. Is een vraag beantwoord, dan zet ik de status op beantwoord en schrijf ik het antwoord met de bron erbij. Aan het eind zie ik zo welke vragen nog open staan, en die bepalen waar mijn volgende twintig uur heen gaan.
+Notes en vragen houd ik bij terwijl ik onderzoek, van prompt 2.0 tot en met 2.9, en met een agent gebeurt dat na elk antwoord vanzelf. Na elk antwoord zet ik een gekozen bron of aanname in notes en de onbeantwoorde vragen in vragen. Elke prompt van stap 2 sluit daarom af met de kop Onbeantwoorde vragen, in dezelfde groepen als het tabblad: operationeel, financieel en cijfers, management en beloning, kapitaalallocatie, markt en concurrentie, en waardering. Is een vraag beantwoord, dan zet ik de status op beantwoord en schrijf ik het antwoord met de bron erbij. Aan het eind zie ik zo welke vragen nog open staan, en die bepalen waar mijn volgende twintig uur heen gaan.
 
 ## De checks en vragen
 
@@ -89,6 +89,13 @@ Houd je bij elk antwoord aan deze afspraken:
 - Houd feiten en je eigen mening uit elkaar.
 - Antwoord in gewoon Nederlands, kort, en begin met de kop die ik in de vraag noem.
 - Geef onderzoek en geen advies. De beslissing is van mij.
+
+Werk na elk antwoord in de snelle analyse mijn bestanden bij, zonder dat ik erom vraag:
+- Zet het antwoord onder dezelfde kop in het analysedocument van het bedrijf, boven Correcties van Kees. Verbeter een eerder antwoord dat door deze stap niet meer klopt, en zet erbij wat er veranderde.
+- Werk in het werkboek het tabblad van deze stap bij: financials, signalen of een extra tabblad.
+- Zet op vragen de nieuwe onbeantwoorde vragen in hun groep. Geef een vraag die nu beantwoord is de status beantwoord, met het antwoord en de bron, en voeg een dubbele vraag samen met de eerste.
+- Zet op notes de gekozen bronnen, de kerncijfers van deze stap en de keuzes die ik maakte.
+- Kun je mijn bestanden niet openen, sluit dan af met ### Voor het werkboek: per tabblad de regels die ik moet overnemen.
 ```
 
 ## Overzicht
