@@ -17,6 +17,46 @@ Hierbij is een kortere prompt die nog steeds de belangrijkste informatie bevat b
 
 Ik gebruik één model per taak en controleer daarna zelf. Drie modellen naast elkaar leverden mij vooral meer tekst en meer fouten op. De zes cijfers die mijn waardering dragen controleer ik altijd bij de bron: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld. Wat AI voor mij doet staat in [hoofdstuk 10](../../02-Manifesto/10-AI-Werkwijze.md), en het oordeel is van mij.
 
+## Het werkboek van de snelle analyse
+
+Bij de snelle analyse werk ik in één werkboek, gemaakt uit het [sjabloon](../Templates/03-Snelle-Analyse.xlsx), en één Word-document. Het werkboek heeft deze tabbladen:
+
+| Tabblad | Wat erin komt |
+| --- | --- |
+| main | De koers, het aantal aandelen, de marktkapitalisatie en de wisselkoers. De koers en het aantal aandelen komen uit het gegevenstype Aandelen van Excel. |
+| financials | De prestatieparameters, de resultatenrekening, de kasstroom en de balans, met de forecast, de waardering en de omgekeerde DCF. |
+| signalen | De signalen uit de pre-mortem met hun drempel, per kwartaal bijgewerkt, en de maatstaven die het bestuur niet meer noemt. |
+| vragen | De onbeantwoorde vragen per groep, met de bron en de datum, de status, aan wie ik ze stel en het antwoord. |
+| notes | Wat ik las, welke bronnen ik koos en welke keuzes ik maakte, per onderwerp. |
+| Een extra tabblad | Een eigen berekening die niet in financials past, zoals een plafond in aantal vestigingen of de historische multiples. |
+
+Notes en vragen houd ik bij terwijl ik onderzoek, van prompt 2.0 tot en met 2.9. Na elk antwoord zet ik een gekozen bron of aanname in notes en de onbeantwoorde vragen in vragen. Elke prompt van stap 2 sluit daarom af met de kop Onbeantwoorde vragen, in dezelfde groepen als het tabblad: operationeel, financieel en cijfers, management en beloning, kapitaalallocatie, markt en concurrentie, en waardering. Is een vraag beantwoord, dan zet ik de status op beantwoord en schrijf ik het antwoord met de bron erbij. Aan het eind zie ik zo welke vragen nog open staan, en die bepalen waar mijn volgende twintig uur heen gaan.
+
+## De checks en vragen
+
+In de snelle analyse toets ik een bedrijf aan tien directe No Go checks en zes aanvullende vragen. Een directe check kan een reden zijn om te stoppen, en een aanvullende vraag helpt mij kiezen waar mijn onderzoek heen gaat. Het nummer achter een prompt van stap 2 verwijst naar deze lijst. Wat elke check precies onderzoekt staat bij [de No Go checks](../../03-Analyseproces/Bijlagen/02-NoGo-Checks.md), en prompt 2.9 zet ze aan het eind alle zestien onder elkaar met een uitkomst.
+
+| Nr. | Check of vraag | Prompt |
+| --- | --- | --- |
+| 1 | Kan ik de beoogde positie praktisch uitvoeren? | 2.0 |
+| 2 | Hoe groot kan het bedrijf worden? Alleen autonome groei telt, en die moet dubbelcijferig zijn. | 2.3 |
+| 3 | Begrijp ik hoe het bedrijf geld verdient? | 2.2 |
+| 4 | Wat levert extra omzet de aandeelhouder op? | 2.3 |
+| 5 | Wat zegt een eerste waarderingsvergelijking? | 2.4 |
+| 6 | Kan het bedrijf een tegenvaller financieren? | 2.2 |
+| 7 | Werkt het verdienmodel, of is een geloofwaardig pad zichtbaar? | 2.2 |
+| 8 | Kan ik de financiële informatie voldoende begrijpen en controleren? | 2.1 |
+| 9 | Welke risico's en verwachtingen zijn al zichtbaar in de markt? | 2.5 |
+| 10 | Welke aannames vraagt de prijs? | 2.1 en 2.4 |
+| 11 | Wie kijkt er al naar dit bedrijf? | 2.5 |
+| 12 | Waar kan mijn eigen inzicht iets toevoegen? | 2.5 |
+| 13 | Hoeveel ruimte heeft het bedrijf bij prijs en kosten? | 2.5 |
+| 14 | Hoe herhaalbaar is de omzet? | 2.5 |
+| 15 | Hoe worden kapitaal en belangen behandeld? | 2.7 |
+| 16 | Wat valt mij op in de taal? | 2.7 |
+
+De checks 1 tot en met 10 zijn de directe checks en 11 tot en met 16 de aanvullende vragen. Technische analyse (2.6) en de pre-mortem (2.8) horen bij geen check.
+
 ## Chatbot of AI coding agent
 
 De prompts werken in een gewone chatbot, zoals ChatGPT, Claude of Gemini. Dan zet ik de projectinstructie erboven en plak ik de prompts één voor één. De tabellen en antwoorden zet ik zelf in mijn werkboek en mijn Word-document. Bij een lange prompt zoals 2.1 kan een chatbot tegen zijn limiet aanlopen, en daarom vraagt die prompt om het antwoord in delen.
@@ -59,7 +99,7 @@ Houd je bij elk antwoord aan deze afspraken:
 | [1.2 Bedrijven in één industrie vergelijken](#12-bedrijven-in-één-industrie-vergelijken) | Stap 1 | De volgorde op Kandidaten, en de kolommen Business model, Reden om verder te kijken, Wat kan er mis gaan? en Omzet model |
 | [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | Tabblad main en het hoofdstuk Datasnapshot |
 | [2.1 Lezen en overtypen](#21-lezen-en-overtypen-checks-8-en-10) | Stap 2, fase 1 | Tabblad financials: prestatieparameters, jaarrekening, forecast en omgekeerde DCF |
-| [2.2 Business model](#22-business-model-check-3) | Stap 2, fase 2 | Hoofdstuk Business model |
+| [2.2 Business model](#22-business-model-checks-3-6-en-7) | Stap 2, fase 2 | Hoofdstuk Business model |
 | [2.3 Markt en groeiruimte](#23-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
 | [2.4 Waardering](#24-waardering-checks-5-en-10) | Stap 2, fase 4 | Hoofdstuk Waardering |
 | [2.5 Prijs-kwaliteitmatrix](#25-prijs-kwaliteitmatrix-check-9-vragen-11-tot-en-met-14) | Stap 2, fase 5 | Hoofdstuk Prijs-kwaliteitmatrix |
@@ -142,6 +182,7 @@ Gebruik in de rest van dit gesprek deze afspraken:
 - Zet [te controleren] bij alles wat je niet in een document van het bedrijf kunt bevestigen.
 - Geef bedragen in miljoenen in de rapportagevaluta, tenzij ik iets anders vraag.
 - Houd feiten en je eigen mening uit elkaar.
+- Sluit elk antwoord af met de kop ### Onbeantwoorde vragen. Zet daaronder de vragen die het antwoord openlaat, in de groepen operationeel, financieel en cijfers, management en beloning, kapitaalallocatie, markt en concurrentie, en waardering. Laat een groep zonder vragen weg.
 
 Begin je antwoord met ## Fase 0: datasnapshot
 ```
@@ -165,10 +206,12 @@ Deel 4, van historie naar forecast. Reken per jaar de verhoudingen uit: de groei
 
 Deel 5, omgekeerde DCF. Neem de aangepaste FCF van het lopende jaar als start. Reken de ondernemingswaarde van vandaag uit: koers maal verwaterde aandelen min netto cash. Zoek de jaarlijkse groei over tien jaar die bij een discount rate van 10 procent en 2 procent eeuwige groei die ondernemingswaarde verklaart. Reken daarnaast met de forecast uit deel 4 de modelwaarde per aandeel uit. Zet de ingeprijsde groei naast de groei in de forecast en naast de groei van de laatste vijf jaar.
 
+Sluit deel 5 af met ### Onbeantwoorde vragen, per groep.
+
 Begin je antwoord met ## Fase 1: lezen en overtypen
 ```
 
-### 2.2 Business model (check 3)
+### 2.2 Business model (checks 3, 6 en 7)
 
 ```text
 Help mij het verdienmodel van het bedrijf in gewone taal te omschrijven. Gebruik de documenten uit fase 0. Lees in het geval van een 10-K eerst item 1 business en item 7 MD&A, in het geval van een 20-F item 4 information on the company en item 5 operating and financial review and prospects, en in het geval van een jaarverslag het bestuursverslag. Gebruik deze informatie voor het beantwoorden van het volgende:
@@ -176,6 +219,10 @@ Help mij het verdienmodel van het bedrijf in gewone taal te omschrijven. Gebruik
 - In welke segmenten kan de omzet worden uitgesplitst?
 - Wie is de klant van het bedrijf?
 - Waarom zou iemand beleggen in dit aandeel?
+- Kan het bedrijf een tegenvaller financieren? Kijk naar de netto cash of de schuld, wanneer de schuld afloopt en hoeveel kasstroom er overblijft.
+- Werkt het verdienmodel nu al, met winst en kasstroom, of is er een geloofwaardig pad naartoe?
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
 
 Begin je antwoord met ## Fase 2: business model
 ```
@@ -189,6 +236,8 @@ Help mij uitzoeken hoe groot het bedrijf kan worden. Gebruik de prestatieparamet
 - Kan de omzet in tien jaar drie tot vijf keer zo groot worden zonder overnames? Dat is 11,6 tot 17,5 procent groei per jaar.
 - Welke concurrenten heeft het bedrijf, en wie wint er marktaandeel?
 - Wat doet extra omzet met de marge? Kijk welke kosten vast zijn en welke meegroeien, en of de groei per aandeel overeind blijft na verwatering.
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
 
 Begin je antwoord met ## Fase 3: markt en groeiruimte
 ```
@@ -205,6 +254,8 @@ Help mij de waardering te controleren. Gebruik de cijfers en de forecast uit fas
 
 Zet de ingeprijsde groei naast de groei in de forecast, de groei van de laatste vijf jaar en de consensus. De modelwaarde is de uitkomst van de aannames op deze datum en geen koersdoel.
 
+Sluit af met ### Onbeantwoorde vragen, per groep.
+
 Begin je antwoord met ## Fase 4: waardering
 ```
 
@@ -217,6 +268,8 @@ Help mij het bedrijf een plek te geven in mijn prijs-kwaliteitmatrix. Zoek eerst
 - Kan het bedrijf de prijs verhogen zonder klanten te verliezen? Kijk naar prijs, volume, mix en marges.
 - Hoe herhaalbaar is de omzet? Kijk naar contracten, verlengingen, klantverlies en afhankelijkheid van grote klanten.
 - Geef een score van 1 tot 10 voor kwaliteit en een score van 1 tot 10 voor prijs, elk met de twee of drie feiten erachter. Bij prijs is 10 een heel lage waardering tegenover de eigen historie en sectorgenoten.
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
 
 Begin je antwoord met ## Fase 5: prijs-kwaliteitmatrix
 ```
@@ -241,6 +294,8 @@ Beantwoord het volgende:
 
 Een grafiek laat zien hoe de koers zich tot nu toe gedroeg. Wat de volgende beweging wordt, weet niemand zeker, en de keuze om te kopen of te wachten maak ik zelf.
 
+Sluit af met ### Onbeantwoorde vragen, per groep.
+
 Begin je antwoord met ## Fase 6: technische analyse
 ```
 
@@ -256,6 +311,8 @@ Help mij het bestuur te beoordelen op wat het heeft gedaan, niet op wat het zegt
 - Hoeveel aandelen heeft het bestuur zelf, en wat hebben insiders de laatste twaalf maanden gekocht of verkocht?
 - Wat valt op in de taal van de laatste call? Denk aan maatstaven die verdwenen zijn, doelen die zijn opgeschoven en vragen die niet beantwoord werden. Geef bij elke observatie het citaat, de vindplaats en de vraag die het bij mij oproept.
 
+Sluit af met ### Vragen aan het management: de vragen die ik aan investor relations of op een call kan stellen, per groep en op volgorde van belang, met bij elke vraag de vindplaats die hem oproept. Vragen die ik zelf kan uitzoeken zet je daarna onder ### Onbeantwoorde vragen.
+
 Begin je antwoord met ## Fase 7: management
 ```
 
@@ -267,6 +324,8 @@ Help mij met een pre-mortem. Stel je voor dat het drie jaar later is en de beleg
 - Wat deed het met de omzet, de marge of de kasstroom, en hoe reageerde de koers?
 - Welke aanname uit mijn analyse klopte als eerste niet?
 - Welke drie tot vijf signalen had ik eerder kunnen zien? Geef bij elk signaal een drempel, waar ik het kan volgen, zoals een kwartaalbericht of een call, en of het een leidende of een volgende indicator is.
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
 
 Begin je antwoord met ## Pre-mortem
 ```
@@ -305,6 +364,8 @@ Beantwoord het volgende:
 - Wat stel je voor: verder onderzoeken, later terugkomen of stoppen? Leg het uit in maximaal tien regels, met de belangrijkste open vraag.
 - Welke cijfers uit eerdere antwoorden moet ik verbeteren?
 
+Sluit af met ### Onbeantwoorde vragen, per groep.
+
 Begin je antwoord met ## Checks en keuze
 ```
 
@@ -316,6 +377,8 @@ Help mij deze kandidaten op volgorde te zetten: [namen en tickers, maximaal tien
 - Hoe verhoudt de koers zich per bedrijf tot de modelwaarde en de ingeprijsde groei?
 - Wat is de volgorde van meest naar minst aantrekkelijk, met per bedrijf één zin waarom?
 - Welke vraag kan de volgorde het meest veranderen?
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
 
 Begin je antwoord met # Volgorde kandidaten, [datum]
 ```

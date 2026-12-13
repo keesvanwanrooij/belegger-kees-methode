@@ -20,6 +20,8 @@ Ik werk met één Excel-werkboek en één Word-document.
 
 - **main**: de koers, het aantal aandelen, de marktkapitalisatie en de wisselkoers naar de rapportagevaluta. De koers en het aantal aandelen komen uit het gegevenstype Aandelen.
 - **financials**: de prestatieparameters, de resultatenrekening, de kasstroom en de balans, met de modelparameters, de forecast, de waardering en de omgekeerde DCF. De kwartalen staan in D tot en met K, de jaren in M tot en met Q en de forecast voor tien jaar in R tot en met AB.
+- **signalen**: de signalen uit de pre-mortem met hun drempel, die ik na elk kwartaalbericht bijwerk, en de maatstaven die het bestuur niet meer noemt.
+- **vragen**: de onbeantwoorde vragen per groep, met de bron, de status, aan wie ik ze stel en het antwoord. Elke prompt sluit af met zulke vragen, en ik werk dit tabblad na elke fase bij.
 - **notes**: wat ik las en welke keuzes ik maakte, per onderwerp.
 
 Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aantal hotels of winkels, dan zet ik die op een extra tabblad.
