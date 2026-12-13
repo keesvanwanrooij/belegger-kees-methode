@@ -337,7 +337,7 @@ Ik volg twee soorten indicatoren. Een leidende indicator loopt vooruit op de cij
 ### 2.9 Checks en keuze
 
 ```text
-Help mij alle checks van de Belegger Kees Methode te doen. Het zijn tien directe No Go checks en zes aanvullende vragen, en ze staan in 03-Analyseproces/Bijlagen/02-NoGo-Checks.md. Gebruik alles uit dit gesprek en zoek alleen online als een antwoord nog ontbreekt.
+Help mij alle checks van de Belegger Kees Methode te doen. Het zijn tien directe No Go checks en zes aanvullende vragen, en wat elke check onderzoekt staat op https://github.com/keesvanwanrooij/belegger-kees-methode/blob/main/03-Analyseproces/Bijlagen/02-NoGo-Checks.md. Lees die pagina eerst. Gebruik alles uit dit gesprek en zoek alleen online als een antwoord nog ontbreekt.
 
 Dit zijn de checks:
 - Kan ik de beoogde positie praktisch uitvoeren?
