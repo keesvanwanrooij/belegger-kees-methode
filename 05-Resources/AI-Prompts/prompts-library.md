@@ -96,6 +96,8 @@ Werk na elk antwoord in de snelle analyse mijn bestanden bij, zonder dat ik erom
 - Zet op vragen de nieuwe onbeantwoorde vragen in hun groep. Geef een vraag die nu beantwoord is de status beantwoord, met het antwoord en de bron, en voeg een dubbele vraag samen met de eerste.
 - Zet op notes de gekozen bronnen, de kerncijfers van deze stap en de keuzes die ik maakte.
 - Kun je mijn bestanden niet openen, sluit dan af met ### Voor het werkboek: per tabblad de regels die ik moet overnemen.
+
+Maak na prompt 2.9 en mijn keuze het beleggingsrapport volgens prompt 2.11, zonder dat ik erom vraag.
 ```
 
 ## Overzicht
@@ -115,6 +117,7 @@ Werk na elk antwoord in de snelle analyse mijn bestanden bij, zonder dat ik erom
 | [2.8 Pre-mortem](#28-pre-mortem) | Stap 2, afsluiting | Hoofdstuk Pre-mortem |
 | [2.9 Checks en keuze](#29-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
 | [2.10 Kandidaten vergelijken](#210-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
+| [2.11 Beleggingsrapport](#211-beleggingsrapport) | Stap 2, na de keuze | Het rapport in Word en pdf in de map van het bedrijf |
 | [3.1 Dekking en analistengat](#31-dekking-en-analistengat) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), ook bij stap 2 | Tabblad Analisten en mijn onderzoeksvragen |
 | [3.2 Onderzoeksvragen](#32-onderzoeksvragen) | Stap 3 | De volgorde van mijn onderzoek |
 | [3.3 Businessmodel en parameters](#33-businessmodel-en-parameters) | Stap 3, fase 2 | Parameters |
@@ -391,6 +394,24 @@ Sluit af met ### Onbeantwoorde vragen, per groep.
 
 Begin je antwoord met # Volgorde kandidaten, [datum]
 ```
+
+### 2.11 Beleggingsrapport
+
+```text
+Maak van mijn snelle analyse van [bedrijf] een beleggingsrapport in Word en pdf, als [ticker] snelle analyse in de map van het bedrijf. Gebruik alleen wat in mijn analysedocument en mijn werkboek staat, met mijn keuze uit 2.9, en schrijf in mijn ik-vorm.
+
+Houd deze opbouw aan:
+- Voorblad: het bedrijf, een ondertitel van één zin, en een tabel met aandeel, rekendatum, koers, auteur, mijn positie en status werkversie.
+- Managementsamenvatting op één pagina: wat het bedrijf doet, mijn voorstel, een tabel met kerncijfers, een tabel met wat mij aanspreekt en waar ik op let, en de belangrijkste open vraag.
+- Inhoud, en dan de hoofdstukken inleiding, het bedrijf en het verdienmodel, markt en groeiruimte, winstgevendheid en de kwaliteit van de cijfers, waardering, prijs en kwaliteit, het technische beeld, bestuur en kapitaalallocatie, risico's en signalen, de checks en conclusie. Geef de aanname die mijn waardering het meest draagt een eigen hoofdstuk na de waardering.
+- Bijlagen: datasnapshot, open vragen aan het management, bronnen en methode, mijn weekgrafiek, en een tabel met de correcties.
+
+Zet in elk inhoudelijk hoofdstuk één grafiek met een bijschrift en een bron, en de cijfers in tabellen. Neem in risico's en signalen het pre-mortemverhaal op in een kader met de kop dat het verzonnen is. Gebruik in de conclusie mijn eigen woorden: verder onderzoeken, later terugkomen of stoppen, met mijn voorwaarden. Zet in de voettekst het rapport, de datum, mijn naam en de disclaimer, en vermeld de modelwaarde als uitkomst van mijn aannames en niet als koersdoel.
+
+Laat een zin waar mijn mening ontbreekt staan met [mening van Kees nodig], en sluit af met een lijst van die plekken en de cijfers die nog [te controleren] zijn.
+```
+
+Voor de stijl gebruik ik Inter als letter, getallen in JetBrains Mono, rood als accentkleur, en grafieken in blauw, goud en grijs. Het rapport is een bijproduct van mijn onderzoek en geen publicatie. Wil ik het delen, dan gaat het eerst door [stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md).
 
 ## Stap 3. Uitgebreid analyseren
 
