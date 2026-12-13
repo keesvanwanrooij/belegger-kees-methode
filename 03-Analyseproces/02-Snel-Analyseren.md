@@ -10,7 +10,7 @@ Per kandidaat kies ik tussen verder onderzoeken, later terugkomen of stoppen, me
 
 ## Wat ik klaarzet
 
-De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee kopieën: `Bedrijfsnaam.xlsx` en `Bedrijfsnaam-Snelle-Analyse.docx`. Daarnaast het laatste jaarverslag of de laatste 20-F of 10-K, de kwartaal- of halfjaarberichten van de laatste twee jaar, de laatste presentatie en het laatste transcript van de earnings call.
+De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee kopieën: `Bedrijfsnaam.xlsx` en `Bedrijfsnaam-Snelle-Analyse.docx`. Daarnaast het laatste jaarverslag of de laatste 20-F of 10-K, de kwartaal- of halfjaarberichten van de laatste twee jaar, de laatste presentatie, het laatste transcript van de earnings call en een schermafbeelding van de weekgrafiek.
 
 ## Template en document
 
@@ -24,7 +24,7 @@ Ik werk met één Excel-werkboek en één Word-document.
 
 Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aantal hotels of winkels, dan zet ik die op een extra tabblad.
 
-**Word: `Snelle-Analyse.docx`.** Hierin schrijf ik mijn oordeel per onderwerp: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, management, checks, pre-mortem en keuze. De hoofdstukken hebben geen nummers.
+**Word: `Snelle-Analyse.docx`.** Hierin schrijf ik mijn oordeel per onderwerp: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, technische analyse, management, checks, pre-mortem en keuze. De hoofdstukken hebben geen nummers.
 
 | Fase | Waar | Wat ik onderzoek | Checks |
 | --- | --- | --- | --- |
@@ -34,7 +34,8 @@ Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aant
 | 3. Markt en groeiruimte | Word, eventueel een extra tabblad | Groeidragers, plafond, operationele hefboom, concurrentie | 2, 4 |
 | 4. Waardering | financials, Word | De forecast bijstellen, de omgekeerde DCF opnieuw, P/E zonder eenmalige posten, PEG en EV/FCF van sectorgenoten | 5, 10 |
 | 5. Prijs-kwaliteitmatrix | Word | De bear case van de markt, scores voor prijs en kwaliteit, vergelijking met andere kansen | 9, en vragen 11 tot en met 14 |
-| 6. Management | Word | Beloftes tegenover resultaten, kapitaalallocatie, eigen belang, taal in de laatste call | Vragen 15 en 16 |
+| 6. Technische analyse | Word | Toppen en bodems op de weekgrafiek, steun en weerstand, Fibonacci 38,2 procent, een zone voor een hogere bodem | Geen |
+| 7. Management | Word | Beloftes tegenover resultaten, kapitaalallocatie, eigen belang, taal in de laatste call | Vragen 15 en 16 |
 
 In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en de zes aanvullende vragen onder elkaar. Elk krijgt een uitkomst (geen belemmering, belemmering, onbekend of niet van toepassing), een toelichting, een bron en het gevolg voor mijn afweging. Er komt geen totaalscore onder, want een belemmering bij check 6 weegt niet hetzelfde als een vraagteken bij vraag 13.
 
@@ -53,12 +54,13 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
 4. **Fase 3, markt en groeiruimte.** Ik zoek per prestatieparameter de grens. Hoeveel vestigingen passen er in de markt, en welk marktaandeel is daarvoor nodig? Drie tot vijf keer de omzet in tien jaar is de vraag die ik stel. Het plafond gebruik ik daarna om mijn forecast te toetsen.
 5. **Fase 4, waardering.** Ik stel de forecast bij met wat fase 2 en 3 hebben opgeleverd en reken de omgekeerde DCF opnieuw. Daarnaast leg ik de P/E en de verwachte winstgroei naast elkaar. Rente-inkomsten of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken, dus ik reken de P/E ook zonder die posten. De EV/FCF uit mijn eindwaarde leg ik naast die van sectorgenoten. Mijn forecast geeft één modelwaarde per aandeel, met de aannames en de rekendatum erbij. Dat is geen koersdoel. Een bear en een bull reken ik in de snelle analyse niet, want een goede base maken is al moeilijk genoeg. Een bear en een bull worden daarna al snel willekeurig, en dan ben ik aan het gokken. Die scenario's horen bij de [uitgebreide analyse](03-Uitgebreid-Analyseren.md).
 6. **Fase 5, prijs-kwaliteitmatrix.** Ik zoek de bear case die de markt al heeft voordat ik er zelf een bedenk. Dan geef ik een score van 1 tot 10 voor kwaliteit (hoe goed is het bedrijf) en van 1 tot 10 voor prijs (hoe laag is de waardering tegenover de eigen historie en vergelijkbare bedrijven, waarbij een hoge score een lage prijs is). Een goed bedrijf kan duur zijn en een slecht bedrijf goedkoop, dus ik zoek de combinatie van twee hoge scores. De scores en de modelwaarde zet ik in mijn overzicht van de prijs-kwaliteitmatrix.
-7. **Fase 6, management.** Ik vergelijk wat het bestuur drie tot vijf jaar geleden beloofde met wat er kwam. Daarna kijk ik naar inkoop, overnames en beloning, en ik lees de laatste call op wat er ontbreekt of verschuift.
-8. **Afsluiting.** In het Word-document vul ik de checks in en kies ik per kandidaat. Ik schrijf de voorkeursvolgorde op, de belangrijkste open vraag en de eerstvolgende stap. Voor de kandidaat die doorgaat schrijf ik de pre-mortem: het is drie jaar later en de belegging is tegengevallen, wat is er gebeurd en wat had ik eerder kunnen zien?
+7. **Fase 6, technische analyse.** Nu ik een modelwaarde heb, kijk ik naar het moment. Mijn doel is kopen op een hogere bodem. Op de weekgrafiek zoek ik de hogere en lagere toppen en bodems, steun en weerstand bij recente toppen en bodems, en het niveau van 38,2 procent van de laatste bodem naar de nieuwe top. Prompt 2.6 leest daarvoor mijn schermafbeelding van de grafiek. De uitkomst is een zone voor de volgende hogere bodem, wat die bevestigt en bij welke koers het patroon mislukt. Ligt de modelwaarde niet boven die zone, dan helpt een mooie grafiek mij niet.
+8. **Fase 7, management.** Ik vergelijk wat het bestuur drie tot vijf jaar geleden beloofde met wat er kwam. Daarna kijk ik naar inkoop, overnames en beloning, en ik lees de laatste call op wat er ontbreekt of verschuift.
+9. **Afsluiting.** In het Word-document vul ik de checks in en kies ik per kandidaat. Ik schrijf de voorkeursvolgorde op, de belangrijkste open vraag en de eerstvolgende stap. Voor de kandidaat die doorgaat schrijf ik de pre-mortem: het is drie jaar later en de belegging is tegengevallen, wat is er gebeurd en wat had ik eerder kunnen zien?
 
 ## Prompts
 
-De prompts staan in [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) en ik gebruik ze op volgorde in één gesprek, met de projectinstructie erboven. Het nummer van de prompt is het nummer van de fase: fase 0 is prompt 2.0, fase 1 is 2.1 en zo verder tot fase 6 met 2.6. De pre-mortem is 2.7 en de checks en de keuze zijn 2.8. Bij een duidelijke belemmering ga ik meteen naar 2.8. Prompt 2.9 gebruik ik als ik meerdere kandidaten vergelijk. Heeft een bedrijf veel dekking, dan helpt [prompt 3.1, dekking en analistengat](../05-Resources/AI-Prompts/prompts-library.md#31-dekking-en-analistengat) al bij fase 5. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
+De prompts staan in [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) en ik gebruik ze op volgorde in één gesprek, met de projectinstructie erboven. Het nummer van de prompt is het nummer van de fase: fase 0 is prompt 2.0, fase 1 is 2.1 en zo verder tot fase 7 met 2.7. De pre-mortem is 2.8 en de checks en de keuze zijn 2.9. Bij een duidelijke belemmering ga ik meteen naar 2.9. Prompt 2.10 gebruik ik als ik meerdere kandidaten vergelijk. Heeft een bedrijf veel dekking, dan helpt [prompt 3.1, dekking en analistengat](../05-Resources/AI-Prompts/prompts-library.md#31-dekking-en-analistengat) al bij fase 5. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
 
 ## Checks
 
@@ -84,4 +86,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 13 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

@@ -26,7 +26,7 @@ Het afgeronde dossier met koopzone en verwacht rendement per scenario. De weekgr
 
 ## Prompts
 
-Geen voor de beslissing zelf. Bij een signaal dat afgaat: [prompt 2.0](../05-Resources/AI-Prompts/prompts-library.md#20-datasnapshot-check-1) voor de nieuwe cijfers en [prompt 2.7, de pre-mortem](../05-Resources/AI-Prompts/prompts-library.md#27-pre-mortem), opnieuw met de nieuwe informatie.
+Geen voor de beslissing zelf. Voor het moment van instappen lees ik de grafiek opnieuw met [prompt 2.6, technische analyse](../05-Resources/AI-Prompts/prompts-library.md#26-technische-analyse). Bij een signaal dat afgaat: [prompt 2.0](../05-Resources/AI-Prompts/prompts-library.md#20-datasnapshot-check-1) voor de nieuwe cijfers en [prompt 2.8, de pre-mortem](../05-Resources/AI-Prompts/prompts-library.md#28-pre-mortem), opnieuw met de nieuwe informatie.
 
 ## Checks
 

@@ -12,7 +12,7 @@ Minder dan vijftig overtuigende namen kan ook een goede uitkomst zijn. Ik vul de
 
 Ik weet of ik moet stoppen. Blijft de kandidaat overeind, dan begrijp ik de eerste kans en de belangrijkste belemmeringen voldoende om te kiezen of ik hier mijn volgende ongeveer twintig onderzoeksuren aan wil besteden. Ik vergelijk de kandidaat met de andere mogelijkheden.
 
-De zeven gebruikelijke onderdelen zijn gegevensoverzicht, lezen en overtypen, bedrijfsmodel, markt en groeiruimte, eerste waardering, prijs-kwaliteitafweging en bestuur. Na het overtypen staan de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom, een forecast en de omgekeerde DCF in het werkboek. Een belangrijke vroege bevinding kan verdere uitwerking overbodig maken.
+De acht gebruikelijke onderdelen zijn gegevensoverzicht, lezen en overtypen, bedrijfsmodel, markt en groeiruimte, eerste waardering, prijs-kwaliteitafweging, technische analyse en bestuur. Na het overtypen staan de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom, een forecast en de omgekeerde DCF in het werkboek. Een belangrijke vroege bevinding kan verdere uitwerking overbodig maken.
 
 Ik sluit in het Word-document af met mijn afweging, belangrijkste onzekerheid, voorkeursvolgorde en volgende stap. Voor dieper onderzoek werk ik doorgaans een pre-mortem uit: een geloofwaardig bedacht verhaal waarin het tegenvalt, met gebeurtenis, periode, meetbaar gevolg en vroeg signaal.
 

@@ -4,9 +4,9 @@ De snelle analyse is er om zo snel mogelijk te ontdekken of ik moet stoppen. Zo 
 
 De uitkomst is een volgorde van voorkeuren. Sommige bedrijven vallen af, andere blijven interessant voor later en één of enkele kandidaten krijgen meer aandacht. Je kunt deze analyse ook gebruiken om jouw eigen aandacht bewuster te verdelen.
 
-## 4.1 Zeven fasen om een eerste beeld te vormen
+## 4.1 Acht fasen om een eerste beeld te vormen
 
-Ik werk met twee fasen waarin ik gegevens verzamel en het bedrijf leer kennen, en vijf fasen waarin ik oordeel. Samen geven ze mij een eerste beeld van het bedrijf, de prijs, het risico en mijn eigen begrip. De [tien No Go checks en zes aanvullende vragen](../03-Analyseproces/Bijlagen/02-NoGo-Checks.md) kan ik hierbij gebruiken.
+Ik werk met twee fasen waarin ik gegevens verzamel en het bedrijf leer kennen, en zes fasen waarin ik oordeel. Samen geven ze mij een eerste beeld van het bedrijf, de prijs, het moment, het risico en mijn eigen begrip. De [tien No Go checks en zes aanvullende vragen](../03-Analyseproces/Bijlagen/02-NoGo-Checks.md) kan ik hierbij gebruiken.
 
 | Fase | Wat ik onderzoek | Verband met de checks |
 |---|---|---|
@@ -16,7 +16,8 @@ Ik werk met twee fasen waarin ik gegevens verzamel en het bedrijf leer kennen, e
 | 3. Markt en groeiruimte | Groeidragers, omzetplafond en operationele hefboom | Checks 2 en 4 |
 | 4. Waardering | Verhouding tussen prijs en verwachtingen | Checks 5 en 10 |
 | 5. Prijs-kwaliteitmatrix | Risico, kwaliteit, prijs en vergelijking met andere kansen | Check 9 en vragen 11 tot en met 14 |
-| 6. Management | Kapitaalallocatie, eigen belang en openbare communicatie | Vragen 15 en 16 |
+| 6. Technische analyse | De trend op de weekgrafiek, steun en weerstand, en waar een hogere bodem kan ontstaan | Geen |
+| 7. Management | Kapitaalallocatie, eigen belang en openbare communicatie | Vragen 15 en 16 |
 
 De cijfers staan in één Excel-werkboek en mijn oordeel per onderwerp schrijf ik in één Word-document. Hoe dat eruitziet staat in [stap 2 van het analyseproces](../03-Analyseproces/02-Snel-Analyseren.md).
 
@@ -32,7 +33,7 @@ De plek in de matrix is voorlopig. Ik kan na tien uur onderzoek een andere insch
 
 Ik kan de keuze bijvoorbeeld vastleggen als verder onderzoeken, volgen of afvallen. Een puntentotaal bepaalt die keuze niet. Ook een woord als Go zegt alleen dat ik verder wil met het onderzoek, niet dat er een aankoop uit moet volgen.
 
-## 4.3 Hoe ik de zeven fasen gebruik
+## 4.3 Hoe ik de acht fasen gebruik
 
 ### Fase 0: datasnapshot
 
@@ -80,7 +81,15 @@ Ik onderzoek ook het negatieve verhaal rond het aandeel, de bear case. Die zoek 
 
 Als ik het marktverhaal niet overtuigend kan weerleggen, betekent dat niet automatisch dat de markt bewezen gelijk heeft. Het betekent dat mijn eigen onderbouwing op dat punt nog niet voldoende is.
 
-### Fase 6: management
+### Fase 6: technische analyse
+
+Pas als ik weet wat het bedrijf volgens mijn forecast waard is, kijk ik naar de grafiek. De vraag is dan niet meer of ik het bedrijf wil hebben, maar wanneer ik zou instappen. Ik koop het liefst op een hogere bodem. Na een daling maakt de koers eerst een hogere top, en daarna zakt hij terug zonder onder de vorige bodem te komen. Dan stappen kopers eerder in dan de keer ervoor.
+
+Op de weekgrafiek zoek ik de toppen en bodems en de niveaus van steun en weerstand. Daarnaast trek ik een Fibonacci-retracement van de laatste bodem naar de nieuwe top, en het niveau van 38,2 procent is de eerste plek waar ik een hogere bodem verwacht. Staan er indicatoren in mijn grafiek, zoals de 200-weeks SMA, de RSI of de Stoch RSI, dan lees ik die mee. De uitkomst is een zone, wat die hogere bodem zou bevestigen en bij welke koers het patroon mislukt.
+
+Een hogere bodem kan lang op zich laten wachten, en in de tussentijd kan de koers verder stijgen. Die afweging maak ik per aandeel. Ik koop ook nooit alleen omdat de grafiek er goed uitziet, want de modelwaarde uit fase 4 moet boven de zone liggen. Wat de grafiek wel en niet zegt staat in [hoofdstuk 8](08-Timing.md#81-de-rol-van-technische-analyse).
+
+### Fase 7: management
 
 Ik vergelijk doelen van het bestuur met wat later is gerealiseerd. Ook kijk ik naar investeringen, overnames, aandeleninkoop, beloning en insidertransacties.
 
@@ -126,6 +135,8 @@ Bijgewerkt op 10 september 2026: de verplichte puntenscore en automatische uitsl
 
 Bijgewerkt op 12 december 2026: er is een nieuwe fase 1, lezen en overtypen, en de fasen daarna schuiven één plek op. De snelle analyse rekent niet meer met bear, base en bull maar met één onderbouwde base. De cijfers staan in één werkboek en het oordeel in één Word-document.
 
+Bijgewerkt op 13 december 2026: na de prijs-kwaliteitmatrix komt een nieuwe fase 6, technische analyse, en management is nu fase 7.
+
 ## Verder lezen
 
 [Alle hoofdstukken](README.md) · [De Belegger Kees Methode](../README.md) · [Bronnen en redactionele werkwijze](../01-Docs/README.md)
@@ -134,4 +145,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 13 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

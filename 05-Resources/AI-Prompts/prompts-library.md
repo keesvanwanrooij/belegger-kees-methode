@@ -63,10 +63,11 @@ Houd je bij elk antwoord aan deze afspraken:
 | [2.3 Markt en groeiruimte](#23-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
 | [2.4 Waardering](#24-waardering-checks-5-en-10) | Stap 2, fase 4 | Hoofdstuk Waardering |
 | [2.5 Prijs-kwaliteitmatrix](#25-prijs-kwaliteitmatrix-check-9-vragen-11-tot-en-met-14) | Stap 2, fase 5 | Hoofdstuk Prijs-kwaliteitmatrix |
-| [2.6 Management](#26-management-vragen-15-en-16) | Stap 2, fase 6 | Hoofdstuk Management |
-| [2.7 Pre-mortem](#27-pre-mortem) | Stap 2, afsluiting | Hoofdstuk Pre-mortem |
-| [2.8 Checks en keuze](#28-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
-| [2.9 Kandidaten vergelijken](#29-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
+| [2.6 Technische analyse](#26-technische-analyse) | Stap 2, fase 6 | Hoofdstuk Technische analyse |
+| [2.7 Management](#27-management-vragen-15-en-16) | Stap 2, fase 7 | Hoofdstuk Management |
+| [2.8 Pre-mortem](#28-pre-mortem) | Stap 2, afsluiting | Hoofdstuk Pre-mortem |
+| [2.9 Checks en keuze](#29-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
+| [2.10 Kandidaten vergelijken](#210-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
 | [3.1 Dekking en analistengat](#31-dekking-en-analistengat) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), ook bij stap 2 | Tabblad Analisten en mijn onderzoeksvragen |
 | [3.2 Onderzoeksvragen](#32-onderzoeksvragen) | Stap 3 | De volgorde van mijn onderzoek |
 | [3.3 Businessmodel en parameters](#33-businessmodel-en-parameters) | Stap 3, fase 2 | Parameters |
@@ -81,7 +82,7 @@ Houd je bij elk antwoord aan deze afspraken:
 | [7.1 Rapport voorbereiden](#71-rapport-voorbereiden) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De outline van het rapport |
 | [7.2 Tweede lezer](#72-tweede-lezer) | Stap 7 | Mijn correctielijst voor publicatie |
 
-Bij nieuwe kwartaalcijfers gebruik ik 2.0 en 2.1 opnieuw, en bij een signaal dat afgaat ook 2.7.
+Bij nieuwe kwartaalcijfers gebruik ik 2.0 en 2.1 opnieuw, en bij een signaal dat afgaat ook 2.8.
 
 ## Stap 1. Screenen
 
@@ -115,7 +116,7 @@ Begin je antwoord met # Vergelijking [industrie]
 
 ## Stap 2. Snel analyseren
 
-Ik zoek de snelste reden om te stoppen. Het nummer van de prompt is het nummer van de fase, en ik gebruik ze op volgorde in één gesprek. Een fase met een duidelijke belemmering bij een directe check stuurt mij meteen naar 2.8.
+Ik zoek de snelste reden om te stoppen. Het nummer van de prompt is het nummer van de fase, en ik gebruik ze op volgorde in één gesprek. Een fase met een duidelijke belemmering bij een directe check stuurt mij meteen naar 2.9.
 
 ### 2.0 Datasnapshot (check 1)
 
@@ -220,7 +221,32 @@ Help mij het bedrijf een plek te geven in mijn prijs-kwaliteitmatrix. Zoek eerst
 Begin je antwoord met ## Fase 5: prijs-kwaliteitmatrix
 ```
 
-### 2.6 Management (vragen 15 en 16)
+### 2.6 Technische analyse
+
+```text
+Help mij een moment te kiezen om in te stappen. Mijn doel is kopen op een hogere bodem in een stijgende trend. Gebruik de koersgrafiek die ik als afbeelding meestuur, en de modelwaarde uit fase 4.
+
+Lees eerst af wat er op de grafiek staat: het aandeel, of het een dag-, week- of maandgrafiek is, de laatste koers met datum, en welke lijnen en indicatoren erin staan met hun instellingen. Noem alleen getallen die je op de grafiek kunt aflezen, en zeg het als iets niet leesbaar is.
+
+Analyseer daarna de koers op hogere toppen en bodems (HH en HL) en lagere toppen en bodems (LH en LL), en zoek horizontale niveaus voor steun en weerstand bij recente toppen en bodems. Trek een Fibonacci-retracement van de laatste bodem naar de laatste hogere top, en gebruik het niveau van 38,2 procent als mogelijke plek voor een nieuwe hogere bodem. Staan er indicatoren op de grafiek, zoals de SMA 200, een EMA 10 of 20, de RSI of de Stoch RSI, gebruik ze dan ook.
+
+Beantwoord het volgende:
+- Wat is de trend? Noem de toppen en bodems met koers en datum, en zeg of er na een daling al een hogere top is.
+- Waar liggen steun en weerstand, en waar ligt het niveau van 38,2 procent?
+- In welke zone kan de volgende hogere bodem ontstaan, en hoeveel procent ligt die onder de koers?
+- Wat bevestigt die hogere bodem? Denk aan een week die sluit boven de top van de week ervoor, een Stoch RSI die onder 20 omhoog kruist, of meer volume bij de stijging.
+- Bij welke koers mislukt het patroon, omdat er dan een lagere bodem ontstaat?
+- Hoe lang duurden eerdere terugvallen na een hogere top op deze grafiek?
+- Hoe verhouden de zone en de huidige koers zich tot de modelwaarde uit fase 4?
+
+Een grafiek laat zien hoe de koers zich tot nu toe gedroeg. Wat de volgende beweging wordt, weet niemand zeker, en de keuze om te kopen of te wachten maak ik zelf.
+
+Begin je antwoord met ## Fase 6: technische analyse
+```
+
+**De grafiek maken.** Ik gebruik een weekgrafiek, want daarop zie je de trend van de laatste jaren zonder de ruis van losse dagen. Open het aandeel in TradingView of in de grafiek van je broker, kies één kaars per week en zet de hele periode sinds de beursgang in beeld, het liefst met een logaritmische schaal. Kun je indicatoren toevoegen, zet dan de SMA 200, een EMA 10 of 20, de RSI 14 en de Stoch RSI erbij. Niet iedereen kan dat in de gratis versie van zijn grafiekprogramma, en dan werkt de prompt ook met alleen de koers en het volume. Zorg dat de laatste koers en de datums op de as leesbaar zijn, en maak een schermafbeelding van het hele venster.
+
+### 2.7 Management (vragen 15 en 16)
 
 ```text
 Help mij het bestuur te beoordelen op wat het heeft gedaan, niet op wat het zegt. Gebruik de jaarverslagen uit fase 0 en zoek de laatste earnings call online. Beantwoord het volgende:
@@ -230,10 +256,10 @@ Help mij het bestuur te beoordelen op wat het heeft gedaan, niet op wat het zegt
 - Hoeveel aandelen heeft het bestuur zelf, en wat hebben insiders de laatste twaalf maanden gekocht of verkocht?
 - Wat valt op in de taal van de laatste call? Denk aan maatstaven die verdwenen zijn, doelen die zijn opgeschoven en vragen die niet beantwoord werden. Geef bij elke observatie het citaat, de vindplaats en de vraag die het bij mij oproept.
 
-Begin je antwoord met ## Fase 6: management
+Begin je antwoord met ## Fase 7: management
 ```
 
-### 2.7 Pre-mortem
+### 2.8 Pre-mortem
 
 ```text
 Help mij met een pre-mortem. Stel je voor dat het drie jaar later is en de belegging in dit aandeel flink is tegengevallen. Schrijf het meest waarschijnlijke verhaal over hoe dat is gebeurd, en zet erboven dat het verhaal verzonnen is. Beantwoord daarna het volgende:
@@ -245,7 +271,7 @@ Help mij met een pre-mortem. Stel je voor dat het drie jaar later is en de beleg
 Begin je antwoord met ## Pre-mortem
 ```
 
-### 2.8 Checks en keuze
+### 2.9 Checks en keuze
 
 ```text
 Help mij alle checks van de Belegger Kees Methode te doen. Het zijn tien directe No Go checks en zes aanvullende vragen, en ze staan in 03-Analyseproces/Bijlagen/02-NoGo-Checks.md. Gebruik alles uit dit gesprek en zoek alleen online als een antwoord nog ontbreekt.
@@ -278,7 +304,7 @@ Beantwoord het volgende:
 Begin je antwoord met ## Checks en keuze
 ```
 
-### 2.9 Kandidaten vergelijken
+### 2.10 Kandidaten vergelijken
 
 ```text
 Help mij deze kandidaten op volgorde te zetten: [namen en tickers, maximaal tien]. Ik wil weten welk bedrijf mijn volgende twintig uur onderzoek het meest waard is. Gebruik de snelle analyses die ik meegeef en mijn notitie per bedrijf: [wat ik weet en welke zorg ik heb]. Ik zoek twee hoge scores, want een goed bedrijf kan duur zijn en een zwak bedrijf goedkoop. Beantwoord het volgende:
