@@ -93,7 +93,7 @@ Houd je bij elk antwoord aan deze afspraken:
 Werk na elk antwoord in de snelle analyse mijn bestanden bij, zonder dat ik erom vraag:
 - Zet het antwoord onder dezelfde kop in het analysedocument van het bedrijf, boven Correcties van Kees. Verbeter een eerder antwoord dat door deze stap niet meer klopt, en zet erbij wat er veranderde.
 - Werk in het werkboek het tabblad van deze stap bij: financials, signalen of een extra tabblad.
-- Zet op vragen de nieuwe onbeantwoorde vragen in hun groep. Geef een vraag die nu beantwoord is de status beantwoord, met het antwoord en de bron, en voeg een dubbele vraag samen met de eerste.
+- Zet op vragen de nieuwe onbeantwoorde vragen in hun groep, dezelfde als onder ### Onbeantwoorde vragen in je antwoord. Loop daarna alle open vragen langs: geef een vraag die deze stap beantwoordt de status beantwoord of deels, met het antwoord en de bron, en voeg een dubbele vraag samen met de eerste.
 - Zet op notes de gekozen bronnen, de kerncijfers van deze stap en de keuzes die ik maakte.
 - Kun je mijn bestanden niet openen, sluit dan af met ### Voor het werkboek: per tabblad de regels die ik moet overnemen.
 
