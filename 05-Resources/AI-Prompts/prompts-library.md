@@ -202,21 +202,21 @@ Begin je antwoord met ## Fase 0: datasnapshot
 ```text
 Help mij de cijfers van het bedrijf in mijn werkboek te zetten, zodat ik een eerste omgekeerde DCF kan doen. Gebruik de documenten uit fase 0. Neem elk getal exact over uit de verslagen van het bedrijf en niet uit een dataleverancier. Zet kosten, rente-uitgaven en belasting als positief getal.
 
-Gebruik in elke tabel de kolommen van mijn werkboek: eerst de acht kwartalen van de laatste twee boekjaren, dan de laatste vijf boekjaren. Ontbreekt een kwartaal, laat de cel dan leeg en zeg waarom.
+Gebruik de kolommen van mijn werkboek: de kwartalen of halfjaren en de boekjaren die erin staan, en daarna de forecast. Ontbreekt een periode, laat de cel dan leeg en zeg waarom.
 
-Lever het in vijf delen. Wacht na elk deel tot ik "verder" typ, zodat ik de getallen kan controleren en in Excel kan zetten.
+Maak het werkboek in één keer af, met alle vijf delen hieronder. Zet elk getal één keer in het werkboek: een tweede plek verwijst met een formule naar de eerste. Een historische verhouding wordt in de forecast een gele invoercel. Zet uitleg en bronnen als opmerking in de cel. Geef daarna in je antwoord per deel wat je deed en wat opvalt, zodat ik het kan controleren en mijn opmerkingen kan geven.
 
-Deel 1, prestatieparameters. De maatstaven waarmee het bedrijf zichzelf meet in de kwartaalberichten, zoals het aantal vestigingen, de capaciteit, de prijs per eenheid en de bezetting. Splits het aantal vestigingen waar het kan in twee segmenten, bijvoorbeeld franchise en eigen beheer.
+Deel 1, omzetmodel. De maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, klanten, de capaciteit, de prijs per eenheid en de bezetting, en de omzet per segment. Bouw het omzetmodel op die eenheden. Zijn er geen eenheden, bouw het dan op de groei per segment. Een maatstaf die het bedrijf niet meer noemt, gaat als historisch signaal naar signalen.
 
-Deel 2, resultatenrekening. Omzet per segment, de kostenregels zoals het bedrijf ze rapporteert, operationele winst, rente-inkomsten, rente-uitgaven, overige baten en lasten, winst voor belasting, belasting en nettowinst. Controleer of de omzet en de nettowinst optellen tot het totaal in het verslag en noem elk verschil.
+Deel 2, resultatenrekening. Omzet per segment, de kostenregels zoals het bedrijf ze rapporteert, operationele winst, rente-inkomsten, rente-uitgaven, overige baten en lasten, winst voor belasting, belasting, nettowinst, aandelen, winst per aandeel en dividend. Controleer of de omzet en de nettowinst optellen tot het totaal in het verslag en noem elk verschil.
 
-Deel 3, kasstroom en balans, alleen per jaar. Operationele kasstroom, investeringen en aandelenbeloning, en daarmee de aangepaste FCF per jaar met elke stap apart. De balans zoals het bedrijf hem rapporteert, met een controle of activa en passiva gelijk zijn. Geef voor het laatste kwartaal apart: cash, kortlopende beleggingen, geblokkeerde cash, bankschuld, leaseschulden en geld dat het bedrijf voor anderen vasthoudt, zoals borg of geld van franchisenemers.
+Deel 3, kasstroom en balans. Operationele kasstroom, investeringen, leasebetalingen, aandelenbeloning en rente-inkomsten, en daarmee de aangepaste FCF met elke stap apart. De balans zoals het bedrijf hem rapporteert, met een controle of activa en passiva gelijk zijn. Reken liquiditeit, solvabiliteit, voorraaddagen, debiteurendagen, crediteurendagen en het rendement op het eigen en het geïnvesteerde vermogen uit. Lees per balanspost in de toelichting wat erin zit en zet dat kort als opmerking bij de post. Geef voor de laatste periode apart: cash, kortlopende beleggingen, geblokkeerde cash, bankschuld, leaseschulden en geld dat het bedrijf voor anderen vasthoudt, zoals borg of geld van franchisenemers.
 
-Deel 4, van historie naar forecast. Reken per jaar de verhoudingen uit: de groei van het aantal vestigingen, de omzet per gemiddelde vestiging, elke kostenpost als percentage van de omzet en de effectieve belastingdruk. Zoek de guidance van het bedrijf voor het lopende jaar. Stel daarna voor het lopende jaar en de tien jaren daarna per parameter een waarde voor, met in één zin waarom. Markeer elke eigen keuze met [aanname].
+Deel 4, van historie naar forecast. Reken per periode de verhoudingen uit: de groei per segment of eenheid, de marges, elke kostenpost als percentage van de omzet, de effectieve belastingdruk en de kasconversie. Zoek de guidance van het bedrijf voor het lopende jaar. Stel daarna voor het lopende jaar en de tien jaren daarna per parameter een waarde voor, met in één zin waarom. Markeer elke eigen keuze met [aanname].
 
 Deel 5, omgekeerde DCF. Neem de aangepaste FCF van het lopende jaar als start. Reken de ondernemingswaarde van vandaag uit: koers maal verwaterde aandelen min netto cash. Zoek de jaarlijkse groei over tien jaar die bij een discount rate van 10 procent en 2 procent eeuwige groei die ondernemingswaarde verklaart. Reken daarnaast met de forecast uit deel 4 de modelwaarde per aandeel uit. Zet de ingeprijsde groei naast de groei in de forecast en naast de groei van de laatste vijf jaar.
 
-Sluit deel 5 af met ### Onbeantwoorde vragen, per groep.
+Sluit af met ### Onbeantwoorde vragen, per groep.
 
 Begin je antwoord met ## Fase 1: lezen en overtypen
 ```
