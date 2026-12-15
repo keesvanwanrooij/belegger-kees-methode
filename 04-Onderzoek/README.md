@@ -3,8 +3,7 @@
 Ik wil laten zien hoe ik tot mijn afwegingen kom, inclusief de vragen en lessen die onderweg ontstaan. In deze map staan alleen documenten die ik bewust heb gekozen en zelf heb nagelezen voor openbare inzage.
 
 - Werk in uitvoering: mijn werkmap. Die staat in een aparte, privé repository en niet hier.
-- [Aandelenanalyses](Analyses/README.md): de plek voor gecontroleerde openbare dossiers.
-- [Onderzoeksarchief](Archief/README.md): terugblikken op afgerond of gestopt onderzoek.
+- [Aandelenanalyses](Analyses/README.md): mijn gecontroleerde openbare dossiers, met later de terugblik erbij.
 
 ## Hoe een dossier hier terechtkomt
 
@@ -12,11 +11,13 @@ Een nieuwe analyse begint in de werkmap, met een kopie van de [templates](../05-
 
 Pas als een dossier de [publicatiecontrole](../01-Docs/07-Publicatiecontrole.md) doorstaat, kopieer ik een bewust gekozen versie naar de analysesmap. Elk openbaar dossier krijgt een eigen map met een README die zegt om welk bedrijf en welke notering het gaat, wat de onderzoeksvraag en de conclusie waren, op welke verslagperiode en koers de cijfers rusten, wat de status is, welke bronnen zijn gebruikt, welke onzekerheden er blijven en wat mijn positie en belangen op de publicatiedatum waren. De [redactionele werkwijze](../01-Docs/01-Redactionele-Werkwijze.md) beschrijft die controle.
 
+Na publicatie verhuist het werkdossier naar het archief in mijn werkmap, en dat is ook privé.
+
 Een werkbestand dat automatisch is opgeslagen is nog geen publicatie. Het portefeuillebestand blijft altijd in de werkmap; bedragen en posities horen niet in de openbare map, alleen de positieverklaring in een gepubliceerd rapport.
 
 ## Wat er nu staat
 
-Het eerste rapport is de analyse van [Natural Food International (1837.HK)](Analyses/Natural-Food-International/README.md) van 15 december 2026. Dat is een snelle analyse. Een uitgebreide analyse staat er nog niet. Het eerste dossier dat ik met alle templates doorloop is Basic-Fit; dat werk staat in de werkmap tot ik het heb nagekeken en het de publicatiecontrole doorstaat. Een terugblik in het archief is geen vervanging voor zo'n rapport.
+Het eerste rapport is de analyse van [Natural Food International (1837.HK)](Analyses/Natural-Food-International/README.md) van 15 december 2026. Dat is een snelle analyse. Een uitgebreide analyse staat er nog niet. Het eerste dossier dat ik met alle templates doorloop is Basic-Fit; dat werk staat in de werkmap tot ik het heb nagekeken en het de publicatiecontrole doorstaat. Een terugblik is geen vervanging voor zo'n rapport.
 
 ## Wat een openbaar dossier wel en niet is
 

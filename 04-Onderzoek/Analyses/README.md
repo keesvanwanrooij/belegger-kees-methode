@@ -6,7 +6,7 @@ Hier staan mijn gecontroleerde analyses en onderzoeksrapporten.
 | --- | --- | --- |
 | [Natural Food International (1837.HK)](Natural-Food-International/README.md) | 15 december 2026 | Snelle analyse |
 
-Een dossier begint met een eigen README: bedrijf en notering, onderzoeksvraag, conclusie, verslagperiode, publicatiestatus, bronnen, onzekerheden en positieverklaring op de publicatiedatum. De README verbindt het rapport met de gebruikte onderdelen van de methode en met de [terugblik](../Archief/README.md) als die er later komt.
+Een dossier begint met een eigen README: bedrijf en notering, onderzoeksvraag, conclusie, verslagperiode, publicatiestatus, bronnen, onzekerheden en positieverklaring op de publicatiedatum. De README verbindt het rapport met de gebruikte onderdelen van de methode en met de terugblik als die er later komt. Een terugblik beschrijft wat ik toen wist, wat mijn afweging was en wat later bekend werd. De oorspronkelijke analyse verander ik daarvoor niet.
 
 Ik publiceer hier geen eerste concepten. Niet-bevestigde gegevens blijven herkenbaar en mogen geen stellige conclusie dragen. Privéwerkaantekeningen en volledig gekopieerde rapporten van derden worden niet standaard meegepubliceerd.
 

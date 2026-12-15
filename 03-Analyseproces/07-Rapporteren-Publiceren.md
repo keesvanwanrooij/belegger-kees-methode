@@ -27,7 +27,7 @@ Het afgeronde dossier uit [stap 3](03-Uitgebreid-Analyseren.md) en [stap 4](04-W
 5. **Eerst de cijfers.** Ik vergelijk elk cijfer in de tekst met mijn werkboek en de bron, voordat ik aan taal en stijl begin. De meeste fouten die ik vind zijn cijfers die tussen twee hoofdstukken verschillen, een verkeerde periode, of een ondernemingswaarde en aandelenwaarde die door elkaar lopen.
 6. **De publicatiecontrole.** Ik loop de zeven punten uit de [publicatiecontrole](../01-Docs/07-Publicatiecontrole.md) na: bedrijf en verslagperiode, gecontroleerde cijfers, onzekerheden en tegenargumenten, positie en belangen op de publicatiedatum, waar ik AI voor heb gebruikt, geen privégegevens of materiaal zonder rechten, en status, auteur, datum en links.
 7. **Zelf teruglezen.** Ik publiceer alleen een tekst die ik zelf heb nagelezen. Een concept van een taalmodel is nog niet goedgekeurd omdat het mijn stem nabootst.
-8. **Publiceren.** De gecontroleerde versie gaat naar [Onderzoek/Analyses](../04-Onderzoek/Analyses/README.md) met een eigen README: bedrijf en notering, onderzoeksvraag, conclusie, verslagperiode, status, bronnen, onzekerheden en positieverklaring. De blogpost gaat naar beleggerkees.nl. De werkversie blijft in de werkmap.
+8. **Publiceren.** De gecontroleerde versie gaat naar [Onderzoek/Analyses](../04-Onderzoek/Analyses/README.md) met een eigen README: bedrijf en notering, onderzoeksvraag, conclusie, verslagperiode, status, bronnen, onzekerheden en positieverklaring. De blogpost gaat naar beleggerkees.nl. Daarna verhuist het werkdossier naar de map `Archief` in mijn werkmap, die privé is.
 9. **Corrigeren.** Een tikfout herstel ik direct. Bij een inhoudelijke fout komt er een zichtbare correctienotitie met datum, oude strekking, juiste uitleg en bron. Een historisch besluit verander ik niet achteraf.
 
 ## Prompts
@@ -58,4 +58,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 9 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

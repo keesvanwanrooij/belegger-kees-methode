@@ -25,7 +25,7 @@ Ik kan ook voldoende weten om mijn huidige afweging op te schrijven. Onzekerheid
 
 ## Vastleggen en leren
 
-Ik noteer de blokkade, gekozen stap en reden in mijn interne dossier. Een bewust gedeelde les kan later in een [openbare terugblik](../../04-Onderzoek/Archief/README.md) komen.
+Ik noteer de blokkade, gekozen stap en reden in mijn interne dossier. Een bewust gedeelde les kan later als terugblik bij een [openbare analyse](../../04-Onderzoek/Analyses/README.md) komen.
 
 Bij mijn periodieke terugblik zoek ik naar terugkerende problemen. Als ik vaak strand op ontbrekende uitsplitsingen, kan ik mijn model aanpassen. Als ik steeds nieuwe kansen zoek terwijl er al werk ligt, kan ik mijn kandidatenlijst verkleinen.
 
