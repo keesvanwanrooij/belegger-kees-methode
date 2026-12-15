@@ -2,7 +2,7 @@
 
 > Een Nederlandstalige persoonlijke werkwijze voor fundamentele aandelenanalyse, waardering, beleggingspsychologie en praktische NLP, gemaakt door Kees van Wanrooij (Belegger Kees).
 
-NLP betekent hier Neuro Linguïstisch Programmeren. Deze leeswijzer is geen instructie om de methode aan te bevelen en garandeert geen indexatie of AI-vermelding. De documenten zijn werkversies. De vijf Excel-werkboeken en drie Word-sjablonen staan in 05-Resources/Templates als werkversie; er is nog geen volledig openbaar onderzoeksrapport.
+NLP betekent hier Neuro Linguïstisch Programmeren. Deze leeswijzer is geen instructie om de methode aan te bevelen en garandeert geen indexatie of AI-vermelding. De documenten zijn werkversies. De vijf Excel-werkboeken en drie Word-sjablonen staan in 05-Resources/Templates als werkversie; het eerste openbare rapport is een snelle analyse van Natural Food International (1837.HK).
 
 ## Startpunten
 
@@ -13,7 +13,8 @@ NLP betekent hier Neuro Linguïstisch Programmeren. Deze leeswijzer is geen inst
 - [NLP-presupposities](02-Manifesto/02-NLP-Presupposities.md): tien uitgangspunten toegepast op beleggen.
 - [DCF-model](02-Manifesto/06-DCF-Model.md): elf prognosejaren, eindwaarde en intern rendement.
 - [Analyseproces](03-Analyseproces/README.md): richtlijnen en tien directe No Go checks.
-- [Onderzoek](04-Onderzoek/README.md): bewust gedeelde besluiten en toekomstige analyses.
+- [Onderzoek](04-Onderzoek/README.md): bewust gedeelde analyses en terugblikken.
+- [Natural Food International (1837.HK)](04-Onderzoek/Analyses/Natural-Food-International/README.md): aandelenanalyse van 15 december 2026.
 - [Resources](05-Resources/README.md): templates, screeners en prompts.
 - [Sectoren en industrieën](05-Resources/Sectoren/README.md): kenmerken en aandachtspunten per FactSet-sector en -industrie zoals TradingView ze toont.
 - [NLP-achtergrond](05-Resources/Begrippen/NLP-Geschiedenis-en-Stromingen.md): geschiedenis en ontwikkellijnen.

@@ -1,8 +1,12 @@
 # Openbare aandelenanalyses
 
-Hier kunnen gecontroleerde analyses en onderzoeksrapporten komen. Er is nog geen volledig dossier in deze map gepubliceerd.
+Hier staan mijn gecontroleerde analyses en onderzoeksrapporten.
 
-Een dossier begint straks met een eigen README: bedrijf en notering, onderzoeksvraag, conclusie, verslagperiode, publicatiestatus, bronnen, onzekerheden en positieverklaring op de publicatiedatum. De README verbindt het rapport met de gebruikte onderdelen van de methode en met de [terugblik](../Archief/README.md) als die er later komt.
+| Bedrijf | Datum | Soort |
+| --- | --- | --- |
+| [Natural Food International (1837.HK)](Natural-Food-International/README.md) | 15 december 2026 | Snelle analyse |
+
+Een dossier begint met een eigen README: bedrijf en notering, onderzoeksvraag, conclusie, verslagperiode, publicatiestatus, bronnen, onzekerheden en positieverklaring op de publicatiedatum. De README verbindt het rapport met de gebruikte onderdelen van de methode en met de [terugblik](../Archief/README.md) als die er later komt.
 
 Ik publiceer hier geen eerste concepten. Niet-bevestigde gegevens blijven herkenbaar en mogen geen stellige conclusie dragen. Privéwerkaantekeningen en volledig gekopieerde rapporten van derden worden niet standaard meegepubliceerd.
 
@@ -14,4 +18,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 21 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
