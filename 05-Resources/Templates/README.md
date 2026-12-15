@@ -25,16 +25,16 @@ Ik bouw mijn Excel-modellen met de standaardkleuren van Excel, zodat ik bij elk 
 
 | Opmaak | Betekenis |
 | --- | --- |
-| Blauw getal (standaardkleur Blauw) | Ingevuld: een vast getal dat ik uit een bron overneem of zelf intyp, zoals een jaarcijfer of een slotkoers |
+| Blauw getal (standaardkleur Blauw) | Overgenomen uit een bron, zoals een jaarcijfer of een slotkoers |
 | Zwart getal | Berekening: een formule |
-| Gele opvulling (standaardkleur Geel) | Invoer: een getal dat ik kies en waar het model op draait, zoals een groeiaanname of de disconteringsvoet |
-| Lichtblauwe opvulling (standaardkleur Lichtblauw) | Uitkomst: het getal dat het model oplevert |
+| Zwart getal op geel (standaardkleur Geel) | Invoer: een getal dat ik kies en waar het model op draait, zoals een groeiaanname of de disconteringsvoet |
+| Zwart getal op lichtblauw (standaardkleur Lichtblauw) | Uitkomst: het getal dat het model oplevert |
 
 De kleuren gelden alleen voor getallen. Tekst, zoals een ticker, een ISIN of een sectorindeling, blijft zwart en zonder opvulling. De kopregel is vet en staat vast, zonder het venster te splitsen. Lees mij legt deze kleuren in elk werkboek uit.
 
-Het werkboek voor de snelle analyse heeft deze kleuren al. De andere vier hebben ze nog niet. Daarin is lichtblauw een invoercel, geen kleur een formule, lichtgeel een controlecel die In orde toont of een melding geeft, en grijs een kopregel. Ik zet ze om wanneer ik ze in Excel bijwerk.
+Ook de decimalen zijn overal gelijk. Bedragen in miljoenen, percentages en multiples hebben 1 decimaal, een koers of bedrag per aandeel 2, een wisselkoers 4, en aantallen en dagen hebben er geen.
 
-Het screeningwerkboek wijkt daarvan af. Dat heb ik zelf ingericht zoals ik een ronde werkelijk doe: geen kleurcodes, geen keuzelijsten en geen velden die mij tijdens het screenen niet helpen kiezen. Ik vul alleen Kandidaten in; Ronde rekent zichzelf uit.
+Het screeningwerkboek heb ik ingericht zoals ik een ronde werkelijk doe: geen keuzelijsten en geen velden die mij tijdens het screenen niet helpen kiezen. Ik vul alleen Kandidaten in, want Ronde rekent automatisch.
 
 Tekstcellen waarin ik drie tot vijf zinnen schrijf, zoals een antwoord, een reden of een these, zijn breed en hebben tekstterugloop. Ze groeien mee als ik meer schrijf.
 

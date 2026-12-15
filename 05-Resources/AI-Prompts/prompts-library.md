@@ -204,7 +204,7 @@ Help mij de cijfers van het bedrijf in mijn werkboek te zetten, zodat ik een eer
 
 Gebruik de kolommen van mijn werkboek: de kwartalen of halfjaren en de boekjaren die erin staan, en daarna de forecast. Ontbreekt een periode, laat de cel dan leeg en zeg waarom.
 
-Maak het werkboek in één keer af, met alle vijf delen hieronder. Zet elk getal één keer in het werkboek: een tweede plek verwijst met een formule naar de eerste. Een historische verhouding wordt in de forecast een gele invoercel. Zet uitleg en bronnen als opmerking in de cel. Geef daarna in je antwoord per deel wat je deed en wat opvalt, zodat ik het kan controleren en mijn opmerkingen kan geven.
+Maak het werkboek in één keer af, met alle vijf delen hieronder. Zet elk getal één keer in het werkboek: een tweede plek verwijst met een formule naar de eerste. Een historische verhouding wordt in de forecast een invoercel: zwart op geel. Getallen uit een bron zijn blauw en berekeningen zwart, met 1 decimaal, per aandeel 2 en aantallen zonder. Zet uitleg en bronnen als opmerking in de cel. Geef daarna in je antwoord per deel wat je deed en wat opvalt, zodat ik het kan controleren en mijn opmerkingen kan geven.
 
 Deel 1, omzetmodel. De maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, klanten, de capaciteit, de prijs per eenheid en de bezetting, en de omzet per segment. Bouw het omzetmodel op die eenheden. Zijn er geen eenheden, bouw het dan op de groei per segment. Een maatstaf die het bedrijf niet meer noemt, gaat als historisch signaal naar signalen.
 
