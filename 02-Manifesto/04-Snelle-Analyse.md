@@ -45,9 +45,9 @@ Naast de koers en de marktkapitalisatie leg ik de periode van de bedrijfsgegeven
 
 Voordat ik iets vind van een bedrijf, wil ik weten hoe het zichzelf uitlegt. Ik lees de kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bestuur beschrijft wat het bedrijf doet en hoe het jaar ging. Bij een Amerikaanse notering zijn dat in een 20-F Item 4 en Item 5, en in een 10-K Item 1 en Item 7.
 
-Daarna komen de prestatieparameters in Excel. Dat zijn de maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, de prijs per kamer of de bezetting. Daarna volgen de resultatenrekening, de kasstroom en de balans. AI zet die getallen voor mij klaar, maar ik controleer ze zelf tegen het verslag, want juist daardoor krijg ik gevoel voor het bedrijf. Ik zie welke post groeit, welke kosten meebewegen en waar een cijfer opeens niet past.
+Daarna komen de prestatieparameters in Excel. Dat zijn de maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, de prijs per kamer of de bezetting. Daarna volgen de resultatenrekening, de kasstroom en de balans. Ik neem tien boekjaren, want dan zie ik ook hoe het bedrijf door een slechte periode kwam. AI zet die getallen in stappen voor mij klaar. Na elke stap kijk ik het deel na tegen het verslag, want juist daardoor krijg ik gevoel voor het bedrijf. Ik zie welke post groeit, welke kosten meebewegen en waar een cijfer opeens niet past.
 
-Met die cijfers reken ik een eerste forecast en een eerste omgekeerde DCF: welke groei van de vrije kasstroom vraagt de koers? Dit is de grootste fase van de snelle analyse, want alles wat daarna komt bouwt op deze kennis. Snap ik de cijfers na het overtypen nog steeds niet, dan is dat zelf een reden om te stoppen.
+Met die cijfers reken ik een eerste forecast en een eerste omgekeerde DCF. De aannames die de waarde het meest bepalen kies ik eerst, met de historie en de guidance ernaast. Daarna komt de vraag: welke groei van de vrije kasstroom vraagt de koers? Dit is de grootste fase van de snelle analyse, want alles wat daarna komt bouwt op deze kennis. Snap ik de cijfers na het overtypen nog steeds niet, dan is dat zelf een reden om te stoppen.
 
 ### Fase 2: business model
 
@@ -137,6 +137,8 @@ Bijgewerkt op 12 december 2026: er is een nieuwe fase 1, lezen en overtypen, en 
 
 Bijgewerkt op 13 december 2026: na de prijs-kwaliteitmatrix komt een nieuwe fase 6, technische analyse, en management is nu fase 7.
 
+Bijgewerkt op 15 december 2026: fase 1 gaat in zeven stappen met een controle na elke stap, en de historie is tien jaar in plaats van vijf.
+
 ## Verder lezen
 
 [Alle hoofdstukken](README.md) · [De Belegger Kees Methode](../README.md) · [Bronnen en redactionele werkwijze](../01-Docs/README.md)
@@ -145,4 +147,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 13 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

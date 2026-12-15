@@ -23,8 +23,8 @@ Bij de snelle analyse werk ik in één werkboek, gemaakt uit het [sjabloon](../T
 
 | Tabblad | Wat erin komt |
 | --- | --- |
-| main | De koers, het aantal aandelen, de marktkapitalisatie en de wisselkoers. De koers en het aantal aandelen komen uit het gegevenstype Aandelen van Excel. |
-| financials | De prestatieparameters, de resultatenrekening, de kasstroom en de balans, met de forecast, de waardering en de omgekeerde DCF. |
+| main | De koers, het aantal aandelen en de marktkapitalisatie. De koers en het aantal aandelen komen uit het gegevenstype Aandelen van Excel. |
+| financials | De prestatieparameters, de resultatenrekening, de kasstroom en de balans over tien jaar, met de forecast, de waardering en de omgekeerde DCF. |
 | signalen | De signalen uit de pre-mortem met hun drempel, per kwartaal bijgewerkt, en de maatstaven die het bestuur niet meer noemt. |
 | vragen | De onbeantwoorde vragen per groep, met de bron en de datum, de status, aan wie ik ze stel en het antwoord. |
 | notes | Wat ik las, welke bronnen ik koos en welke keuzes ik maakte, per onderwerp. |
@@ -59,7 +59,7 @@ De checks 1 tot en met 10 zijn de directe checks en 11 tot en met 16 de aanvulle
 
 ## Chatbot of AI coding agent
 
-De prompts werken in een gewone chatbot, zoals ChatGPT, Claude of Gemini. Dan zet ik de projectinstructie erboven en plak ik de prompts één voor één. De tabellen en antwoorden zet ik zelf in mijn werkboek en mijn Word-document. Bij een lange prompt zoals 2.1 kan een chatbot tegen zijn limiet aanlopen, en daarom vraagt die prompt om het antwoord in delen.
+De prompts werken in een gewone chatbot, zoals ChatGPT, Claude of Gemini. Dan zet ik de projectinstructie erboven en plak ik de prompts één voor één. De tabellen en antwoorden zet ik zelf in mijn werkboek en mijn Word-document. Prompt 2.1 gaat in zeven stappen, want een chatbot kan anders tegen zijn limiet aanlopen. Na elke stap bekijk ik het deel in mijn werkboek en typ ik "verder".
 
 Zelf werk ik het liefst met Claude Code. Dat is een AI coding agent die in een map op mijn computer werkt. Ik open hem in de map van deze methode, en daarin staat ook mijn eigen werkmap met per bedrijf de verslagen, het werkboek en het Word-document. De agent leest dan zelf de hoofdstukken, de templates en de verslagen. Ik hoef niets te plakken, en in fase 1 zet de agent de cijfers meteen in mijn werkboek in plaats van in een tabel. Met Codex van OpenAI zou dit op dezelfde manier moeten werken, maar dat heb ik zelf niet getest.
 
@@ -107,7 +107,7 @@ Maak na prompt 2.9 en mijn keuze het beleggingsrapport volgens prompt 2.11, zond
 | [1.1 Top 50 maken](#11-top-50-maken) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Tabblad Kandidaten van het screeningwerkboek |
 | [1.2 Bedrijven in één industrie vergelijken](#12-bedrijven-in-één-industrie-vergelijken) | Stap 1 | De volgorde op Kandidaten, en de kolommen Business model, Reden om verder te kijken, Wat kan er mis gaan? en Omzet model |
 | [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | Tabblad main en het hoofdstuk Datasnapshot |
-| [2.1 Lezen en overtypen](#21-lezen-en-overtypen-checks-8-en-10) | Stap 2, fase 1 | Tabblad financials: prestatieparameters, jaarrekening, forecast en omgekeerde DCF |
+| [2.1 Lezen en overtypen](#21-lezen-en-overtypen-checks-8-en-10) | Stap 2, fase 1 | Tabblad financials, in zeven stappen: omzetmodel, resultatenrekening, kasstroom, balans, verhoudingen, forecast en omgekeerde DCF |
 | [2.2 Business model](#22-business-model-checks-3-6-en-7) | Stap 2, fase 2 | Hoofdstuk Business model |
 | [2.3 Markt en groeiruimte](#23-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
 | [2.4 Waardering](#24-waardering-checks-5-en-10) | Stap 2, fase 4 | Hoofdstuk Waardering |
@@ -200,25 +200,40 @@ Begin je antwoord met ## Fase 0: datasnapshot
 ### 2.1 Lezen en overtypen (checks 8 en 10)
 
 ```text
-Help mij de cijfers van het bedrijf in mijn werkboek te zetten, zodat ik een eerste omgekeerde DCF kan doen. Gebruik de documenten uit fase 0. Neem elk getal exact over uit de verslagen van het bedrijf en niet uit een dataleverancier. Zet kosten, rente-uitgaven en belasting als positief getal.
+Help mij de cijfers van het bedrijf in mijn werkboek te zetten, zodat ik een eerste omgekeerde DCF kan doen. Gebruik de documenten uit fase 0 en neem elk getal exact over uit de verslagen van het bedrijf.
 
-Gebruik de kolommen van mijn werkboek: de kwartalen of halfjaren en de boekjaren die erin staan, en daarna de forecast. Ontbreekt een periode, laat de cel dan leeg en zeg waarom.
+Werk in zeven stappen. Doe één stap per antwoord en wacht tot ik "verder" typ, zodat ik het deel in mijn werkboek kan bekijken. Verwerk mijn feedback voordat je aan de volgende stap begint.
 
-Maak het werkboek in één keer af, met alle vijf delen hieronder. Zet elk getal één keer in het werkboek: een tweede plek verwijst met een formule naar de eerste. Een historische verhouding wordt in de forecast een invoercel: zwart op geel. Getallen uit een bron zijn blauw en berekeningen zwart, met 1 decimaal, per aandeel 2 en aantallen zonder. Zet uitleg en bronnen als opmerking in de cel. Geef daarna in je antwoord per deel wat je deed en wat opvalt, zodat ik het kan controleren en mijn opmerkingen kan geven.
+Stap 1, omzetmodel. De maatstaven waarmee het bedrijf zichzelf meet, zoals vestigingen, klanten, capaciteit, prijs per eenheid of terugkerende omzet, en de omzet per segment. Bouw het model op volume maal prijs. Geeft het bedrijf geen volumes, gebruik dan de groei per segment. Sluit een nieuwe segmentindeling aan op de oude. Een maatstaf die het bedrijf niet meer noemt, gaat naar signalen.
 
-Deel 1, omzetmodel. De maatstaven waarmee het bedrijf zichzelf meet, zoals het aantal vestigingen, klanten, de capaciteit, de prijs per eenheid en de bezetting, en de omzet per segment. Bouw het omzetmodel op die eenheden. Zijn er geen eenheden, bouw het dan op de groei per segment. Een maatstaf die het bedrijf niet meer noemt, gaat als historisch signaal naar signalen.
+Stap 2, resultatenrekening. Van de omzet per segment tot en met de nettowinst, met de aandelen, de winst per aandeel en het dividend. Zet de kosten, rente-uitgaven en belasting als positief getal.
 
-Deel 2, resultatenrekening. Omzet per segment, de kostenregels zoals het bedrijf ze rapporteert, operationele winst, rente-inkomsten, rente-uitgaven, overige baten en lasten, winst voor belasting, belasting, nettowinst, aandelen, winst per aandeel en dividend. Controleer of de omzet en de nettowinst optellen tot het totaal in het verslag en noem elk verschil.
+Stap 3, kasstroom. De operationele kasstroom, investeringen, leasebetalingen, aandelenbeloning en rente, en daarmee de aangepaste FCF met elke stap apart.
 
-Deel 3, kasstroom en balans. Operationele kasstroom, investeringen, leasebetalingen, aandelenbeloning en rente-inkomsten, en daarmee de aangepaste FCF met elke stap apart. De balans zoals het bedrijf hem rapporteert, met een controle of activa en passiva gelijk zijn. Reken liquiditeit, solvabiliteit, voorraaddagen, debiteurendagen, crediteurendagen en het rendement op het eigen en het geïnvesteerde vermogen uit. Lees per balanspost in de toelichting wat erin zit en zet dat kort als opmerking bij de post. Geef voor de laatste periode apart: cash, kortlopende beleggingen, geblokkeerde cash, bankschuld, leaseschulden en geld dat het bedrijf voor anderen vasthoudt, zoals borg of geld van franchisenemers.
+Stap 4, balans. De balans zoals het bedrijf hem rapporteert, met per post een korte opmerking over wat erin zit. Daaronder liquiditeit, solvabiliteit, het rendement op het vermogen en de dagen voorraad, debiteuren en crediteuren. Geef van de laatste periode apart: cash, beleggingen, geblokkeerde cash, bankschuld, leaseschulden en geld dat het bedrijf voor anderen vasthoudt.
 
-Deel 4, van historie naar forecast. Reken per periode de verhoudingen uit: de groei per segment of eenheid, de marges, elke kostenpost als percentage van de omzet, de effectieve belastingdruk en de kasconversie. Zoek de guidance van het bedrijf voor het lopende jaar. Stel daarna voor het lopende jaar en de tien jaren daarna per parameter een waarde voor, met in één zin waarom. Markeer elke eigen keuze met [aanname].
+Stap 5, historische verhoudingen. De groei per segment of eenheid, los van overnames als het bedrijf die cijfers geeft, de marges, elke kostenpost als percentage van de omzet, de belastingdruk en de kasconversie.
 
-Deel 5, omgekeerde DCF. Neem de aangepaste FCF van het lopende jaar als start. Reken de ondernemingswaarde van vandaag uit: koers maal verwaterde aandelen min netto cash. Zoek de jaarlijkse groei over tien jaar die bij een discount rate van 10 procent en 2 procent eeuwige groei die ondernemingswaarde verklaart. Reken daarnaast met de forecast uit deel 4 de modelwaarde per aandeel uit. Zet de ingeprijsde groei naast de groei in de forecast en naast de groei van de laatste vijf jaar.
+Stap 6, forecast. Zoek eerst de guidance voor het lopende jaar. Leg mij daarna meerkeuzevragen voor over de drie tot vijf aannames die de waarde het meest bepalen. Geef per vraag de historie, de guidance en je eigen voorstel. Vul na mijn antwoord het lopende jaar en de tien jaren daarna in, stel de overige aannames voor en markeer die met [aanname].
 
-Sluit af met ### Onbeantwoorde vragen, per groep.
+Stap 7, omgekeerde DCF. Neem de aangepaste FCF van het lopende jaar als start. De ondernemingswaarde is de koers maal de verwaterde aandelen min de netto cash. Zoek de groei over tien jaar die deze waarde verklaart bij een discount rate van 10 procent en 2 procent eeuwige groei. Reken met de forecast ook de modelwaarde per aandeel uit. Zet de ingeprijsde groei naast de groei in de forecast en de historische groei.
 
-Begin je antwoord met ## Fase 1: lezen en overtypen
+Zo vul je het werkboek:
+- Tien boekjaren en de laatste acht kwartalen of vier halfjaren. Is het bedrijf korter beursgenoteerd, neem dan elk jaar dat beschikbaar is.
+- Elk getal staat er één keer, en een tweede plek verwijst met een formule naar de eerste.
+- Een getal uit een bron is blauw, een berekening zwart en een aanname zwart op geel.
+- Bronnen en uitleg staan als opmerking in de cel.
+- Controleer in stap 2, 3 en 4 of de cijfers optellen tot het totaal in het verslag. Laat een ontbrekend getal leeg en noem het in je antwoord.
+
+Sluit elke stap af met:
+### Wat opvalt
+Drie tot vijf punten over de cijfers, met elk verschil met het verslag.
+### Vragen aan jou
+Meerkeuzevragen over de keuzes in deze stap, met je eigen voorstel erbij.
+
+Geef na stap 7 ook ### Onbeantwoorde vragen, per groep.
+
+Begin elk antwoord met ## Fase 1, stap [nummer]: [naam]
 ```
 
 ### 2.2 Business model (checks 3, 6 en 7)
@@ -611,4 +626,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

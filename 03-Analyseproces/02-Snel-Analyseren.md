@@ -16,10 +16,10 @@ De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee 
 
 Ik werk met één Excel-werkboek en één Word-document.
 
-**Excel: `03-Snelle-Analyse.xlsx`.** Het werkboek heeft drie tabbladen:
+**Excel: `03-Snelle-Analyse.xlsx`.** Het werkboek heeft vijf tabbladen:
 
-- **main**: de koers, het aantal aandelen, de marktkapitalisatie en de wisselkoers naar de rapportagevaluta. De koers en het aantal aandelen komen uit het gegevenstype Aandelen.
-- **financials**: de prestatieparameters, de resultatenrekening, de kasstroom en de balans, met de modelparameters, de forecast, de waardering en de omgekeerde DCF. De kwartalen staan in D tot en met K, de jaren in M tot en met Q en de forecast voor tien jaar in R tot en met AB.
+- **main**: de koers, het aantal aandelen en de marktkapitalisatie. De koers en het aantal aandelen komen uit het gegevenstype Aandelen.
+- **financials**: de prestatieparameters, de resultatenrekening, de kasstroom en de balans, met de modelparameters, de forecast, de waardering en de omgekeerde DCF. De laatste acht kwartalen staan in D tot en met K, tien boekjaren in M tot en met V, het lopende jaar in W en de forecast voor de tien jaren daarna in X tot en met AG.
 - **signalen**: de signalen uit de pre-mortem met hun drempel, die ik na elk kwartaalbericht bijwerk, en de maatstaven die het bestuur niet meer noemt.
 - **vragen**: de onbeantwoorde vragen per groep, met de bron, de status, aan wie ik ze stel en het antwoord. Elke prompt sluit af met zulke vragen, en ik werk dit tabblad na elke fase bij.
 - **notes**: wat ik las en welke keuzes ik maakte, per onderwerp.
@@ -43,12 +43,12 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
 
 ## Hoe ik de fasen doe
 
-1. **Fase 0, datasnapshot.** Ik vul main in met de koers, het aantal aandelen en de wisselkoers. In Word schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij.
-2. **Fase 1, lezen en overtypen.** Dit is de grootste fase, want hier leer ik het bedrijf kennen. Prompt 2.1 maakt het werkboek in één keer af, in vijf delen van omzetmodel tot omgekeerde DCF. Daarna controleer ik de getallen per deel tegen het verslag, want juist door dat controleren krijg ik gevoel voor het bedrijf. Het lezen doe ik zelf.
+1. **Fase 0, datasnapshot.** Ik vul main in met de koers en het aantal aandelen. In Word schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij.
+2. **Fase 1, lezen en overtypen.** Dit is de grootste fase, want hier leer ik het bedrijf kennen. Prompt 2.1 vult het werkboek in zeven stappen: omzetmodel, resultatenrekening, kasstroom, balans, historische verhoudingen, forecast en omgekeerde DCF. Na elke stap controleer ik de getallen tegen het verslag en geef ik mijn feedback, want juist door dat controleren krijg ik gevoel voor het bedrijf. Pas daarna typ ik "verder". Een fout in het omzetmodel zit dan nog niet in de forecast. Het lezen doe ik zelf.
    - **Lezen.** De kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bedrijf zelf uitlegt wat het doet. In een 20-F zijn dat Item 4 en Item 5, in een 10-K Item 1 en Item 7, en in een Europees jaarverslag het bestuursverslag.
-   - **De prestatieparameters overtypen.** Bovenaan financials zet ik de maatstaven waarmee het bedrijf zichzelf meet, per kwartaal en over vijf jaar. Bij een hotelketen zijn dat het aantal hotels, de kamers, de prijs per kamer en de bezetting.
+   - **De prestatieparameters overtypen.** Bovenaan financials zet ik de maatstaven waarmee het bedrijf zichzelf meet, per kwartaal en over tien jaar. Bij een hotelketen zijn dat het aantal hotels, de kamers, de prijs per kamer en de bezetting. Ik neem tien jaar, want dan zie ik ook hoe het bedrijf door een slechte periode kwam. Is het korter beursgenoteerd, dan neem ik elk jaar dat er is.
    - **De jaarrekening overtypen.** De resultatenrekening per kwartaal en per jaar, en de kasstroom en de balans per jaar. Daaronder reken ik de aangepaste vrije kasstroom uit en een paar regels over solvabiliteit en liquiditeit. Wat mij opvalt, zoals een vreemde belastingdruk of hoe nieuwe vestigingen worden betaald, schrijf ik in notes.
-   - **De parameters en de forecast.** Uit de historie reken ik de verhoudingen uit, zoals kosten als percentage van de omzet. Daarmee schat ik het lopende jaar tot aan de guidance van het bedrijf, en daarna tien jaar vooruit. De prompt stelt waarden voor met [aanname] erbij, maar de keuze in de gele cel is van mij.
+   - **De parameters en de forecast.** Uit de historie reken ik de verhoudingen uit, zoals kosten als percentage van de omzet. Daarmee schat ik het lopende jaar tot aan de guidance van het bedrijf, en daarna tien jaar vooruit. Voor de drie tot vijf aannames die de waarde het meest bepalen, krijg ik eerst meerkeuzevragen met de historie en de guidance erbij. De rest stelt de prompt voor met [aanname] erbij, en ook daar kan ik de gele cel aanpassen.
    - **Een eerste omgekeerde DCF.** Ik reken terug welke groei van de aangepaste vrije kasstroom de koers inprijst, met de [korte route](../02-Manifesto/06-DCF-Model.md#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom). Die groei leg ik naast mijn eerste forecast.
 
    Sluiten de cijfers niet aan of snap ik ze na het overtypen nog niet, dan is dat check 8 en kan ik hier al stoppen.
@@ -88,4 +88,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 13 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

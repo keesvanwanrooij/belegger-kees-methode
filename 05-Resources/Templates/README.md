@@ -10,7 +10,7 @@ Ik kopieer een template naar mijn privé werkmap, geef de kopie de naam van het 
 | --- | --- | --- | --- |
 | [01-Universum.xlsx](01-Universum.xlsx) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) | Eén rij per bedrijf met onderzoeksfase, reden om te volgen, gekoppelde koersdata, een mini-waardering en de koopzone bij mijn rendementseis; een overzicht met tellingen en signalen; een onderhoudslijst | Werkversie, formules gecontroleerd |
 | [02-Screening.xlsx](02-Screening.xlsx) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Kandidaten met ticker, DeGiro-code, land, screener, sector, industrie, businessmodel, reden, risico en omzetmodel, met marktgegevens via het gegevenstype Aandelen; wisselkoersen op Fiat; een automatisch overzicht op Ronde; de acht universums en drie landenlijsten uit de [screeners](../Screeners/screeners.md) | Werkversie, in gebruik bij de ronde van september 2026 |
-| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Vijf tabbladen. main heeft de koers en het aantal aandelen. financials heeft de prestatieparameters, de jaarrekening per kwartaal en per jaar, de modelparameters, een forecast van tien jaar, de waardering en de omgekeerde DCF op de aangepaste vrije kasstroom. signalen volgt de signalen uit de pre-mortem per kwartaal, vragen houdt de onbeantwoorde vragen per groep bij, en notes is voor wat ik las en welke keuzes ik maakte | Werkversie, gemaakt uit het werkboek van mijn eerste echte snelle analyse (december 2026) |
+| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Vijf tabbladen. main heeft de koers en het aantal aandelen. financials heeft de prestatieparameters, de jaarrekening over acht kwartalen en tien boekjaren, de modelparameters, een forecast van tien jaar, de waardering en de omgekeerde DCF op de aangepaste vrije kasstroom. signalen volgt de signalen uit de pre-mortem per kwartaal, vragen houdt de onbeantwoorde vragen per groep bij, en notes is voor wat ik las en welke keuzes ik maakte | Werkversie, gemaakt uit het werkboek van mijn eerste echte snelle analyse (december 2026) |
 | [04-Uitgebreide-Analyse.xlsx](04-Uitgebreide-Analyse.xlsx) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) en [4](../../03-Analyseproces/04-Waarderen.md) | Historie, ondernemingswaarde, drie scenario's, het model uit hoofdstuk 6.7, gevoeligheid, rode vlaggen, analisten, technisch en instap, controles | Werkversie, formules gecontroleerd |
 | [05-Portefeuille.xlsx](05-Portefeuille.xlsx) | [Stap 6](../../03-Analyseproces/06-Kopen-Aanhouden-Verkopen.md) | Posities met these, verkoopregel en signalen; transacties; cash en inleg | Werkversie, formules gecontroleerd |
 | [Snelle-Analyse.docx](Snelle-Analyse.docx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Mijn oordeel bij de snelle analyse: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, technische analyse, management, de zestien checks, pre-mortem en keuze | Werkversie |
@@ -40,7 +40,7 @@ Tekstcellen waarin ik drie tot vijf zinnen schrijf, zoals een antwoord, een rede
 
 Koers, marktkapitalisatie en koers-winstverhouding zijn invoercellen die ik zelf koppel aan het gegevenstype Aandelen van Excel. Lees mij legt in drie stappen uit hoe. Alle formules gebruiken die cellen, dus zodra ze gekoppeld zijn rekent het werkboek met actuele koersen. Werkt het gegevenstype niet, dan vul ik de cellen met de hand en zet ik de peildatum ernaast.
 
-De bedragen staan in de rapportagevaluta van het bedrijf en in de eenheid die ik op het invoertabblad kies, duizenden of miljoenen. Het aantal aandelen staat in dezelfde eenheid, zodat winst per aandeel vanzelf klopt.
+De snelle en de uitgebreide analyse rekenen met één valuta, want meestal is de koers in dezelfde valuta als het jaarverslag. De bedragen staan in de eenheid die ik kies, duizenden of miljoenen. Het aantal aandelen staat in dezelfde eenheid, zodat winst per aandeel vanzelf klopt.
 
 ## Het model in de uitgebreide analyse
 
@@ -64,4 +64,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
