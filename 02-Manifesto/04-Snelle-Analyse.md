@@ -10,7 +10,7 @@ Ik werk met twee fasen waarin ik gegevens verzamel en het bedrijf leer kennen, e
 
 | Fase | Wat ik onderzoek | Verband met de checks |
 |---|---|---|
-| 0. Datasnapshot | Identiteit, koersdatum, beurs, valuta, handelbaarheid en kerncijfers | Check 1 |
+| 0. Datasnapshot | Documenten, identiteit, koersdatum, beurs, valuta, handelbaarheid en kerncijfers | Check 1 |
 | 1. Lezen en overtypen | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening en een eerste omgekeerde DCF | Check 8 |
 | 2. Business model | Verdienmodel, balans en winstgevendheid | Checks 3, 6 en 7 |
 | 3. Markt en groeiruimte | Groeidragers, omzetplafond en operationele hefboom | Checks 2 en 4 |
@@ -40,6 +40,8 @@ Ik kan de keuze bijvoorbeeld vastleggen als verder onderzoeken, volgen of afvall
 Ik verzamel de gegevens waarmee ik weet naar welk aandeel ik kijk. Dat klinkt eenvoudig, maar een verkeerde valuta, tweede notering of verouderd aantal aandelen kan de hele vergelijking veranderen.
 
 Naast de koers en de marktkapitalisatie leg ik de periode van de bedrijfsgegevens vast. Ik maak onderscheid tussen een boekjaar, een kwartaal en de laatste twaalf maanden. Waar informatie ontbreekt, zet ik dat erbij.
+
+In deze fase verzamel ik ook de documenten van de laatste tien jaar, van jaarverslagen tot transcripts van de calls. Dan heb ik in de volgende fasen alles bij de hand. Daarna zoek ik nog naar nieuws van na het laatste verslag, want een inkoop van aandelen of een nieuwe CEO staat daar nog niet in.
 
 ### Fase 1: lezen en overtypen
 
@@ -137,7 +139,7 @@ Bijgewerkt op 12 december 2026: er is een nieuwe fase 1, lezen en overtypen, en 
 
 Bijgewerkt op 13 december 2026: na de prijs-kwaliteitmatrix komt een nieuwe fase 6, technische analyse, en management is nu fase 7.
 
-Bijgewerkt op 15 december 2026: fase 1 gaat in zeven stappen met een controle na elke stap, en de historie is tien jaar in plaats van vijf.
+Bijgewerkt op 15 december 2026: fase 1 gaat in zeven stappen met een controle na elke stap, en de historie is tien jaar in plaats van vijf. In fase 0 download ik nu eerst alle documenten.
 
 ## Verder lezen
 

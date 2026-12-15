@@ -10,7 +10,7 @@ Per kandidaat kies ik tussen verder onderzoeken, later terugkomen of stoppen, me
 
 ## Wat ik klaarzet
 
-De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee kopieën: `Bedrijfsnaam.xlsx` en `Bedrijfsnaam-Snelle-Analyse.docx`. Daarnaast het laatste jaarverslag of de laatste 20-F of 10-K, de kwartaal- of halfjaarberichten van de laatste twee jaar, de laatste presentatie, het laatste transcript van de earnings call en een schermafbeelding van de weekgrafiek.
+De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee kopieën: `Bedrijfsnaam.xlsx` en `Bedrijfsnaam-Snelle-Analyse.docx`. Daarnaast een schermafbeelding van de weekgrafiek. De verslagen haal ik in fase 0 op met prompt 2.0.
 
 ## Template en document
 
@@ -30,7 +30,7 @@ Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aant
 
 | Fase | Waar | Wat ik onderzoek | Checks |
 | --- | --- | --- | --- |
-| 0. Datasnapshot | main, Word | Identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
+| 0. Datasnapshot | Documents, main, Word | De verslagen van tien jaar, identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
 | 1. Lezen en overtypen | financials, notes | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom en een eerste omgekeerde DCF | 8, 10 |
 | 2. Business model | Word | Verdienmodel in gewone taal, balans en financiering, winstgevendheid | 3, 6, 7 |
 | 3. Markt en groeiruimte | Word, eventueel een extra tabblad | Groeidragers, plafond, operationele hefboom, concurrentie | 2, 4 |
@@ -43,7 +43,7 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
 
 ## Hoe ik de fasen doe
 
-1. **Fase 0, datasnapshot.** Ik vul main in met de koers en het aantal aandelen. In Word schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij.
+1. **Fase 0, datasnapshot.** Prompt 2.0 downloadt eerst de documenten van de laatste tien boekjaren en het lopende jaar naar de map Documents: jaarverslagen, kwartaal- of halfjaarberichten, persberichten, slides, scripts en transcripts. Ze komen van de website van het bedrijf, en wat daar ontbreekt van de toezichthouder of de beurs. De naam begint met het boekjaar en de periode, zoals `2025Q4 10-K annual report.pdf`, zodat ze op volgorde staan. Wat ik niet kan vinden, komt met een link in een tabel. Daarna vul ik main in met de koers en het aantal aandelen. In Word schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij. Ik schrijf ook op wat het bedrijf verwacht, wanneer de volgende cijfers komen, wie de grootste aandeelhouders zijn en welk nieuws er na het laatste verslag kwam.
 2. **Fase 1, lezen en overtypen.** Dit is de grootste fase, want hier leer ik het bedrijf kennen. Prompt 2.1 vult het werkboek in zeven stappen: omzetmodel, resultatenrekening, kasstroom, balans, historische verhoudingen, forecast en omgekeerde DCF. Na elke stap controleer ik de getallen tegen het verslag en geef ik mijn feedback, want juist door dat controleren krijg ik gevoel voor het bedrijf. Pas daarna typ ik "verder". Een fout in het omzetmodel zit dan nog niet in de forecast. Het lezen doe ik zelf.
    - **Lezen.** De kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bedrijf zelf uitlegt wat het doet. In een 20-F zijn dat Item 4 en Item 5, in een 10-K Item 1 en Item 7, en in een Europees jaarverslag het bestuursverslag.
    - **De prestatieparameters overtypen.** Bovenaan financials zet ik de maatstaven waarmee het bedrijf zichzelf meet, per kwartaal en over tien jaar. Bij een hotelketen zijn dat het aantal hotels, de kamers, de prijs per kamer en de bezetting. Ik neem tien jaar, want dan zie ik ook hoe het bedrijf door een slechte periode kwam. Is het korter beursgenoteerd, dan neem ik elk jaar dat er is.

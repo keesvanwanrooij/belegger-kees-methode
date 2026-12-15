@@ -63,7 +63,7 @@ De prompts werken in een gewone chatbot, zoals ChatGPT, Claude of Gemini. Dan ze
 
 Zelf werk ik het liefst met Claude Code. Dat is een AI coding agent die in een map op mijn computer werkt. Ik open hem in de map van deze methode, en daarin staat ook mijn eigen werkmap met per bedrijf de verslagen, het werkboek en het Word-document. De agent leest dan zelf de hoofdstukken, de templates en de verslagen. Ik hoef niets te plakken, en in fase 1 zet de agent de cijfers meteen in mijn werkboek in plaats van in een tabel. Met Codex van OpenAI zou dit op dezelfde manier moeten werken, maar dat heb ik zelf niet getest.
 
-Wil je het zelf proberen, kopieer dan deze repository naar je computer en maak er een werkmap in die niet mee naar GitHub gaat. Zet daar per bedrijf een map met de verslagen in. Het bestand [AGENTS.md](../../AGENTS.md) vertelt een agent waar hij moet beginnen, en daarna vraag je hem om de prompts van deze pagina in de map van het bedrijf uit te voeren.
+Wil je het zelf proberen, kopieer dan deze repository naar je computer en maak er een werkmap in die niet mee naar GitHub gaat. Maak daar per bedrijf een map in. Met prompt 2.0 downloadt de agent de verslagen naar de map Documents van het bedrijf. Het bestand [AGENTS.md](../../AGENTS.md) vertelt een agent waar hij moet beginnen, en daarna vraag je hem om de prompts van deze pagina in de map van het bedrijf uit te voeren.
 
 Een agent kan ook bestanden veranderen. Ik laat hem daarom alleen in de map van het bedrijf werken en controleer de cijfers die de waardering dragen zelf in het verslag. Het vastleggen en publiceren doe ik ook zelf.
 
@@ -106,7 +106,7 @@ Maak na prompt 2.9 en mijn keuze het beleggingsrapport volgens prompt 2.11, zond
 | --- | --- | --- |
 | [1.1 Top 50 maken](#11-top-50-maken) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Tabblad Kandidaten van het screeningwerkboek |
 | [1.2 Bedrijven in één industrie vergelijken](#12-bedrijven-in-één-industrie-vergelijken) | Stap 1 | De volgorde op Kandidaten, en de kolommen Business model, Reden om verder te kijken, Wat kan er mis gaan? en Omzet model |
-| [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | Tabblad main en het hoofdstuk Datasnapshot |
+| [2.0 Datasnapshot](#20-datasnapshot-check-1) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md), fase 0 | De map Documents van het bedrijf, tabblad main en het hoofdstuk Datasnapshot |
 | [2.1 Lezen en overtypen](#21-lezen-en-overtypen-checks-8-en-10) | Stap 2, fase 1 | Tabblad financials, in zeven stappen: omzetmodel, resultatenrekening, kasstroom, balans, verhoudingen, forecast en omgekeerde DCF |
 | [2.2 Business model](#22-business-model-checks-3-6-en-7) | Stap 2, fase 2 | Hoofdstuk Business model |
 | [2.3 Markt en groeiruimte](#23-markt-en-groeiruimte-checks-2-en-4) | Stap 2, fase 3 | Hoofdstuk Markt en groeiruimte |
@@ -171,28 +171,41 @@ Ik zoek de snelste reden om te stoppen. Het nummer van de prompt is het nummer v
 ### 2.0 Datasnapshot (check 1)
 
 ```text
-Ik ga een snelle analyse doen van [bedrijf] met ticker [ticker], genoteerd op de [beurs]. In dit gesprek stel ik je per fase een vraag. Leg in dit eerste antwoord de context vast, zodat je die bij de volgende vragen kunt gebruiken.
+Ik ga een snelle analyse doen van [bedrijf] met ticker [ticker], genoteerd op de [beurs]. In dit gesprek stel ik je per fase een vraag. Verzamel eerst de documenten en leg daarna de context vast, zodat je die bij de volgende vragen kunt gebruiken.
 
-Zoek eerst online naar de jaarverslagen of SEC-rapportages (10-K of 20-F) die samen de laatste vijf boekjaren dekken, en naar de kwartaal- of halfjaarberichten van de laatste twee jaar. Als je deze niet kunt vinden, vraag mij dan om ze als bijlage toe te voegen voordat je verder werkt.
+Deel 1, documenten. Download van de laatste tien boekjaren en het lopende jaar:
+- de jaarverslagen (10-K, 20-F of annual report);
+- de kwartaal- of halfjaarberichten;
+- de persberichten bij de cijfers;
+- de slides en scripts bij de cijfers;
+- de transcripts van de calls.
 
-Zet daarna onder elkaar:
-- De documenten die je gebruikt, met titel, verslagperiode, publicatiedatum en link.
-- Land, beurs, de valuta van de koers en de valuta van de rapportage.
-- IFRS of US GAAP, en wanneer het boekjaar eindigt.
+Zoek eerst op de investor-relationspagina van het bedrijf en daarna bij de toezichthouder of de beurs, zoals de SEC of HKEX. Is het bedrijf korter beursgenoteerd, neem dan elk jaar dat er is en het prospectus.
+
+Zet alles in de map Documents van het bedrijf, met het boekjaar en de periode vooraan in de naam:
+- 2025Q1 10-Q quarterly report.pdf
+- 2025Q1 earnings transcript.pdf
+- 2025H1 interim report.pdf
+- 2025Q4 10-K annual report.pdf
+
+Open elk bestand en controleer of de periode in het document bij de naam past. Geef daarna een tabel met per soort wat er is en wat ontbreekt, met een link naar de plek waar ik het kan vinden. Kun je geen bestanden downloaden, geef mij dan de links en de bestandsnamen. Ontbreekt het laatste jaarverslag of het laatste kwartaal- of halfjaarbericht, wacht dan tot ik het heb toegevoegd.
+
+Deel 2, datasnapshot. Zet onder elkaar:
+- Wat het bedrijf doet, in twee zinnen.
+- De documenten waar de analyse op steunt, met verslagperiode en publicatiedatum.
+- Land, beurs, valuta, IFRS of US GAAP, en wanneer het boekjaar eindigt. Meld het als de koers een andere valuta heeft dan het verslag.
 - De koers met datum.
-- Het aantal uitstaande aandelen van de voorpagina van het laatste verslag en het verwaterde gewogen aantal van het laatste kwartaal. Bij ADS ook hoeveel aandelen in één ADS zitten.
+- Het aantal uitstaande aandelen van de voorpagina van het laatste verslag en het verwaterde gewogen aantal van het laatste kwartaal of halfjaar. Bij ADS ook hoeveel aandelen in één ADS zitten.
 - De marktkapitalisatie.
 - Cash, bankschuld en leaseverplichtingen apart, en de netto cash.
-- Kan ik het aandeel kopen via een gewone Europese broker zoals DEGIRO?
+- De guidance voor het lopende of het komende boekjaar, en wanneer de volgende cijfers komen.
+- Nieuws van na het laatste verslag, zoals inkoop, overnames en wisselingen in het bestuur, met datum en link. Vind je niets, zeg dan waar je hebt gezocht.
+- De grootste aandeelhouders en het belang van het bestuur.
+- De bestuursvoorzitter, de CEO en de financieel directeur, en sinds wanneer.
+- Of ik het aandeel kan kopen via een gewone Europese broker zoals DEGIRO.
 - In welke categorie van Peter Lynch het bedrijf valt, met één zin waarom.
-- Wie de bestuursvoorzitter en de financieel directeur zijn, en sinds wanneer.
 
-Gebruik in de rest van dit gesprek deze afspraken:
-- Noem bij elk cijfer de bron met item of pagina en de periode.
-- Zet [te controleren] bij alles wat je niet in een document van het bedrijf kunt bevestigen.
-- Geef bedragen in miljoenen in de rapportagevaluta, tenzij ik iets anders vraag.
-- Houd feiten en je eigen mening uit elkaar.
-- Sluit elk antwoord af met de kop ### Onbeantwoorde vragen. Zet daaronder de vragen die het antwoord openlaat, in de groepen operationeel, financieel en cijfers, management en beloning, kapitaalallocatie, markt en concurrentie, en waardering. Laat een groep zonder vragen weg.
+Geef in de rest van dit gesprek bedragen in miljoenen in de valuta van het verslag. Sluit elk antwoord af met ### Onbeantwoorde vragen, in de groepen operationeel, financieel en cijfers, management en beloning, kapitaalallocatie, markt en concurrentie, en waardering. Laat een groep zonder vragen weg.
 
 Begin je antwoord met ## Fase 0: datasnapshot
 ```
