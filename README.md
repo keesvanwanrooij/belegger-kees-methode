@@ -53,7 +53,7 @@ De elf hoofdstukken, de procedures, de bronnen en de prompts zijn leesbaar in Ma
 
 De werkset bestaat uit **vijf Excel-werkboeken en drie Word-sjablonen**: universum, screening, snelle analyse, uitgebreide analyse en portefeuille, plus het oordeel bij de snelle analyse, een blogpost en een onderzoeksrapport. Ze staan bij [Templates](05-Resources/Templates/README.md) als werkversie: de formules zijn in Excel gecontroleerd, een echte doorloop van de methode moet ze nog toetsen.
 
-Het eerste openbare rapport is de snelle analyse van [Natural Food International (1837.HK)](04-Onderzoek/Analyses/Natural-Food-International/README.md). Een uitgebreide analyse staat er nog niet. Historische voorbeelden uit mijn eigen beleggingsreis staan met context in de [beleggingsfilosofie](02-Manifesto/01-Beleggingsfilosofie.md). De [Belegger Kees Insider Screener](05-Resources/Hulpmiddelen/README.md) is in ontwikkeling en wordt hier niet als werkende koppeling aangeboden.
+De openbare rapporten zijn de snelle analyses van [Natural Food International (1837.HK)](04-Onderzoek/Analyses/Natural-Food-International/README.md) en [Adobe (ADBE)](04-Onderzoek/Analyses/Adobe/README.md). Een uitgebreide analyse staat er nog niet. Historische voorbeelden uit mijn eigen beleggingsreis staan met context in de [beleggingsfilosofie](02-Manifesto/01-Beleggingsfilosofie.md). De [Belegger Kees Insider Screener](05-Resources/Hulpmiddelen/README.md) is in ontwikkeling en wordt hier niet als werkende koppeling aangeboden.
 
 ## Veelgestelde vragen
 

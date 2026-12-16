@@ -4,6 +4,7 @@ Hier staan mijn gecontroleerde analyses en onderzoeksrapporten.
 
 | Bedrijf | Datum | Soort |
 | --- | --- | --- |
+| [Adobe (ADBE)](Adobe/README.md) | 15 december 2026 | Snelle analyse |
 | [Natural Food International (1837.HK)](Natural-Food-International/README.md) | 15 december 2026 | Snelle analyse |
 
 Een dossier begint met een eigen README: bedrijf en notering, onderzoeksvraag, conclusie, verslagperiode, publicatiestatus, bronnen, onzekerheden en positieverklaring op de publicatiedatum. De README verbindt het rapport met de gebruikte onderdelen van de methode en met de terugblik als die er later komt. Een terugblik beschrijft wat ik toen wist, wat mijn afweging was en wat later bekend werd. De oorspronkelijke analyse verander ik daarvoor niet.
@@ -18,4 +19,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 16 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

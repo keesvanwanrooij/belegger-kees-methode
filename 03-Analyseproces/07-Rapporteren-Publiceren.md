@@ -10,13 +10,13 @@ Een tekst waarin de lezer kan volgen waar mijn conclusie vandaan komt, kan zien 
 
 ## Wat ik klaarzet
 
-Het afgeronde dossier uit [stap 3](03-Uitgebreid-Analyseren.md) en [stap 4](04-Waarderen.md), de bronnenlijst met verslagperioden, en een kopie van het Word-sjabloon met de bedrijfsnaam: `Basic-Fit-Onderzoeksrapport.docx` of `Basic-Fit-Blogpost.docx`.
+Het afgeronde dossier uit [stap 3](03-Uitgebreid-Analyseren.md) en [stap 4](04-Waarderen.md), de bronnenlijst met verslagperioden, en een kopie van het Word-sjabloon met de bedrijfsnaam: bijvoorbeeld `ADBE rapport.docx` of `ADBE blog.docx`.
 
 ## Template en tabblad
 
 `Onderzoeksrapport.docx` volgt de opbouw uit [hoofdstuk 9](../02-Manifesto/09-Rapportage.md): de onderzoeksvraag, conclusie en belangrijkste onzekerheid; wat het bedrijf doet; waarom ik ernaar kijk en wat de markt mogelijk anders ziet; wat de cijfers, bronnen en calls mij vertellen; mijn verwachtingen, scenario's en waardering; wat fout kan gaan en welke signalen ik volg; mijn afweging, datum en positie; bronnen en links naar de methode.
 
-`Blogpost.docx` is korter: de aanleiding, wat het bedrijf doet in gewone taal, de cijfers die ertoe doen, het parametermodel, wat mij zorgen baart, en een vraag aan de lezer. Geen conclusie die als advies gelezen kan worden, en een koersdoel of waardering alleen met de methode, de aannames en de rekendatum erbij.
+`Blogpost.docx` is korter, ongeveer 1.000 tot 1.500 woorden, en volgt de stappen van mijn [snelle analyse](02-Snel-Analyseren.md). Ik begin met het verhaal en mijn conclusie, met een kleine tabel met kerncijfers eronder. Daarna komen zeven kopjes: wat het bedrijf doet, hoe groot het nog kan worden, of het goedkoop is, prijs en kwaliteit, wat de grafiek zegt, wie het bedrijf leidt en mijn keuze. Die keuze gaat over mijn eigen geld en is geen advies. Een koersdoel of waardering staat er alleen met de methode, de aannames en de rekendatum bij.
 
 ## Hoe ik het doe
 

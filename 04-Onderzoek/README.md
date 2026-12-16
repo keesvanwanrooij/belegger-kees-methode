@@ -17,7 +17,7 @@ Een werkbestand dat automatisch is opgeslagen is nog geen publicatie. Het portef
 
 ## Wat er nu staat
 
-Het eerste rapport is de analyse van [Natural Food International (1837.HK)](Analyses/Natural-Food-International/README.md) van 15 december 2026. Dat is een snelle analyse. Een uitgebreide analyse staat er nog niet. Het eerste dossier dat ik met alle templates doorloop is Basic-Fit; dat werk staat in de werkmap tot ik het heb nagekeken en het de publicatiecontrole doorstaat. Een terugblik is geen vervanging voor zo'n rapport.
+Er staan twee rapporten: de analyse van [Natural Food International (1837.HK)](Analyses/Natural-Food-International/README.md) en die van [Adobe (ADBE)](Analyses/Adobe/README.md), allebei van 15 december 2026. Dat zijn snelle analyses. Een uitgebreide analyse staat er nog niet. Het eerste dossier dat ik met alle templates doorloop is Basic-Fit; dat werk staat in de werkmap tot ik het heb nagekeken en het de publicatiecontrole doorstaat. Een terugblik is geen vervanging voor zo'n rapport.
 
 ## Wat een openbaar dossier wel en niet is
 
@@ -33,4 +33,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 16 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
