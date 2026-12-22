@@ -12,55 +12,53 @@ Sommige bedrijven vragen meer tijd. Als ik na vijftig uur onderzoek nog een rele
 
 Ik leg geen vast aantal analyses of uren per jaar op. Ik kijk naar de kansen, de openstaande vragen en de tijd die ik beschikbaar heb. Ik wil mijn tijd goed besteden en de methode verder ontwikkelen door haar te gebruiken.
 
-## 5.2 De negen fasen
+## 5.2 De elf fasen
 
-De negen fasen geven mij een overzicht van het werk. Ik kan ertussen teruggaan wanneer nieuwe informatie mijn eerdere beeld verandert. Per fase leg ik vast wat ik heb geleerd en welke vraag nog openstaat.
+De elf fasen geven mij een overzicht van het werk. Ik kan ertussen teruggaan wanneer nieuwe informatie mijn eerdere beeld verandert. De waardering hoort er sinds december 2026 gewoon bij, want ik wil bij elke bevinding weten wat ze met de waarde doet. Hier leg ik uit waarom elke fase er is. Hoe ik haar uitvoer staat in [stap 3](../03-Analyseproces/03-Uitgebreid-Analyseren.md).
 
-### Fase 1: documenten verzamelen
+### Fase 0: startpunt en hefboom
 
-Ik verzamel jaarverslagen, kwartaal- of halfjaarberichten, presentaties en openbare opnames of transcripts. Waar beschikbaar neem ik ook informatie over beloning, schuldvoorwaarden en insidertransacties mee.
+De snelle analyse gaf mij een forecast. Ik begin met de vraag welke aannames daarin de waarde het meest bewegen. Dat noem ik de hefboom.
 
-Ik maak een bronnenlijst met publicatiedatum, verslagperiode, vindplaats en het onderwerp waarvoor ik de bron gebruik. Een transcript kan bijvoorbeeld relevant zijn voor uitspraken over ledenaantallen of een eerdere margeprognose.
+Een verkeerde aanname over een kleine kostenpost merk ik nauwelijks. Een verkeerde aanname over de marge in jaar 11 kan mijn hele oordeel omdraaien. Daar gaat mijn tijd dus heen.
 
-Als een bron niet toegankelijk is, noteer ik dat. Een samenvatting kan mij verder helpen, maar ik behandel die niet alsof ik het originele document zelf heb gelezen.
+### Fase 1: de analisten
 
-### Fase 2: het bedrijfsmodel
+Ik onderzoek de analisten die het aandeel volgen één voor één. Hun opleiding, werkervaring en dekkingslijst kunnen helpen hun perspectief te begrijpen. Het meeste leer ik van hun vragen, want daarin zie je welk deel van hun model nog niet is ingevuld.
 
-Ik werk het parametermodel uit vanuit het bedrijf. Hoe hangen volumes, prijzen, klanten of locaties samen? Wat verklaart de historische groei en welke ontwikkeling verwacht ik per variabele?
+Een ontbrekende vraag in een call bewijst niet dat niemand dat onderwerp heeft onderzocht. Ik noteer wat in de beschikbare bronnen zichtbaar is. Hoe ik hiermee omga staat bij [analistenonderzoek](../05-Resources/Analistenonderzoek.md).
 
-Daarbij let ik op de samenhang. Meer klanten kunnen een lagere gemiddelde opbrengst betekenen. Nieuwe locaties kunnen bestaande locaties beïnvloeden. Prijsverhogingen kunnen klantverloop oproepen.
+### Fase 2: wat de markt gelooft
 
-Ik schrijf daarom niet alleen een eindstand op. Ik maak zichtbaar hoe het bedrijf daar volgens mijn verwachting kan komen en wat ervoor nodig is.
+Een aandeel is alleen interessant als ik iets anders verwacht dan de markt en daar een goede reden voor heb. Daarom leg ik de verwachtingen van analisten naast mijn eigen forecast.
 
-### Fase 3: sector, concurrentie en analisten
+Uit de verschillen kies ik maximaal drie onderzoeksvragen. Zonder vraag ga ik verzamelen, en dan heb ik na twintig uur veel informatie en nog geen antwoord.
 
-Ik kijk naar concurrenten, marktaandelen, toetredingsmogelijkheden en het gedrag van klanten. Het gaat om de vraag hoeveel ruimte het bedrijf heeft om zijn plannen uit te voeren.
+### Fase 3: het bedrijfsmodel
 
-Daarna onderzoek ik de analisten die het aandeel volgen. Hun opleiding, werkervaring en dekkingslijst kunnen helpen hun perspectief te begrijpen. Ik vergelijk hun openbare vragen en aannames met de onderwerpen die voor mijn model belangrijk zijn.
+Hoe hangen volumes, prijzen, klanten of locaties samen? Wat verklaart de historische groei en welke ontwikkeling verwacht ik per variabele? Meer klanten kunnen een lagere gemiddelde opbrengst betekenen. Nieuwe locaties kunnen klanten weghalen bij bestaande locaties.
 
-Een ontbrekende vraag in een call bewijst niet dat niemand dat onderwerp heeft onderzocht. Ik noteer wat in de beschikbare bronnen zichtbaar is. De open vragen voor verdere dataverzameling staan bij [analistenonderzoek](../05-Resources/Analistenonderzoek.md).
+Ik wil ook weten wat groei kost. Een bedrijf dat voor elke nieuwe klant meer betaalt dan die klant ooit opbrengt, wordt groter en toch minder waard.
 
-### Fase 4: het financiële model
+### Fase 4: markt en concurrenten
 
-Ik bouw de omzet op vanuit het parametermodel. Daarna volgen kosten, afschrijvingen, rente, belasting, investeringen, werkkapitaal en financiering. Ik gebruik de beschikbare historie om te begrijpen welke veranderingen aannemelijk zijn.
+Een bedrijf vertelt zijn eigen verhaal. Daarom lees ik ook wat concurrenten schrijven en wat klanten ervaren. Het gaat mij om de vraag hoeveel ruimte het bedrijf heeft om zijn plannen uit te voeren.
 
-Tien historische jaren zijn een bruikbaar richtpunt wanneer die informatie bestaat en vergelijkbaar is. Een jonger bedrijf heeft een kortere historie. Ook een overname of gewijzigde boekhouding kan vergelijkbaarheid beperken.
+### Fase 5: de toelichtingen bij de jaarrekening
 
-Mijn basisprognose loopt over jaren 1 tot en met 11. Jaar 0 bevat de huidige investering. Een eindwaarde op basis van een koers-winstverhouding hoort bij de aandelenwaarde; kasstroom naar alle financiers vraagt een andere verwerking. Die aansluiting staat uitgewerkt in [het DCF-model](06-DCF-Model.md).
+De winst op de voorkant van een verslag steunt op keuzes en schattingen. Die staan in de toelichtingen. Ik lees ze allemaal, want ik weet vooraf niet in welke toelichting het probleem zit.
 
-AI kan helpen met formules en de opbouw. Ik wil de berekeningen kunnen volgen en kunnen uitleggen waarom een aanname verandert.
+Hier zie ik wanneer schulden aflopen, welke rechtszaken er zijn en met wie het bestuur zakendoet. Een jonger bedrijf heeft een kortere historie. Ook een overname of gewijzigde boekhouding kan de vergelijkbaarheid beperken.
 
-### Fase 5: waardering en vergelijking
+### Fase 6: het bestuur
 
-Ik reken door wat mijn verwachtingen betekenen voor waarde en intern rendement. Mijn uitgangspunt is een aannemelijke exit multiple aan het einde van jaar 11. Gordon Growth gebruik ik als aanvullende controle op de eindwaarde.
+Ik vergelijk beloofde en gerealiseerde resultaten. Daarna kijk ik hoe het bestuur daarover communiceert. Een reeks van acht calls laat meer zien dan één, want dan kan ik een spreker vergelijken met zijn eigen eerdere uitspraken.
 
-Ik vergelijk een tegenvallend, midden- en gunstig scenario. De discount rate ligt in mijn gebruikelijke afweging ongeveer tussen 8 en 12 procent, afhankelijk van mijn inschatting van het risico. Een bijzonder geval kan een andere aanpak vragen.
+Opnames, transcriptkwaliteit en vertalingen kunnen invloed hebben op wat ik zie. Ik zoek daarom altijd of de cijfers mijn vermoeden ondersteunen.
 
-Daarna kijk ik opnieuw naar de prijs-kwaliteitmatrix. Is het extra verwachte rendement de extra onzekerheid waard? Welke andere kandidaat geeft mij meer vertrouwen? Een modeluitkomst beantwoordt die vragen niet zelfstandig.
+### Fase 7: risico's en tegenbewijs
 
-### Fase 6: risico en rode vlaggen
-
-Ik onderzoek waar het verhaal kan tegenvallen. De bear case uit de snelle analyse is een begin. Hier verbind ik de zorgen aan de cijfers, de financiering en de concurrentiepositie.
+Ik onderzoek waar het verhaal kan tegenvallen. Het bedrijf moet zijn risico's zelf melden, dus daar begin ik. Een risico dat dit jaar voor het eerst in het verslag staat, verdient mijn aandacht.
 
 | Onderwerp | Wat ik verder onderzoek |
 |---|---|
@@ -70,31 +68,25 @@ Ik onderzoek waar het verhaal kan tegenvallen. De bear case uit de snelle analys
 | Bedrijfsvoering | Klant- en leveranciersconcentratie, capaciteit, productrisico en afhankelijkheid van markten |
 | Groei en waardering | Benodigde investeringen, marges, aandelenbeloning en verwachtingen in de multiple |
 
-Ik tel niet automatisch tot drie om daarna af te wijzen. Eén ernstig financieringsprobleem kan meer betekenen dan drie kleinere onzekerheden. Ik leg uit hoe een vondst mijn risico-inschatting verandert.
+Ik tel niet automatisch tot drie om daarna af te wijzen. Eén ernstig financieringsprobleem kan meer betekenen dan drie kleinere onzekerheden. Daarna schrijf ik het sterkste verhaal tegen mijn eigen idee, want na twintig uur werk is het verleidelijk om alleen nog bevestiging te zoeken.
 
-### Fase 7: management en taalgebruik
+### Fase 8: waardering
 
-Ik vergelijk beloofde en gerealiseerde resultaten. Daarna kijk ik naar hoe het bestuur daarover communiceert en welke vragen analisten stellen.
+Ik reken door wat mijn verwachtingen betekenen voor waarde en intern rendement. Mijn basisprognose loopt over jaren 1 tot en met 11, met mijn investering in jaar 0. Ik vergelijk een tegenvallend, midden- en gunstig scenario.
 
-Vier opeenvolgende calls kunnen een bruikbare reeks zijn. Ik gebruik waar mogelijk dezelfde spreker en vergelijkbare onderdelen. Opnames, transcriptkwaliteit en vertalingen kunnen invloed hebben op wat ik zie.
+De waardering komt pas nu, want de risico's en het oordeel over het bestuur horen in de scenario's te zitten. Hoe de berekening werkt staat met een volledig voorbeeld in [het DCF-model](06-DCF-Model.md).
 
-Ik onderzoek bijvoorbeeld een verschuiving van concrete doelen naar algemene verwachtingen, een onderwerp dat niet meer terugkomt of een toelichting waarin een belangrijke maatstaf ontbreekt. Vervolgens zoek ik of cijfers of andere bronnen mijn vermoeden ondersteunen.
+### Fase 9: modelcontrole
 
-### Fase 8: voorwaarden voor mijn besluit
+Wie zijn eigen werk naleest, leest al snel wat hij bedoelde. Daarom laat ik het model nakijken door een tweede lezer die mijn redenering niet kent. AI kan daarbij helpen met narekenen. Ik wil de berekeningen zelf kunnen volgen en kunnen uitleggen waarom een aanname verandert.
 
-Ik schrijf op bij welke combinatie van prijs, verwacht rendement en risico ik het aandeel aantrekkelijk vind voor mijn eigen afweging. Daarbij hoort wat mijn verwachting zou veranderen.
+### Fase 10: koopzone en besluit
 
-Ook leg ik vast welke ontwikkelingen ik later wil volgen: de belangrijkste operationele variabele, financiering of bijvoorbeeld een mijlpaal bij een product. Eén kerncijfer kan mij helpen focussen, maar ik blijf ook andere wezenlijke ontwikkelingen bekijken.
+Ik schrijf op bij welke combinatie van prijs, verwacht rendement en risico ik het aandeel aantrekkelijk vind voor mijn eigen afweging. Daarbij hoort wat mijn verwachting zou veranderen en welk cijfer ik volg.
 
-Als het dossier voldoende is uitgewerkt maar de prijs nog niet past, krijgt de kandidaat een plek op mijn watchlist. Ik vermeld de datum van de waardering en het volgende controlemoment. Onvoltooid onderzoek blijft als onderzoek herkenbaar. Mijn keuze blijft afhankelijk van de andere kansen en mijn persoonlijke situatie.
+Daarna kijk ik opnieuw naar de prijs-kwaliteitmatrix. Is het extra verwachte rendement de extra onzekerheid waard? Welke andere kandidaat geeft mij meer vertrouwen? Een modeluitkomst beantwoordt die vragen niet voor mij.
 
-### Fase 9: rapportage
-
-Ik schrijf mijn aandelenanalyse of onderzoeksrapport uit. Daarin wordt zichtbaar hoe ik van informatie naar verwachtingen en een afweging ben gekomen.
-
-Een lezer moet de rekenstappen kunnen volgen, kunnen zien waar ik onzeker ben en begrijpen waarom ik een risico anders beoordeel dan de markt. Een uitkomst waarin ik besluit niet verder te gaan kan eveneens leerzaam zijn.
-
-De opbouw staat in [rapportage](09-Rapportage.md). Ik bepaal apart welke delen van een werkdossier geschikt zijn voor publicatie.
+Als het dossier voldoende is uitgewerkt maar de prijs nog niet past, krijgt de kandidaat een plek op mijn watchlist, met de datum van de waardering en het volgende controlemoment. Wil ik mijn analyse delen, dan volg ik daarna de opbouw uit [rapportage](09-Rapportage.md).
 
 ## 5.3 NLP toepassen op openbare communicatie
 
@@ -146,4 +138,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 13 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

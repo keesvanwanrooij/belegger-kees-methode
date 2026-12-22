@@ -23,8 +23,11 @@ Ik kan mijn redenering navolgbaar uitleggen:
 | Onderdeel | Bruikbare uitkomst |
 | --- | --- |
 | Bronnen | De belangrijke documenten en hun verslagperioden zijn bekend |
-| Bedrijfsmodel | De omzet- en kostenparameters en hun samenhang zijn beschreven |
+| Analisten | Ik ken de analisten die het aandeel volgen en weet welke vragen ze stellen |
+| Onderzoeksvragen | Mijn maximaal drie vragen hebben een antwoord met bewijs |
+| Bedrijfsmodel | De omzet- en kostenparameters en hun samenhang zijn beschreven, met wat groei kost |
 | Markt en concurrentie | Kansen, beperkingen en relevante tegengeluiden zijn onderzocht |
+| Toelichtingen | Alle toelichtingen bij de jaarrekening zijn gelezen, met per toelichting een regel |
 | Model | Formules zijn controleerbaar en gerapporteerde invoer staat apart van aannames |
 | Waardering | Scenario's, disconteringsvoet, eindwaarde en gevoeligheden zijn uitgelegd |
 | Risico | Belangrijkste tegenvallers, financiering en vroege signalen zijn beschreven |
@@ -54,4 +57,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

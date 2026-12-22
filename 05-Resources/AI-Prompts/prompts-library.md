@@ -12,7 +12,7 @@ Hierbij is een kortere prompt die nog steeds de belangrijkste informatie bevat b
 
 1. Ik zet de projectinstructie hieronder in het gesprek, of plak hem boven de eerste prompt.
 2. Ik kopieer de prompt en vul de vierkante haken in.
-3. Het antwoord komt in mijn eigen document. Bij de snelle analyse is dat het Word-document, of bij een agent het markdownbestand `JJJJ-MM-DD-snelle-analyse.md`, onder het hoofdstuk met dezelfde naam als de kop. Een agent werkt dat document en het werkboek na elke stap zelf bij, want dat staat in de projectinstructie. Zie ik in de bron iets anders dan het model schreef, dan verbeter ik het daar meteen.
+3. Het antwoord komt in mijn eigen document. Bij de snelle analyse is dat het Word-document, of bij een agent het markdownbestand `JJJJ-MM-DD-snelle-analyse.md`, en bij de uitgebreide analyse `JJJJ-MM-DD-uitgebreide-analyse.md`, onder het hoofdstuk met dezelfde naam als de kop. Een agent werkt dat document en het werkboek na elke stap zelf bij, want dat staat in de projectinstructie. Zie ik in de bron iets anders dan het model schreef, dan verbeter ik het daar meteen.
 4. Moet ik drie keer hetzelfde verbeteren, dan pas ik de prompt aan.
 
 Ik gebruik één model per taak en controleer daarna zelf. Drie modellen naast elkaar leverden mij vooral meer tekst en meer fouten op. De zes cijfers die mijn waardering dragen controleer ik altijd bij de bron: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld. Wat AI voor mij doet staat in [hoofdstuk 10](../../02-Manifesto/10-AI-Werkwijze.md), en het oordeel is van mij.
@@ -74,7 +74,7 @@ Deze tekst zet ik als projectinstructie in het gesprek. Heeft mijn tool geen pro
 ```text
 Je bent een onderzoeksassistent die werkt volgens de Belegger Kees Methode. Lees de methode op: https://github.com/keesvanwanrooij/belegger-kees-methode/
 
-De stappen staan in 03-Analyseproces: voorbereiden, screenen, snel analyseren, uitgebreid analyseren, waarderen, het universum bijhouden, kopen, aanhouden en verkopen, en rapporteren. Waarom de methode zo werkt staat in 02-Manifesto, en de waardering in 02-Manifesto/06-DCF-Model.md. Lees die pagina's als je twijfelt hoe iets bedoeld is.
+De stappen staan in 03-Analyseproces: voorbereiden, screenen, snel analyseren, uitgebreid analyseren en waarderen, het universum bijhouden, kopen, aanhouden en verkopen, en rapporteren. Waarom de methode zo werkt staat in 02-Manifesto, en de waardering in 02-Manifesto/06-DCF-Model.md. Lees die pagina's als je twijfelt hoe iets bedoeld is.
 
 Mijn onderzoek dient één vraag: koop ik dit aandeel, en tegen welke prijs? De methode zoekt groei tegen een redelijke prijs, in de stijl van Peter Lynch: de beste combinatie van kwaliteit en prijs, bij bedrijven met minder risico dan de markt denkt.
 
@@ -90,9 +90,14 @@ Houd je bij elk antwoord aan deze afspraken:
 - Antwoord in gewoon Nederlands, kort, en begin met de kop die ik in de vraag noem.
 - Geef onderzoek en geen advies. De beslissing is van mij.
 
-Werk na elk antwoord in de snelle analyse mijn bestanden bij, zonder dat ik erom vraag:
+In de uitgebreide analyse bouw je voort op de snelle analyse:
+- Lees het document zelf en noem bij elk feit het item of de pagina.
+- Zeg per antwoord wat je bevestigt, wat er verandert en wat nieuw is. Laat weg wat ik al wist.
+- Reken elke belangrijke bevinding door: de oude aanname, de nieuwe, de reden en het effect op de modelwaarde per aandeel.
+
+Werk na elk antwoord in de snelle en de uitgebreide analyse mijn bestanden bij, zonder dat ik erom vraag:
 - Zet het antwoord onder dezelfde kop in het analysedocument van het bedrijf, boven Correcties van Kees. Verbeter een eerder antwoord dat door deze stap niet meer klopt, en zet erbij wat er veranderde.
-- Werk in het werkboek het tabblad van deze stap bij: financials, signalen of een extra tabblad.
+- Werk in het werkboek het tabblad van deze stap of fase bij. In de snelle analyse is dat financials, signalen of een extra tabblad.
 - Zet op vragen de nieuwe onbeantwoorde vragen in hun groep, dezelfde als onder ### Onbeantwoorde vragen in je antwoord. Loop daarna alle open vragen langs: geef een vraag die deze stap beantwoordt de status beantwoord of deels, met het antwoord en de bron, en voeg een dubbele vraag samen met de eerste.
 - Zet op notes de gekozen bronnen, de kerncijfers van deze stap en de keuzes die ik maakte.
 - Kun je mijn bestanden niet openen, sluit dan af met ### Voor het werkboek: per tabblad de regels die ik moet overnemen.
@@ -118,16 +123,17 @@ Maak na prompt 2.9 en mijn keuze het beleggingsrapport volgens prompt 2.11, zond
 | [2.9 Checks en keuze](#29-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
 | [2.10 Kandidaten vergelijken](#210-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
 | [2.11 Beleggingsrapport](#211-beleggingsrapport) | Stap 2, na de keuze | Het rapport in Word en pdf in de map van het bedrijf |
-| [3.1 Dekking en analistengat](#31-dekking-en-analistengat) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), ook bij stap 2 | Tabblad Analisten en mijn onderzoeksvragen |
-| [3.2 Onderzoeksvragen](#32-onderzoeksvragen) | Stap 3 | De volgorde van mijn onderzoek |
-| [3.3 Businessmodel en parameters](#33-businessmodel-en-parameters) | Stap 3, fase 2 | Parameters |
-| [3.4 Markt en concurrenten](#34-markt-en-concurrenten) | Stap 3, fase 3 | Dossier markt en concurrentie |
-| [3.5 Analisten: online onderzoek](#35-analisten-online-onderzoek) | Stap 3, fase 3 | Analisten, delen B en C |
-| [3.6 Analisten: NLP-analyse van één analist](#36-analisten-nlp-analyse-van-één-analist) | Stap 3, fase 3 en 7 | Analisten, deel C |
-| [3.7 Bestuur en kapitaalallocatie](#37-bestuur-en-kapitaalallocatie) | Stap 3, fase 7 | Analisten, deel D, en het dossier |
-| [4.1 De hefboom vinden](#41-de-hefboom-vinden) | [Stap 4](../../03-Analyseproces/04-Waarderen.md), begin | De aanname waar mijn onderzoek naartoe gaat |
-| [4.2 Exit P/E en ingeprijsde groei](#42-exit-pe-en-ingeprijsde-groei) | Stap 4 | Invoer en Parameters |
-| [4.3 Model controleren](#43-model-controleren) | Stap 4 | Controles en de onderbouwing van discount rate en exit P/E |
+| [3.0 Startpunt en hefboom](#30-startpunt-en-hefboom) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), fase 0 | Invoer, Historie en de map Documents |
+| [3.1 Analisten, één voor één](#31-analisten-één-voor-één) | Stap 3, fase 1 | Analisten |
+| [3.2 Wat de markt gelooft en mijn onderzoeksvragen](#32-wat-de-markt-gelooft-en-mijn-onderzoeksvragen) | Stap 3, fase 2 | Analisten en de volgorde van mijn onderzoek |
+| [3.3 Bedrijfsmodel van binnen](#33-bedrijfsmodel-van-binnen) | Stap 3, fase 3 | Parameters |
+| [3.4 Markt en concurrenten van buitenaf](#34-markt-en-concurrenten-van-buitenaf) | Stap 3, fase 4 | Parameters |
+| [3.5 Alle toelichtingen bij de jaarrekening](#35-alle-toelichtingen-bij-de-jaarrekening) | Stap 3, fase 5 | EV en kapitaalstructuur en Rode vlaggen |
+| [3.6 Bestuur over vijf jaar](#36-bestuur-over-vijf-jaar) | Stap 3, fase 6 | Analisten en Rode vlaggen |
+| [3.7 Risico's en tegenbewijs](#37-risicos-en-tegenbewijs) | Stap 3, fase 7 | Rode vlaggen en de signalen |
+| [3.8 Waarderen](#38-waarderen) | Stap 3, fase 8 | Parameters, Model en Gevoeligheid |
+| [3.9 Model controleren](#39-model-controleren) | Stap 3, fase 9 | Controles |
+| [3.10 Koopzone en besluit](#310-koopzone-en-besluit) | Stap 3, fase 10 | Technisch en instap en de regel in het universum |
 | [5.1 Nieuws](#51-nieuws) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) en [stap 6](../../03-Analyseproces/06-Kopen-Aanhouden-Verkopen.md) | Universum en de signalen per positie |
 | [7.1 Rapport voorbereiden](#71-rapport-voorbereiden) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De outline van het rapport |
 | [7.2 Tweede lezer](#72-tweede-lezer) | Stap 7 | Mijn correctielijst voor publicatie |
@@ -443,146 +449,331 @@ Voor de stijl gebruik ik Inter als letter, getallen in JetBrains Mono, rood als 
 
 ## Stap 3. Uitgebreid analyseren
 
-Hier wil ik alles te weten komen. De prompts 3.1 en 3.2 laten zien waar de markt niet kijkt, en daar gaan mijn uren dus heen. Heeft een bedrijf veel dekking, dan gebruik ik ze al in stap 2.
+Na de snelle analyse weet ik of een bedrijf mijn volgende twintig uur waard is. In de uitgebreide analyse zoek ik uit of mijn forecast klopt en welke prijs daarbij past. Ik begin bij de aannames die de waarde het meest bepalen, want daar kan ik er ook het verst naast zitten.
 
-### 3.1 Dekking en analistengat
+Het nummer van de prompt is het nummer van de fase en ik gebruik ze op volgorde in één gesprek. Alleen prompt 3.9 krijgt een nieuw gesprek. Vind ik een duidelijke reden om te stoppen, dan ga ik meteen naar prompt 3.10.
 
-**Meegeven:** geplakte artikelen, reacties van lezers, de vragenronde van de laatste calls, de analistenconsensus en mijn notities.
+Elke fase leest iets wat ik in de snelle analyse nog niet las:
+
+| Prompt | Wat ik al weet uit stap 2 | Wat ik nu ga doen |
+| --- | --- | --- |
+| 3.0 | De forecast en de modelwaarde | Uitrekenen welke aannames de waarde dragen |
+| 3.1 | Hoeveel analisten het bedrijf volgen | Elke analist leren kennen, met alle vragen uit acht calls |
+| 3.2 | Het negatieve verhaal uit de markt | De verwachting van de markt naast mijn forecast leggen en drie onderzoeksvragen kiezen |
+| 3.3 | Wat het bedrijf doet en hoe de omzet is opgebouwd | Uitzoeken wat een nieuwe klant of vestiging kost en oplevert |
+| 3.4 | Hoe groot de markt is en wie de concurrenten zijn | De verslagen van de concurrenten lezen en bewijs zoeken bij klanten en leveranciers |
+| 3.5 | De cijfers uit de jaarrekening | Elke toelichting onder die cijfers lezen |
+| 3.6 | De beloftes en de laatste call | Alle guidance van vijf jaar narekenen en acht calls vergelijken |
+| 3.7 | Een verzonnen verhaal over hoe het misgaat | Alle risico's lezen die het bedrijf zelf meldt en zien wat daarin veranderde |
+| 3.8 | Eén modelwaarde | Drie scenario's met een rendement per jaar |
+
+### 3.0 Startpunt en hefboom
 
 ```text
-Help mij uitzoeken wat de markt over [bedrijf] ([ticker]) gelooft en welke vragen niemand stelt. Gebruik voor wat schrijvers vinden alleen de teksten die ik meegeef, en open de verslagen alleen om een cijfer te controleren. Beantwoord het volgende:
-- Wat is per artikel de these in één regel, welke cijfers en waardering gebruikt het, wat neemt het zonder toets aan en wat mist het? Begin bij het nieuwste artikel.
-- Waar zijn de schrijvers het over eens en waar oneens? Welke aanname delen ze zonder hem te toetsen?
-- Wat vinden de analisten? Kijk naar de oordelen, de spreiding in koersdoelen, de herzieningen en wat hun schattingen zeggen over groei en marge.
-- Wat werd er op de calls gevraagd, en door hoeveel analisten? Waar gaf het bestuur een vaag antwoord terwijl een getal nodig was? Citeer maximaal twintig woorden. Wat vroeg niemand terwijl een model het nodig heeft?
-- Welke scherpe punten uit de reacties van lezers beantwoordt geen enkel artikel?
-- Wat is er veranderd sinds de oudere artikelen, en welke argumenten zijn verouderd? Beantwoord hier ook de vragen uit mijn notities.
-- Wat zijn de vijf tot zeven belangrijkste open vragen, op volgorde? Geef bij elke vraag waarom die ertoe doet voor de waarde, waarom ze open is en waar het antwoord kan staan.
-- Wat is het belangrijkste gat in één zin, beginnend met "Niemand heeft gecontroleerd of"?
-- Wat ontbrak er in wat ik meegaf?
+Ik ga een uitgebreide analyse doen van [bedrijf] met ticker [ticker]. Lees eerst mijn hele snelle analyse en het werkboek, met de tabbladen signalen, vragen en notes. In dit gesprek stel ik je per fase een vraag en elk antwoord bouwt voort op het vorige.
 
-Begin je antwoord met # Dekking en analistengat: [bedrijf] ([ticker])
+Deel 1, bijwerken. Zoek wat er veranderde sinds de datum van de snelle analyse: nieuwe cijfers, de koers, nieuws, en aan- en verkopen door bestuurders. Zet per punt erbij welk cijfer of welke conclusie daardoor verandert.
+
+Deel 2, documenten. Vul de map Documents aan met:
+- het beloningsverslag of de proxy statement (DEF 14A);
+- de leningovereenkomsten, vaak als bijlage (exhibit) bij het jaarverslag;
+- de transcripts van de laatste acht calls en de laatste beleggersdag;
+- het prospectus, als het bedrijf minder dan tien jaar genoteerd is;
+- het laatste jaarverslag en de laatste call van drie tot vijf concurrenten.
+Controleer elk bestand en geef een tabel met wat er is en wat ontbreekt, met een link.
+
+Deel 3, hefboom. Verander in mijn forecast één aanname tegelijk en houd de rest gelijk. Doe dat voor de omzetgroei per segment, de brutomarge, elke grote kostenpost, de belasting, de investeringen en het aantal aandelen. Reken elke aanname op twee manieren door: met twee procentpunt meer en minder, en met de slechtste en de beste waarde uit de eigen historie. Geef een tabel met de modelwaarde per aandeel, van het grootste naar het kleinste effect.
+
+Beantwoord daarna het volgende:
+- Welke twee of drie aannames dragen de waarde?
+- Hoe goed is elk van die aannames nu onderbouwd: gemeten, afgeleid of geschat?
+- Bij welke waarde van elke aanname is de modelwaarde gelijk aan de koers?
+- In welke fase van dit onderzoek kan ik elke aanname het best toetsen, en met welk document?
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
+
+Begin je antwoord met ## Fase 0: startpunt en hefboom
 ```
 
-### 3.2 Onderzoeksvragen
+### 3.1 Analisten, één voor één
 
 ```text
-Help mij van de open vragen en mijn eigen vragen maximaal drie onderzoeksvragen te maken voor [bedrijf] ([ticker]). Een goede vraag heeft een einde, raakt de waarde en is te beantwoorden uit openbare bronnen. Beantwoord het volgende:
-- Welke kandidaten zijn er, maximaal zes? Geef elke kandidaat 0 tot 2 punten op: raakt de waarde, staat open in de dekking, te vinden in openbare bronnen, past in mijn tijd en mijn eigen voorsprong.
-- Wat zijn de drie vragen, op volgorde? Geef per vraag de maatstaf en de periode, wat het voor de waarde betekent met een ruwe berekening, waar ik moet zoeken, wat telt als antwoord, wat mijn idee tegenspreekt en hoeveel tijd ik eraan geef.
-- Wat is mijn werkhypothese, wat is het tegendeel, en welke ene waarneming maakt het verschil?
-- Welke drie checks doe ik eerst, zodat een belemmering vroeg zichtbaar wordt?
-- Verandert een goed antwoord mijn beslissing om te kopen of niet?
+Help mij elke analist te leren kennen die [bedrijf] volgt, want zij stellen de vragen waarop de markt let. Gebruik de transcripts van de laatste acht calls, de pagina voor beleggers en openbare publicaties en interviews. Houd het bij beroepsmatige informatie. Zeg alleen iets over gestelde vragen uit een transcript dat je hebt gelezen.
 
-Begin je antwoord met # Onderzoeksvragen: [bedrijf] ([ticker])
+Stap 1, de lijst. Geef een tabel met elke analist: naam, huis, in welke van de acht calls de analist sprak, het aantal vragen, en het laatste oordeel en koersdoel met datum. Zet de analist met de meeste vragen bovenaan. Wacht daarna tot ik "verder" typ.
+
+Daarna één analist per antwoord. Beantwoord per analist het volgende:
+- Wie is het? Geef de functie, de loopbaan en opleiding voor zover openbaar, de sector, sinds wanneer de analist dit bedrijf volgt en welke andere bedrijven de analist volgt.
+- Welke vragen stelde de analist? Geef alle vragen in een tabel: datum, onderwerp, de vraag in één zin, naar welk cijfer de analist zoekt, of er een duidelijk antwoord kwam en of de analist doorvroeg.
+- Welk model zit achter die vragen? Leg uit welke aanname de analist probeert in te vullen en waar de twijfel zit.
+- Hoe veranderde het oordeel of het koersdoel in twee jaar, en liep dat voor of achter op de cijfers?
+- Hoe is het taalgebruik? Beschrijf eerst het vaste patroon en daarna wat scherper, vager of anders werd. Pas het metamodel uit NLP toe op de twee belangrijkste vragen: wat neemt de analist aan en wat blijft weg? Citeer maximaal twintig woorden per vraag.
+- Wat ziet deze analist dat ik nog niet zag, en wat vraagt de analist nooit terwijl mijn model het nodig heeft?
+- Wat zou ik deze analist willen vragen?
+
+Sluit elke analist af met een profiel van vijf zinnen en wacht tot ik "verder" typ.
+
+Vergelijk na de laatste analist alle profielen in één tabel. Welke aanname delen ze, waarover verschillen ze, wie kent het bedrijf het best en welk onderwerp uit mijn hefboom vroeg niemand? Geef ook wie de laatste twee jaar stopte of begon met volgen.
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
+
+Begin elk antwoord met ## Fase 1: analisten, [naam of onderdeel]
 ```
 
-### 3.3 Businessmodel en parameters
+Zijn er geen transcripts, dan gebruik ik rapporten en citaten die openbaar zijn. Bij een bedrijf met meer dan tien analisten doe ik de vijf met de meeste vragen helemaal en de rest alleen in de tabel. Een vraag die niemand op een call stelt kan een analist nog wel zelf hebben uitgezocht. Welke informatie ik verzamel staat bij [analistenonderzoek](../Analistenonderzoek.md).
+
+### 3.2 Wat de markt gelooft en mijn onderzoeksvragen
 
 ```text
-Help mij de omzet van [bedrijf] ([ticker]) te schrijven als een paar parameters die ik zelf kan volgen. Mijn eerste idee is [bijvoorbeeld clubs maal leden per club maal omzet per lid], maar verbeter dat waar nodig. Gebruik het laatste jaarverslag, de segmentinformatie, de laatste twee calls en de operationele cijfers van het bedrijf. Staan die er niet in, gebruik dan andere bronnen en zeg hoe betrouwbaar ze zijn. Beantwoord het volgende:
-- Wat is het verdienmodel in maximaal 5 zinnen, in je eigen woorden en zonder marketingtaal? Lukt dat niet, zeg het dan, want dat is ook een signaal.
-- Hoe valt de omzet uiteen in producten, segmenten en regio's? Wie is de klant, welk deel van de omzet komt steeds terug en wie is de grootste klant?
-- Hoe zijn de kosten opgebouwd, welke investeringen horen bij groei, en is de marge de laatste drie jaar meegestegen?
-- Wat zijn de twee of drie parameters, met vijf tot tien jaar historie en bron? Wat is per parameter het plafond, en wat verwacht je per jaar voor de komende tien jaar? Controleer of de parameters samen de omzet van het laatste jaar geven en verklaar het verschil.
-- Is de groei structureel, cyclisch, tijdelijk of gekocht?
-- Wat is het grootste fundamentele risico dat de markt onderschat, in drie zinnen?
+Help mij kiezen waar mijn eigen onderzoek het meest toevoegt. Gebruik de analisten uit fase 1, de hefboom uit fase 0, mijn open vragen en artikelen over het bedrijf van de laatste twaalf maanden. Zeg welke bronnen je niet kon openen. Beantwoord het volgende:
+- Wat is het verhaal van de optimisten en wat is het verhaal van de pessimisten? Geef van elk de sterkste versie, met de cijfers die ze gebruiken.
+- Wat verwachten analisten per jaar aan omzet, marge en winst per aandeel, en hoe groot is de spreiding? Zet dat naast mijn forecast en naast de groei die de koers inprijst.
+- Bij welk cijfer wijk ik het meest af, en wie moet er dan iets verkeerd zien?
+- Hoe vaak zaten de verwachtingen er de laatste acht kwartalen naast, en in welke richting?
+- Welke aanname neemt iedereen over zonder die te controleren? Leg uit waar je dat ziet.
 
-Zeg bij elk antwoord hoe zeker je bent en waarom.
+Stel daarna zes onderzoeksvragen voor. Geef elke vraag 0 tot 2 punten op deze vijf onderdelen: ze raakt een aanname uit de hefboom, niemand heeft haar beantwoord, het antwoord staat in openbare bronnen, het past in vijf uur, en het antwoord kan mijn keuze veranderen.
 
-Begin je antwoord met # Parameters: [bedrijf] ([ticker])
+Werk de beste drie uit:
+- de vraag met de maatstaf en de periode;
+- mijn verwachting en het tegendeel;
+- het document of de bron waar het antwoord kan staan;
+- welke uitkomst mij gelijk geeft en welke mij ongelijk geeft;
+- wat elke uitkomst met de modelwaarde doet.
+
+Wacht op mijn keuze voordat je verdergaat.
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
+
+Begin je antwoord met ## Fase 2: wat de markt gelooft
 ```
 
-### 3.4 Markt en concurrenten
+### 3.3 Bedrijfsmodel van binnen
 
 ```text
-Help mij uitzoeken hoeveel ruimte [bedrijf] ([ticker]) nog heeft in zijn markt. Zit het rond 20, 50 of 80 procent van wat het kan halen? Boven de helft is de makkelijke groei eruit. Begin bij het grootste segment en houd de segmenten apart: [segmenten, of leeg]. Zet een marktcijfer van het bedrijf naast een onafhankelijke schatting, en tel overlappende segmenten één keer. Beantwoord het volgende:
-- Hoe groot is elk segment, met bron en jaar, en hoe hard groeit het de komende vijf jaar? Welk marktaandeel heeft het bedrijf, welk deel van het haalbare aandeel is al bereikt, en wat is het omzetplafond?
-- Wie zijn de drie tot vijf grootste concurrenten, met omzet, marktaandeel en hun sterkste voordeel? Wie won en wie verloor de laatste twee tot drie jaar?
-- Waarom kiezen klanten voor dit bedrijf, en houdt dat vijf jaar stand, ook als AI het product of de kosten verandert?
-- Op welke twee manieren kan het marktaandeel de komende vijf jaar dalen?
-- Wordt de positie sterker, blijft hij gelijk of wordt hij zwakker? Leg het uit in maximaal vier zinnen.
+Help mij uitzoeken waardoor het bedrijf groeit, wat die groei kost en of dat zo kan doorgaan. Het verdienmodel en het omzetmodel staan al in mijn snelle analyse, dus bouw daarop voort. Werk in drie stappen, doe één stap per antwoord en wacht tot ik "verder" typ.
 
-Begin je antwoord met # Markt: [bedrijf] ([ticker])
+Stap 1, wat veranderde er? Leg drie jaarverslagen naast elkaar: het laatste, dat van drie jaar geleden en het oudste dat ik heb. Lees in een 10-K item 1 en item 7, in een 20-F item 4 en item 5, en in een ander jaarverslag het bestuursverslag. Lees in alle drie ook de toelichtingen over omzet en segmenten.
+- Wat veranderde er in hoe het bedrijf zijn klanten, producten, prijzen en strategie beschrijft?
+- Welke maatstaven kwamen erbij, verdwenen of kregen een andere definitie?
+- Splits de omzetgroei van de laatste vijf jaar in volume, prijs, mix, overnames en valuta. Hoeveel kwam er van bestaande klanten of vestigingen en hoeveel van nieuwe?
+
+Stap 2, wat kost groei? Kies de kleinste eenheid waarmee het bedrijf groeit, zoals een klant, een vestiging, een machine of een contract.
+- Wat kost één nieuwe eenheid, wat brengt ze per jaar op na de directe kosten, hoe lang blijft ze en na hoeveel tijd is ze terugverdiend? Laat de berekening zien. Geeft het bedrijf het niet, reken dan met een lage en een hoge schatting.
+- Wordt een nieuwe eenheid beter of slechter dan die van drie jaar geleden?
+- Waar gaat elke extra 100 aan omzet heen? Vergelijk per kostenpost de stijging van de kosten met de stijging van de omzet over drie jaar.
+- Wat is het rendement op het geïnvesteerde kapitaal per jaar, en wat leverde het extra kapitaal van de laatste vijf jaar op?
+
+Stap 3, wat betekent dit voor mijn forecast?
+- Welke parameters hangen samen? Denk aan nieuwe vestigingen die klanten weghalen bij bestaande of een lagere prijs die meer volume geeft.
+- Hoeveel nieuwe eenheden, investeringen en mensen vraagt mijn forecast, en deed het bedrijf dat ooit eerder in één jaar?
+- Waar houdt de groei op, en welke parameter raakt als eerste zijn grens?
+- Welke aannames moeten omhoog of omlaag? Leg ze als meerkeuzevragen aan mij voor, met de historie, je voorstel en het effect op de modelwaarde.
+
+Sluit elke stap af met ### Wat opvalt en stap 3 ook met ### Antwoord op mijn onderzoeksvragen en ### Onbeantwoorde vragen, per groep.
+
+Begin elk antwoord met ## Fase 3: bedrijfsmodel, stap [nummer]
 ```
 
-### 3.5 Analisten: online onderzoek
+### 3.4 Markt en concurrenten van buitenaf
 
 ```text
-Help mij de analisten te leren kennen die [bedrijf] ([ticker]) volgen, want zij zijn mijn tegenspelers. Begin bij de pagina voor beleggers en zoek per analist publicaties, interviews en vragen in de calls. De laatste call was op [datum]. Gebruik alleen openbare, beroepsmatige informatie, en zeg alleen iets over gestelde vragen als je het transcript hebt gelezen. Beantwoord het volgende:
-- Wie is elke analist? Geef de naam, het huis, de opleiding en loopbaan voor zover openbaar, de bedrijven en sectoren die de analist volgt, en hoe lang al dit bedrijf. Wat is het oordeel en het koersdoel met datum, en wat is het kernargument? Geef publicaties over het bedrijf of de sector met link.
-- Waar gaat de dekking als geheel over, welke operationele cijfers volgt niemand, en wat zegt de spreiding in koersdoelen?
-- Met welke vraag kan mijn onderzoek iets toevoegen?
+Help mij uitzoeken of het bedrijf zijn plek in de markt kan houden. De grootte van de markt en de namen van de concurrenten staan al in mijn snelle analyse. Zoek nu het bewijs buiten het bedrijf. Werk in twee stappen, doe één stap per antwoord en wacht tot ik "verder" typ.
 
-Begin je antwoord met # Analisten: [bedrijf] ([ticker])
+Stap 1, de concurrenten. Lees van drie tot vijf concurrenten het laatste jaarverslag en de laatste call. Lees in een 10-K item 1 en item 7, en in een 20-F item 4.B en item 5.
+- Wat schrijven en zeggen zij over dezelfde klanten, prijzen en markt, en waar spreken ze mijn bedrijf tegen?
+- Zet alle bedrijven in één tabel over dezelfde vijf jaar: omzetgroei, brutomarge, operationele marge, verkoopkosten en R&D als percentage van de omzet, investeringen, rendement op kapitaal, nettoschuld en P/E. Gebruik hun eigen verslagen en zeg waar IFRS en US GAAP het beeld veranderen.
+- Wie won en wie verloor marktaandeel, per jaar, en waardoor?
+- Welke concurrent is beter dan mijn bedrijf, en waarom koop ik die niet?
+
+Stap 2, de klanten.
+- Waarom kiezen klanten dit bedrijf en waarom gaan ze weg? Zoek beoordelingen, forums en vergelijkingssites, groepeer de klachten en kijk of ze over twee jaar toe- of afnemen.
+- Wat betaalt een klant hier en bij de concurrenten voor hetzelfde? Geef prijzen met datum.
+- Wat kost overstappen een klant in geld, tijd en gedoe?
+- Wat laten leveranciers, partners, vacatures en bezoekcijfers zien over de groei?
+- Beschrijf hoe een nieuwe concurrent met veel geld dit bedrijf zou aanvallen. Wat houdt die tegen, en verandert AI dat?
+- Klopt het plafond uit mijn snelle analyse nog als je het van onderaf berekent, dus aantal mogelijke klanten maal wat ze uitgeven?
+- Wordt de positie sterker, blijft ze gelijk of wordt ze zwakker? Geef drie feiten die niet van het bedrijf zelf komen.
+
+Zeg bij elke bron hoe betrouwbaar die is. Een paar beoordelingen zijn een aanwijzing en nog geen bewijs.
+
+Sluit elke stap af met ### Wat opvalt en stap 2 ook met ### Antwoord op mijn onderzoeksvragen, ### Wat dit verandert in mijn forecast en ### Onbeantwoorde vragen, per groep.
+
+Begin elk antwoord met ## Fase 4: markt en concurrenten, stap [nummer]
 ```
 
-### 3.6 Analisten: NLP-analyse van één analist
+### 3.5 Alle toelichtingen bij de jaarrekening
 
 ```text
-Help mij de vragen van analist [naam] van [huis] in de calls van [bedrijf] ([ticker]) te lezen met het metamodel uit NLP. Dit zijn de vragen per call, met datum: [vragen]. Werk alleen met deze vragen. Een taalobservatie is een aanleiding om in de cijfers te zoeken en geen bewijs. Beantwoord het volgende:
-- Welke onderwerpen, maatstaven en termijnen komen steeds terug?
-- Wat kwam erbij, wat verdween, en wat werd scherper of juist algemener? Geef het citaat en de datum.
-- Wat zeggen de vragen over het model van de analist, en waar twijfelt de analist?
-- Vraagt de analist door als het bestuur ontwijkt? Kent de analist het bedrijf operationeel of vooral op de cijfers?
-- Welke twee onderzoeksvragen stelt deze analist niet, maar zou ik wel moeten stellen?
+Help mij alle toelichtingen (notes) bij de jaarrekening van het laatste jaarverslag te lezen, van de eerste tot de laatste. In een 10-K staan ze in item 8, in een 20-F in item 18 en in een ander jaarverslag achter de jaarrekening. Lees ook de verklaring van de accountant met de kernpunten van de controle, en item 9A van een 10-K of item 15 van een 20-F over de interne controle. Leg het jaarverslag van een jaar en van drie jaar eerder ernaast.
 
-Begin je antwoord met # NLP-analyse: [naam]
+Werk in zes stappen, doe één stap per antwoord en wacht tot ik "verder" typ.
+
+Stap 1, de inhoudsopgave. Geef een lijst van alle toelichtingen met nummer, titel en pagina. Zeg welke er sinds drie jaar bij kwamen of verdwenen. Vat daarna samen wat de accountant het moeilijkst te controleren vond.
+Stap 2, de grondslagen, de schattingen, de omzet en de segmenten.
+Stap 3, de bezittingen en het werkkapitaal: debiteuren, voorraad, vaste activa, goodwill, immateriële activa, leases en beleggingen.
+Stap 4, de financiering: schuld met looptijden en voorwaarden, financiële instrumenten, eigen vermogen, aandelenbeloning en winst per aandeel.
+Stap 5, alles wat overblijft: belasting, voorzieningen, rechtszaken, verplichtingen buiten de balans, overnames, dochterbedrijven, verbonden partijen en gebeurtenissen na balansdatum.
+
+Geef in stap 2 tot en met 5 elke toelichting een eigen rij, ook als er niets opvalt, met deze kolommen:
+- nummer, titel en pagina;
+- wat er staat, in één of twee zinnen;
+- het belangrijkste getal, met dat van een jaar eerder;
+- wat er in de tekst of de methode veranderde;
+- wat het betekent voor omzet, marge, kasstroom, schuld of aantal aandelen;
+- de vraag die het oproept.
+Werk onder de tabel de drie belangrijkste toelichtingen uit en reken na wat je kunt.
+
+Stap 6, het oordeel. Beantwoord het volgende:
+- Waarom verschillen de winst en de vrije kasstroom over tien jaar bij elkaar opgeteld?
+- Welke schatting van het bestuur kan de winst het meest veranderen, en hoeveel?
+- Welke eenmalige posten komen steeds terug, en wat is de winst als ik ze als gewone kosten zie?
+- Welk deel van de investeringen is onderhoud en welk deel is groei?
+- Hoeveel cash is echt vrij? Haal eraf wat geblokkeerd is, van klanten is of vastzit in een land of dochterbedrijf.
+- Wat moet het bedrijf de komende vijf jaar per jaar betalen aan schuld, leases en andere verplichtingen?
+- Houdt het bedrijf het vol als de omzet twee jaar achter elkaar 20 procent daalt? Reken de kasstroom en de schuldvoorwaarden door.
+- Welke punten van de controlelijst op het tabblad Rode vlaggen zijn in orde, verdacht of onbekend?
+
+Sluit elke stap af met ### Wat opvalt en stap 6 ook met ### Antwoord op mijn onderzoeksvragen, ### Wat dit verandert in mijn forecast en ### Onbeantwoorde vragen, per groep.
+
+Begin elk antwoord met ## Fase 5: toelichtingen, stap [nummer]
 ```
 
-### 3.7 Bestuur en kapitaalallocatie
+### 3.6 Bestuur over vijf jaar
 
 ```text
-Help mij het bestuur van [bedrijf] ([ticker]) te beoordelen op gedrag en resultaten over vijf jaar. De vraag is: zou ik dit bestuur mijn geld toevertrouwen als het morgen een nieuw bedrijf begon? Dit zijn de beloftes die ik al vond: [beloftes, of leeg]. Geef bij elke uitspraak een bron, en noem een oordeel zonder bron een indruk. Beantwoord het volgende:
-- Wat is per bestuurder de achtergrond, hoe lang zit de bestuurder er, wat bouwde die eerder op of liet die achter, en past dat bij de fase van het bedrijf?
-- Wat beloofde het bestuur, en wat is ervan terechtgekomen? Geef per belofte de bron en de datum, en zeg of hij is waargemaakt, deels waargemaakt, niet waargemaakt of niet meer genoemd.
-- Waar ging het geld heen: inkoop en tegen welke koers, overnames met prijs en resultaat, dividend en verwatering?
-- Hoeveel aandelen heeft het bestuur, gekocht of gekregen, en waaraan hangt de bonus? Wat hebben insiders de laatste twaalf maanden gedaan, en is dat een patroon of zijn het losse gevallen?
-- Wat verschuift er in de taal over vier calls? Denk aan concrete taal die algemeen wordt, onderwerpen die verdwijnen en maatstaven die ontbreken. Geef het citaat en de vindplaats.
-- Wat is het antwoord op de vraag hierboven, met de twee feiten die het dragen?
+Help mij te beoordelen of ik dit bestuur mijn geld zou toevertrouwen als het morgen een nieuw bedrijf begon. De beloftes en de laatste call staan al in mijn snelle analyse. Gebruik nu de hele reeks. Lees bij een Amerikaans bedrijf de proxy statement (DEF 14A), in een 20-F item 6, 7 en 16E, en in een ander jaarverslag het beloningsverslag. Lees ook de laatste acht calls en de brieven aan aandeelhouders. Werk in twee stappen, doe één stap per antwoord en wacht tot ik "verder" typ.
 
-Begin je antwoord met # Bestuur: [bedrijf] ([ticker])
+Stap 1, de daden.
+- Zet alle guidance van de laatste vijf jaar in een tabel: datum, wat het bestuur verwachtte, wat het werd en het verschil in procenten. Is het bestuur gemiddeld te voorzichtig of te optimistisch? Reken mijn forecast door met dat gemiddelde verschil.
+- Tel de kasstroom van de laatste vijf jaar op en laat zien waar elke 100 heen ging: groei, overnames, inkoop, dividend, schuld of de bankrekening.
+- Wat leverde elke overname op tegenover de prijs, en is er later op afgeschreven?
+- Tegen welke gemiddelde koers en P/E kocht het bedrijf aandelen in, en hoeveel daarvan verdween weer door nieuwe aandelen voor het personeel?
+- Hoe wordt de bonus berekend? Reken de laatste bonus na en zeg welk gedrag deze regels belonen.
+- Wat kochten en verkochten bestuurders in drie jaar, tegen welke koers, welk deel van hun bezit en volgens een vast plan of niet?
+- Wie vertrok er, vooral bij financiën en controle? Wie in de raad kan de CEO echt tegenspreken?
+- Welke transacties waren er met verbonden partijen?
+
+Stap 2, de taal. Lees de acht calls op volgorde en vergelijk elke spreker met zijn eigen eerdere uitspraken.
+- Welke doelen werden vager, schoven op of verdwenen, en in welke call gebeurde dat?
+- Welke vragen kregen geen duidelijk antwoord? Zet de vraag, het antwoord en het ontbrekende getal naast elkaar.
+- Welke woorden komen erbij als het slechter gaat, en welke uitleg verschoof van eigen keuzes naar de omstandigheden?
+- Pas het metamodel uit NLP toe op de vijf belangrijkste uitspraken: wie precies, hoeveel, wanneer en vergeleken waarmee?
+- Wat laten de cijfers van een of twee kwartalen later zien bij elke observatie?
+Een taalobservatie is een aanleiding om in de cijfers te zoeken en bewijst geen bedoeling. Geef het citaat van maximaal twintig woorden, de spreker en de datum.
+
+Geef daarna antwoord op de hoofdvraag, met de drie feiten die het dragen en het sterkste feit dat ertegen pleit. Zeg ook of ik de guidance in mijn forecast kan gebruiken.
+
+Sluit af met ### Antwoord op mijn onderzoeksvragen, ### Wat dit verandert in mijn forecast, ### Vragen aan het management en ### Onbeantwoorde vragen, per groep.
+
+Begin elk antwoord met ## Fase 6: bestuur, stap [nummer]
 ```
 
-## Stap 4. Waarderen
-
-Het model bouw ik zelf. AI helpt mij de hefboom vinden, de grenzen onderbouwen en het model controleren. De regels staan in [hoofdstuk 6](../../02-Manifesto/06-DCF-Model.md).
-
-### 4.1 De hefboom vinden
+### 3.7 Risico's en tegenbewijs
 
 ```text
-Help mij de aanname te vinden die de waarde van [bedrijf] ([ticker]) het meest beweegt. Reken met een eenvoudige DCF van de aangepaste FCF de waarde per aandeel uit bij een paar punten meer en minder omzetgroei, brutomarge, operationele kosten en aandelenbeloning. Toon elke stap. Beantwoord het volgende:
-- Wat doet elke aanname met de waarde per aandeel? Zet ze van groot naar klein.
-- Hoeveel ruimte heeft elke aanname volgens de eigen historie, de doelen van het bestuur en vijf tot tien sectorgenoten, uit hun verslagen?
-- Welke aanname draagt de waarde, en welke onderzoeksvraag volgt daaruit?
+Help mij alle risico's te lezen die het bedrijf zelf meldt en daarna mijn eigen idee aan te vallen. Werk in twee stappen, doe één stap per antwoord en wacht tot ik "verder" typ.
 
-Begin je antwoord met # Hefboom: [bedrijf] ([ticker])
+Stap 1, de risicohoofdstukken. Lees ze helemaal:
+- in een 10-K item 1A over de risico's, item 1C over cyberveiligheid, item 3 over rechtszaken en item 7A over rente, valuta en andere marktrisico's;
+- in een 20-F item 3.D over de risico's, item 8.A over rechtszaken, item 11 over marktrisico's en item 16K over cyberveiligheid;
+- in een ander jaarverslag het hoofdstuk over risico's en de toelichtingen over financiële risico's en voorwaardelijke verplichtingen.
+Leg het jaarverslag van een jaar en van vijf jaar eerder ernaast, en de risicohoofdstukken van twee concurrenten. Kijk ook of een later kwartaalbericht de risico's wijzigt.
+
+Beantwoord het volgende:
+- Welke risico's zijn nieuw, verdwenen, langer geworden of naar voren geschoven? Geef de oude en de nieuwe tekst kort naast elkaar.
+- Welk risico veranderde van iets wat kan gebeuren in iets wat al is gebeurd?
+- Welke risico's horen echt bij dit bedrijf en welke staan in elk verslag? Werk alleen de eerste groep uit.
+- Welk risico noemen concurrenten wel en dit bedrijf niet?
+- Welk risico uit fase 1 tot en met 6 staat helemaal niet in het verslag?
+Zet de tien belangrijkste risico's in een tabel: het risico, item en pagina, wat er sinds vorig jaar veranderde, hoe het de omzet, marge, kasstroom of financiering raakt, het eerste signaal en waar ik dat signaal vind.
+
+Stap 2, het tegenbewijs.
+- Schrijf het sterkste rapport van één pagina tegen dit aandeel, zoals een belegger die short zit het zou schrijven, met alleen echte cijfers en bronnen.
+- Welke feiten uit fase 0 tot en met 6 spreken mijn forecast tegen, en wat deed ik daarmee?
+- Reken de drie zwaarste risico's door in mijn model. Wat blijft er over van de modelwaarde als er één gebeurt, en wat als de twee die elkaar versterken samen gebeuren?
+- Kan een van deze risico's het bedrijf laten omvallen of de aandeelhouder sterk laten verwateren?
+- Wat zit al in de koers? Vergelijk de schade met de groei die de koers inprijst.
+- Kloppen de signalen en drempels uit de pre-mortem nog? Stel verbeteringen voor.
+- Wat is nu het antwoord op elk van mijn onderzoeksvragen, met het bewijs en hoe zeker dat is?
+
+Geef daarna je voorstel: doorgaan naar de waardering of stoppen, met de reden.
+
+Sluit af met ### Wat dit verandert in mijn forecast en ### Onbeantwoorde vragen, per groep.
+
+Begin elk antwoord met ## Fase 7: risico's, stap [nummer]
 ```
 
-### 4.2 Exit P/E en ingeprijsde groei
+### 3.8 Waarderen
+
+De regels en een volledig rekenvoorbeeld staan in [hoofdstuk 6](../../02-Manifesto/06-DCF-Model.md).
 
 ```text
-Help mij [bedrijf] ([ticker]) te waarderen met het winstmodel. De koers is [koers] op [datum]. De nettowinst over de laatste twaalf maanden is [bedrag], de verwaterde aandelen [aantal], de kasstroomconversie [ratio], de discount rate [percentage] en de exit P/E [getal]. Mis je invoer, stel dan maximaal twee vragen en wacht op mijn antwoord. Toon elke rekenstap en zeg welke variabelen je vasthoudt, want één koers geeft geen unieke groei. Reken met de nettowinst en de aandelenwaarde. Beantwoord het volgende:
-- Wat is de P/E over twaalf maanden en vooruit? Wat is de eigen range over vijf tot tien jaar, met het laagste, gemiddelde en hoogste punt, en waar staat de koers nu? Zet daar vier tot zes sectorgenoten op dezelfde boekhoudbasis naast.
-- Welke jaarlijkse groei van de nettowinst over elf jaar verklaart de koers? Zet die naast de winst- en omzetgroei van de laatste vijf jaar.
-- Welke exit P/E is realistisch op grond van de eigen range, sectorgenoten en de groei die in jaar 11 nog past? Zet die naast de Gordon-P/E, conversie maal (1 + g) / (r - g), bij 2 procent groei.
-- Wat doet het met het rendement als de exit P/E vier punten lager of hoger uitvalt?
+Help mij het bedrijf te waarderen met het winstmodel uit hoofdstuk 6 van de methode, met de forecast die ik in fase 3 tot en met 7 verbeterde. Werk in vier stappen, doe één stap per antwoord en wacht tot ik "verder" typ. Laat bij elke uitkomst de berekening zien.
 
-Sluit af met de waarde bij deze aannames en de rekendatum.
+Stap 1, het middenscenario. Geef eerst per aanname de grenzen: de eigen historie, de guidance met het gemiddelde verschil uit fase 6, het plafond en de beste volwassen concurrent. Stel daarna voor jaar 1 tot en met 11 voor: de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen.
+- Onderbouw de conversie met de investeringen, de afschrijvingen en het werkkapitaal die bij de groei horen.
+- Tel inkoop van eigen aandelen één keer. Laat je het aantal aandelen dalen, haal het geld voor de inkoop dan van de kasstroom af.
+- Zet elke aanname die afwijkt van mijn snelle analyse in een tabel: oud, nieuw, de reden en het effect op de waarde.
 
-Begin je antwoord met # Exit P/E: [bedrijf] ([ticker])
+Stap 2, tegenvallend en gunstig. Verander vooral de aannames die de waarde dragen. Het tegenvallende scenario beschrijft wat er gebeurt als het belangrijkste risico uit fase 7 uitkomt, en het gunstige wat er gebeurt als mijn onderzoeksvragen goed uitvallen. Schrijf per scenario drie zinnen over wat er dan in het bedrijf gebeurt, en controleer of groei, marge en investeringen bij elkaar passen.
+
+Stap 3, discount rate en exit P/E.
+- Stel één discount rate tussen 8 en 12 procent voor en noem de risico's die nog niet in de scenario's zitten.
+- Geef het laagste, het middelste en het hoogste punt van de eigen P/E over vijf tot tien jaar, en de P/E van volwassen concurrenten met een groei zoals die van jaar 11.
+- Reken per scenario de P/E uit die bij Gordon Growth hoort, met 2 procent groei. Stel een exit P/E voor en leg het verschil uit.
+
+Stap 4, de uitkomst.
+- Geef per scenario de waarde per aandeel, het rendement per jaar bij de huidige koers en het deel dat uit de eindwaarde komt.
+- Geef de waarde bij vijf exit P/E's en vijf discount rates in één tabel.
+- Welke omzetgroei en welke marge prijst de koers in, als je de rest gelijk houdt?
+- Hoeveel lager wordt het rendement als de P/E in elf jaar daalt naar je exit P/E, en hoeveel komt er van groei en van uitgekeerde kasstroom?
+- Leg uit waarom het midden afwijkt van de modelwaarde uit de snelle analyse.
+- Welke ene aanname draagt de uitkomst, en bij welke waarde haal ik mijn rendementseis niet meer?
+
+Sluit elke stap af met ### Wat opvalt en ### Vragen aan jou: meerkeuzevragen met je eigen voorstel. De waarde is de uitkomst van mijn aannames op deze datum.
+
+Begin elk antwoord met ## Fase 8: waardering, stap [nummer]
 ```
 
-### 4.3 Model controleren
+### 3.9 Model controleren
+
+Deze prompt gebruik ik in een nieuw gesprek met alleen mijn werkboek, de verslagen en de projectinstructie. Het model kent dan mijn redenering niet en kijkt met een frisse blik.
 
 ```text
-Help mij mijn winstmodel van [bedrijf] ([ticker]) te controleren als tweede lezer. Ik bouw het model zelf. Per scenario is de invoer: omzetgroei of parameters per jaar [waarden], nettowinstmarge [waarden], kasstroomconversie [waarden], verandering van het aantal aandelen [waarden], exit P/E [getal], discount rate [percentage] en duurzame groei [percentage]. De uitkomst is een waarde per aandeel van [bedrag] en een intern rendement van [percentage], bij een koers van [koers]. Is de invoer niet compleet, stel dan eerst maximaal twee vragen. Laat ontbrekende cellen open en meld ze. Een andere mening geef je als argument met bron. Beantwoord het volgende:
-- Zijn de aannames voorzichtig, redelijk of optimistisch? Toets de omzetgroei aan de historie, het marktplafond en de wet van de grote getallen. Toets de marge in jaar 11 aan volwassen sectorgenoten onder dezelfde standaard, de conversie aan afschrijvingen, investeringen en werkkapitaal, en het aantal aandelen aan het beleid. Geef bij elk oordeel een cijfer en een bron.
-- Klopt de techniek? Kijk naar jaar 0 en elf perioden, eenheden en valuta, leases één keer in de schuld, de eindwaarde één keer op de winst van jaar 11, een discount rate boven de duurzame groei, en of waarde en rendement passen bij mijn invoer.
-- Wat vind je van de discount rate binnen 8 tot 12 procent en van de exit P/E tegenover de range, sectorgenoten en Gordon? Welke ene aanname draagt de uitkomst?
-- Wat heb je nagerekend en wat staat nog open?
+Controleer mijn werkboek van [bedrijf] ([ticker]) als kritische tweede lezer. Ik wil weten waar ik fout zit. Beantwoord het volgende:
+- Kloppen omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld met het verslag? Geef per cijfer de pagina en het verschil.
+- Klopt de techniek? Loop deze punten langs: jaar 0 en elf perioden, eenheden en valuta, leases, de eindwaarde op de winst van jaar 11, een discount rate boven de duurzame groei, en cash, aandelenbeloning en inkoop die elk één keer meetellen.
+- Reken het middenscenario zelf na, los van mijn formules. Kom je op dezelfde waarde en hetzelfde rendement?
+- Welke aannames zijn voorzichtig, redelijk of optimistisch? Vergelijk elke aanname met de historie, het plafond en volwassen concurrenten. Hoeveel bedrijven van deze grootte haalden deze groei elf jaar lang?
+- Passen de aannames bij elkaar? Kijk of de groei met deze investeringen kan, en of de marge past bij de concurrentie die ik beschrijf.
+- Wat ontbreekt er in mijn scenario's?
+- Wat is het sterkste argument dat mijn waarde te hoog is, en wat is het sterkste argument dat ze te laag is?
 
-Begin je antwoord met # Modelcontrole: [bedrijf] ([ticker])
+Zet je bevindingen op volgorde van effect op de waarde, met wat je hebt nagerekend en wat je niet kon controleren. Verander pas iets na mijn akkoord.
+
+Begin je antwoord met ## Fase 9: modelcontrole
+```
+
+### 3.10 Koopzone en besluit
+
+```text
+Help mij mijn besluit over het bedrijf voor te bereiden. Gebruik alle fasen en de modelcontrole. Beantwoord het volgende:
+- Wat dacht ik na de snelle analyse, wat weet ik nu en welk bewijs veranderde mijn beeld het meest?
+- Wat is de uitkomst van de tien checks en zes vragen, nu met bewijs? Noem per check de bron en wat er veranderde. De uitleg staat op https://github.com/keesvanwanrooij/belegger-kees-methode/blob/main/03-Analyseproces/Bijlagen/02-NoGo-Checks.md.
+- Welke scores van 1 tot 10 stel je voor bij kwaliteit en prijs, met de feiten erachter?
+- Bij welke koers haalt het tegenvallende scenario mijn rendementseis van [percentage], en bij welke koers het middenscenario? Daartussen ligt mijn koopzone. Waar staat de koers nu?
+- Hoeveel kan ik verliezen in het tegenvallende scenario, en is het rendement in het midden dat waard?
+- Hoe staat dit aandeel naast de beste drie andere namen in mijn universum?
+- Wat moet er waar zijn om te kopen? Geef maximaal vijf voorwaarden die ik kan controleren.
+- Welk cijfer volg ik, bij welke drempel klopt mijn idee niet meer en wanneer komt het volgende bericht?
+- Wat pleit voor kopen, voor de watchlist en voor stoppen?
+
+Schrijf mijn idee op in vijf zinnen, zo dat ik het over een jaar kan controleren. Vul daarna het werkboek en de regel voor mijn universum in als voorstel. De keuze maak ik zelf.
+
+Sluit af met ### Onbeantwoorde vragen, per groep.
+
+Begin je antwoord met ## Fase 10: koopzone en besluit
 ```
 
 ## Stap 5 en 6. Universum en posities
@@ -639,4 +830,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

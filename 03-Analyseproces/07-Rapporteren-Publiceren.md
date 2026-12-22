@@ -10,7 +10,7 @@ Een tekst waarin de lezer kan volgen waar mijn conclusie vandaan komt, kan zien 
 
 ## Wat ik klaarzet
 
-Het afgeronde dossier uit [stap 3](03-Uitgebreid-Analyseren.md) en [stap 4](04-Waarderen.md), de bronnenlijst met verslagperioden, en een kopie van het Word-sjabloon met de bedrijfsnaam: bijvoorbeeld `ADBE rapport.docx` of `ADBE blog.docx`.
+Het afgeronde dossier uit [stap 3](03-Uitgebreid-Analyseren.md), de bronnenlijst met verslagperioden, en een kopie van het Word-sjabloon met de bedrijfsnaam: bijvoorbeeld `ADBE rapport.docx` of `ADBE blog.docx`.
 
 ## Template en tabblad
 

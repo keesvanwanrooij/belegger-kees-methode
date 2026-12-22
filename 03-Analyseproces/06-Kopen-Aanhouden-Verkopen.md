@@ -1,6 +1,6 @@
 # Stap 6. Kopen, aanhouden en verkopen
 
-Een goed bedrijf is niet tegen elke prijs een goede belegging. In deze stap breng ik de koopzone uit [stap 4](04-Waarderen.md), de weekgrafiek en mijn eigen situatie bij elkaar, en leg ik bij elke beslissing vast waarom ik hem neem. Later kan ik dan terugzien wat ik op dat moment wist. Dit is mijn persoonlijke werkwijze en geen voorschrift; wat bij jou past hangt af van jouw situatie.
+Een goed bedrijf is niet tegen elke prijs een goede belegging. In deze stap breng ik de koopzone uit [stap 3](03-Uitgebreid-Analyseren.md), de weekgrafiek en mijn eigen situatie bij elkaar, en leg ik bij elke beslissing vast waarom ik hem neem. Later kan ik dan terugzien wat ik op dat moment wist. Dit is mijn persoonlijke werkwijze en geen voorschrift; wat bij jou past hangt af van jouw situatie.
 
 ## Doel
 

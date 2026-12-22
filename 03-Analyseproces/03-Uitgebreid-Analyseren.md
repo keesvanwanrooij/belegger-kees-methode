@@ -1,70 +1,123 @@
-# Stap 3. Uitgebreid analyseren
+# Stap 3. Uitgebreid analyseren en waarderen
 
-In de uitgebreide analyse wil ik alles te weten komen wat ik nodig heb om te besluiten of ik dit aandeel koop. Ik wil het bedrijf zo goed begrijpen dat ik mijn verwachtingen kan uitleggen en verdedigen. Ik werk in negen fasen, van documenten verzamelen tot rapportage. De waardering zelf is fase 5; die staat als [stap 4](04-Waarderen.md) apart uitgewerkt, omdat het rekenwerk een eigen werkwijze heeft. Deze pagina gaat over de andere acht fasen.
+In de uitgebreide analyse wil ik alles te weten komen wat ik nodig heb om te besluiten of ik dit aandeel koop, en tegen welke prijs. Mijn snelle analyse geeft mij een forecast en een eerste modelwaarde. Nu zoek ik uit of die forecast klopt en reken ik drie scenario's door.
+
+Waarom ik zo werk staat in [hoofdstuk 5](../02-Manifesto/05-Uitgebreide-Analyse.md) en hoe ik reken staat in [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md).
 
 ## Doel
 
-Een dossier waarin het parametermodel, de markt, de risico's, de financiering en het bestuur zo beschreven zijn dat ik de kans kan vergelijken met mijn andere kansen en kan uitleggen wat mijn verwachting zou veranderen.
+Een dossier waarmee ik mijn verwachting kan uitleggen en verdedigen, met drie scenario's, een verwacht rendement per jaar en een koopzone. De koopzone is het prijsbereik waarin ik het aandeel aantrekkelijk vind voor mijn eigen afweging.
 
 ## Wat ik klaarzet
 
-De [voorbereiding](00-Voorbereiden.md) met de volledige bronnenset: jaarverslagen van de laatste vijf tot tien jaar, kwartaal- of halfjaarberichten van de laatste twee jaar, de calls van de laatste vier kwartalen, de presentaties, het beloningsverslag en de openbare insidertransacties. De kopie `Bedrijfsnaam-Uitgebreide-Analyse.xlsx`. De pre-mortem uit stap 2, want die bepaalt waar ik het eerst naar kijk.
+- Mijn afgeronde snelle analyse, met het werkboek en de open vragen. De jaarcijfers van tien jaar staan daar al in, dus die typ ik niet opnieuw over.
+- De verslagen uit fase 0 van de snelle analyse. In fase 0 hieronder vul ik ze aan met het beloningsverslag, de leningovereenkomsten, de laatste acht calls en de verslagen van drie tot vijf concurrenten.
+- Een kopie van `04-Uitgebreide-Analyse.xlsx` met de naam van het bedrijf.
 
-## Template en tabblad
+## De fasen
 
-`04-Uitgebreide-Analyse.xlsx`:
+Het nummer van de fase is het nummer van [de prompt](../05-Resources/AI-Prompts/prompts-library.md#stap-3-uitgebreid-analyseren). De uren zijn een schatting en tellen samen op tot ongeveer twintig.
 
-| Tabblad | Fase | Wat erop staat |
-| --- | --- | --- |
-| Invoer | 1 en 4 | Bedrijf, boekhoudstandaard, eenheid, koersdata, aandelen, discount rate, exit P/E, actief scenario |
-| EV en kapitaalstructuur | 4 | Wat wel en niet meetelt als cash en schuld, leaseverplichtingen, ondernemingswaarde met en zonder leases |
-| Historie | 4 | Tien jaar en acht kwartalen gerapporteerde cijfers, met afgeleide marges, kasstroomconversie en groei |
-| Parameters | 2 en 4 | Het parametermodel per scenario en per jaar |
-| Model | 5 | De berekening, zie stap 4 |
-| Gevoeligheid | 5 | Waarde per aandeel bij andere multiples, discount rates en groei |
-| Rode vlaggen | 6 | De controlelijst boekhouding, bestuur, balans, bedrijfsvoering en waardering |
-| Analisten | 3 en 7 | Wie het aandeel volgt, wat ze vragen, wat ze niet vragen |
-| Technisch en instap | 8 | Weekgrafiek, Stoch RSI, 200-weeks gemiddelde, zones, koopzone |
-| Controles | alle | Eenheden, schuld niet dubbel, aandelen, ontbrekende waarden, de vaste rekencontroles |
+| Fase | Prompt | Wat ik wil weten | Tabblad | Uren |
+| --- | --- | --- | --- | --- |
+| 0. Startpunt en hefboom | 3.0 | Welke twee of drie aannames dragen de waarde? | Invoer, Historie | 1 |
+| 1. Analisten, één voor één | 3.1 | Wie volgt dit aandeel en wat proberen ze te begrijpen? | Analisten | 3 |
+| 2. Wat de markt gelooft | 3.2 | Waar wijk ik af, en welke drie vragen zoek ik uit? | Analisten | 1 |
+| 3. Bedrijfsmodel | 3.3 | Wat kost groei en wat levert die op? | Parameters | 3 |
+| 4. Markt en concurrenten | 3.4 | Kan het bedrijf zijn plek houden? | Parameters | 3 |
+| 5. Toelichtingen bij de jaarrekening | 3.5 | Kan ik de cijfers vertrouwen en slechte jaren betalen? | EV en kapitaalstructuur, Rode vlaggen | 3 |
+| 6. Bestuur | 3.6 | Vertrouw ik dit bestuur mijn geld toe? | Analisten, Rode vlaggen | 2 |
+| 7. Risico's en tegenbewijs | 3.7 | Wat kan mijn idee onderuithalen? | Rode vlaggen | 1 |
+| 8. Waardering | 3.8 | Welk rendement volgt uit drie scenario's? | Parameters, Model, Gevoeligheid | 2 |
+| 9. Modelcontrole | 3.9 | Waar zit ik fout? | Controles | ½ |
+| 10. Koopzone en besluit | 3.10 | Tegen welke prijs wil ik kopen? | Technisch en instap | ½ |
+
+Vind ik in een fase een duidelijke reden om te stoppen, dan ga ik meteen naar fase 10. Verandert een latere fase een eerder antwoord, dan pas ik dat aan en schrijf ik erbij waarom.
 
 ## Hoe ik de fasen doe
 
-1. **Documenten verzamelen.** Ik maak een bronnenlijst met publicatiedatum, verslagperiode, vindplaats en het onderwerp waarvoor ik de bron gebruik. Een samenvatting behandel ik niet alsof ik het document zelf heb gelezen.
-2. **Het bedrijfsmodel.** Ik werk het parametermodel uit vanuit het bedrijf en zoek per parameter de historie in de jaarverslagen. Ik let op de samenhang: meer klanten kan een lagere gemiddelde opbrengst betekenen, nieuwe vestigingen kunnen bestaande vestigingen raken. Dit vult het tabblad Parameters met de historische waarden en de eerste verwachting.
-3. **Sector, concurrentie en analisten.** Concurrenten, marktaandelen, toetreders, klantgedrag. Daarna de analisten: wie volgt het aandeel, welke achtergrond hebben ze, welke vragen stellen ze in de calls en welke niet. Dit vult het tabblad Analisten. Als hulpmiddel lees ik ook wat er al over het bedrijf is geschreven: wat gelooft de markt, welke aanname toetst niemand, en welke belangrijke vraag beantwoordt niemand? Daaruit maak ik hoogstens drie onderzoeksvragen, zodat mijn uren eerst daarheen gaan.
-4. **Het financiële model.** Ik voer tien jaar cijfers in op het tabblad Historie, vanuit de jaarverslagen en niet vanuit een dataleverancier. Op EV en kapitaalstructuur bepaal ik wat meetelt als cash en schuld, met de leaseverplichtingen apart. Uit de historie lees ik de kasstroomconversie af en zie ik wat die heeft bepaald. [Hoofdstuk 6](../02-Manifesto/06-DCF-Model.md) zegt welke regels ik uit de jaarrekening haal en waar IFRS en US GAAP verschillen.
-5. **Waardering en vergelijking.** Zie [stap 4](04-Waarderen.md).
-6. **Risico en rode vlaggen.** Ik loop de lijst op het tabblad Rode vlaggen af en noteer bij elk punt wat ik vond, ook als het niets is. De bear case uit stap 2 verbind ik hier aan de cijfers, de financiering en de concurrentiepositie. Eén ernstig financieringsprobleem weegt zwaarder dan drie kleine onzekerheden.
-7. **Management en taalgebruik.** Ik vergelijk beloofd en gerealiseerd over vijf jaar in een tabel, beoordeel de kapitaalallocatie, en lees vier opeenvolgende calls van dezelfde spreker op verschuivingen: van concreet naar algemeen, een onderwerp dat verdwijnt, een maatstaf die ontbreekt. Een observatie krijgt citaat, vindplaats en de vraag die hij bij mij oproept.
-8. **Voorwaarden voor mijn besluit.** Ik schrijf op bij welke combinatie van prijs, verwacht rendement en risico ik het aandeel aantrekkelijk vind, wat mijn verwachting zou veranderen, en welk kerncijfer ik ga volgen. Op het tabblad Technisch en instap plaats ik de koers in de weekgrafiek en noteer ik zones. Past de prijs niet, dan gaat het dossier naar de watchlist.
-9. **Rapportage.** Zie [stap 7](07-Rapporteren-Publiceren.md).
+### Fase 0. Startpunt en hefboom
 
-## Prompts
+Ik werk eerst de snelle analyse bij met nieuwe cijfers en nieuws. Daarna zoek ik de hefboom: de aanname die de waarde het meest beweegt. Ik verander één aanname tegelijk en kijk wat de modelwaarde doet.
 
-Uit [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md): 3.3 businessmodel en parameters bij fase 2, 3.4 markt en concurrenten, 3.5 analisten online onderzoek en 3.6 NLP-analyse van één analist bij fase 3, 3.7 bestuur en kapitaalallocatie bij fase 7, 4.1 tot en met 4.3 bij fase 5, en 7.1 rapport voorbereiden bij fase 9. Als hulpmiddel bij fase 3: 3.1 dekking en analistengat en 3.2 onderzoeksvragen. De zes cijfers die mijn waardering dragen controleer ik altijd zelf: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld.
+Bij een analyse ontdekte ik pas na dertien uur modelleren dat de waarde nauwelijks op de omzetgroei reageerde en sterk op de marges. Daarom doe ik dit nu als eerste, want de hefboom bepaalt waar mijn uren heen gaan.
+
+### Fase 1. Analisten, één voor één
+
+Ik maak een lijst van alle analisten en leer ze daarna één voor één kennen. Per analist lees ik alle vragen uit de laatste acht calls. Zo zie ik welk model de analist probeert in te vullen en waar die over twijfelt. Een goede vraag van een analist neem ik over in mijn eigen onderzoek.
+
+Ik gebruik alleen openbare, beroepsmatige informatie. Wat ik wel en niet verzamel staat bij [analistenonderzoek](../05-Resources/Analistenonderzoek.md).
+
+### Fase 2. Wat de markt gelooft
+
+Ik leg de verwachtingen van de markt naast mijn forecast. Daaruit kies ik maximaal drie onderzoeksvragen. Een goede vraag raakt een aanname uit de hefboom, is te beantwoorden uit openbare bronnen en kan mijn keuze veranderen.
+
+### Fase 3. Bedrijfsmodel
+
+Ik lees drie jaarverslagen van verschillende jaren naast elkaar, want dan zie ik wat het bedrijf anders is gaan vertellen. Daarna reken ik uit wat één nieuwe klant of vestiging kost en oplevert. Ook het rendement op het geïnvesteerde kapitaal hoort hierbij, want groei die meer kost dan ze oplevert maakt een aandeel niet meer waard.
+
+### Fase 4. Markt en concurrenten
+
+Ik lees de jaarverslagen en calls van de concurrenten en zet hun cijfers naast die van mijn bedrijf. Daarna zoek ik bij klanten en leveranciers of het verhaal klopt. Ik wil drie feiten die niet van het bedrijf zelf komen.
+
+### Fase 5. Toelichtingen bij de jaarrekening
+
+Ik lees alle toelichtingen, van de eerste tot de laatste, en geef elke toelichting een eigen regel. Ook als er niets opvalt schrijf ik dat op, want dan weet ik later dat ik gekeken heb. In de toelichtingen staan de schulden met hun looptijd, de rechtszaken, de verbonden partijen en de schattingen waar de winst op steunt. Daarna reken ik door of het bedrijf twee slechte jaren kan betalen.
+
+### Fase 6. Bestuur
+
+Ik zet alle guidance van vijf jaar naast wat het werd. Is een bestuur gemiddeld te optimistisch, dan gebruik ik de guidance niet zomaar in mijn forecast. Daarna kijk ik waar het geld heen ging en waaraan de bonus hangt. De taal van acht calls lees ik op volgorde. Een observatie krijgt een citaat, een vindplaats en de vraag die ze bij mij oproept.
+
+### Fase 7. Risico's en tegenbewijs
+
+Ik lees de risicohoofdstukken van het jaarverslag helemaal: item 1A, 1C, 3 en 7A van een 10-K, of item 3.D, 8.A, 11 en 16K van een 20-F. Ik vergelijk ze met een jaar en met vijf jaar eerder, want een nieuw risico zegt mij meer dan een standaardzin die er altijd al stond. Daarna schrijf ik het sterkste verhaal tegen mijn eigen idee. Eén ernstig financieringsprobleem weegt zwaarder dan drie kleine onzekerheden.
+
+### Fase 8. Waardering
+
+1. **Grenzen vóór parameters.** Ik zet eerst de eigen historie, de guidance en de cijfers van concurrenten op papier. Daarna kies ik parameters binnen die grenzen. Ik verander een parameter alleen met een reden, anders ben ik de uitkomst aan het sturen.
+2. **Drie scenario's.** Tegenvallend, midden en gunstig, met per jaar 1 tot en met 11 de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen. Hoge groei hoort bij hoge investeringen en dus bij een lagere conversie in de eerste jaren.
+3. **De discount rate.** Ik kies binnen 8 tot 12 procent en schrijf op welke risico's die keuze dragen.
+4. **De exit P/E.** Ik kijk naar de eigen historie, naar volwassen concurrenten en naar de groei in jaar 11. Voor een uitgegroeid bedrijf begin ik bij 12 tot 15 en voor een bedrijf dat nog groeit bij 15 tot 20. Daarboven moet ik het kunnen uitleggen.
+5. **De Gordon-controle.** Ligt mijn exit P/E ver boven de P/E uit de Gordon-formule, dan schrijf ik op welke groei na jaar 11 dat verschil verklaart. Kan ik dat niet, dan is mijn multiple te hoog.
+6. **De uitkomst lezen.** Per scenario kijk ik naar het rendement per jaar en naar het deel van de waarde dat uit de eindwaarde komt. Het tegenvallende scenario zegt mij het meest.
+7. **De gevoeligheid.** Slaat de uitkomst om bij twee punten in de multiple, dan is dat de aanname waar mijn onderzoek nog heen moet.
+8. **Omgekeerd rekenen.** Met Doelzoeken zoek ik welke omzetgroei bij de huidige koers past als de rest gelijk blijft.
+
+### Fase 9. Modelcontrole
+
+Ik laat mijn werkboek nakijken in een nieuw gesprek, door een model dat mijn redenering niet kent. Het tabblad Controles moet overal In orde tonen. De zes cijfers die mijn waardering dragen controleer ik altijd zelf: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld.
+
+### Fase 10. Koopzone en besluit
+
+Ik zoek de koers waarbij het middenscenario mijn rendementseis haalt en de koers waarbij het tegenvallende scenario dat doet. Daartussen ligt mijn koopzone. Aan de onderkant ben ik ook bij tegenvallen tevreden. Een vaste korting van 30 procent gebruik ik niet, want de zone volgt uit de scenario's.
+
+Ik schrijf ook op wat er waar moet zijn om te kopen, welk cijfer ik volg en wat mijn verwachting zou veranderen. Past de prijs niet, dan gaat het dossier naar de watchlist.
 
 ## Checks
 
-Alle zestien opnieuw, maar nu met bewijs. Check 10 gaat van de verkorte naar de volledige versie. De rode-vlaggenlijst op het tabblad is de uitwerking van check 6, 7 en 8 en van vraag 15.
+Alle [zestien checks](Bijlagen/02-NoGo-Checks.md) opnieuw in fase 10, nu met bewijs. Check 5 en 10 doe ik volledig in fase 8. De controlelijst op het tabblad Rode vlaggen werkt check 6, 7 en 8 en vraag 15 uit.
 
 ## Wat ik vastleg
 
-Het werkboek, de bronnenlijst en mijn notities in de werkmap. In het [universumbestand](05-Universum-Bijhouden.md) na elke fase de stand: fase in onderzoek, belangrijkste open vraag, volgende actie. Na fase 8 de koopzone, het verwachte rendement en het controlesignaal.
+- Alle antwoorden in één document, `JJJJ-MM-DD-uitgebreide-analyse.md` of een Word-document, met een hoofdstuk per fase.
+- De cijfers, de scenario's en de koopzone met rekendatum in het werkboek, met de reden voor mijn discount rate en exit P/E.
+- Een bronnenlijst met publicatiedatum, verslagperiode en vindplaats. Een samenvatting telt niet als het document zelf.
+- In het [universumbestand](05-Universum-Bijhouden.md) na elke fase de belangrijkste open vraag en de volgende actie. Na fase 10 ook de koopzone, het verwachte rendement en het cijfer dat ik volg.
 
 ## Wanneer de stap af is
 
-De tabel in de [Definition of Done](Bijlagen/03-Definition-of-Done.md) voor de uitgebreide analyse: bronnen bekend, parameters beschreven, markt onderzocht, model controleerbaar, waardering uitgelegd, risico's beschreven, bestuur bekeken, afweging vergeleken, en ik kan uitleggen waarom ik tot deze afweging kom en wat haar kan veranderen. Een dossier kan klaar zijn voor mijn huidige afweging en later opnieuw onderzoek nodig hebben.
+Ik loop de tabel voor de uitgebreide analyse in de [Definition of Done](Bijlagen/03-Definition-of-Done.md) langs. Mijn onderzoeksvragen hebben een antwoord, de scenario's rekenen zonder fouten en ik kan in twee zinnen zeggen welke aanname het model draagt.
 
 ## Hoe lang het duurt
 
-Ongeveer twintig uur, soms aanzienlijk meer. Ik verdeel het over sessies met elk een eigen incheck. Heb ik na vijftig uur nog een vraag die de afweging bepaalt, dan mag ik doorgaan; heb ik na vijftig uur alleen nog vragen die de afweging niet veranderen, dan is het dossier af.
+Ongeveer twintig uur, soms aanzienlijk meer. Ik verdeel het over sessies met elk een eigen incheck. Heb ik na vijftig uur nog een vraag die mijn keuze kan veranderen, dan ga ik door. Heb ik alleen nog andere vragen, dan is het dossier af. Blijf ik aan de discount rate schaven, dan probeer ik de uitkomst te sturen en stop ik.
 
 De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en vormt geen persoonlijk beleggingsadvies. Beleggen brengt risico's met zich mee. De waarde van beleggingen kan fluctueren en je kunt je inleg verliezen. Resultaten uit het verleden bieden geen garantie voor de toekomst. Raadpleeg een erkende financieel adviseur voor advies op maat. Belegger Kees is geen geregistreerde beleggingsonderneming bij de AFM.
 
 ## Verder lezen
 
-[Analyseproces](README.md) · [Stap 4: Waarderen](04-Waarderen.md) · [Hoofdstuk 5: Uitgebreide aandelenanalyse](../02-Manifesto/05-Uitgebreide-Analyse.md) · [Analistenonderzoek](../05-Resources/Analistenonderzoek.md)
+[Analyseproces](README.md) · [Stap 5: Universum bijhouden](05-Universum-Bijhouden.md) · [Hoofdstuk 5: Uitgebreide aandelenanalyse](../02-Manifesto/05-Uitgebreide-Analyse.md) · [Hoofdstuk 6: DCF, exit multiple en intern rendement](../02-Manifesto/06-DCF-Model.md) · [Analistenonderzoek](../05-Resources/Analistenonderzoek.md) · [Templates](../05-Resources/Templates/README.md)
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
