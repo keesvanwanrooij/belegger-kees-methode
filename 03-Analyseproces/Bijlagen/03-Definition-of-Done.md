@@ -23,6 +23,7 @@ Ik kan mijn redenering navolgbaar uitleggen:
 | Onderdeel | Bruikbare uitkomst |
 | --- | --- |
 | Bronnen | De belangrijke documenten en hun verslagperioden zijn bekend |
+| Cijfers | De jaarcijfers van tien jaar en de kwartalen van vijf jaar zijn ingevuld voor zover ze er zijn en de omslagen zijn verklaard |
 | Analisten | Ik ken de analisten die het aandeel volgen en weet welke vragen ze stellen |
 | Onderzoeksvragen | Mijn maximaal drie vragen hebben een antwoord met bewijs |
 | Bedrijfsmodel | De omzet- en kostenparameters en hun samenhang zijn beschreven, met wat groei kost |

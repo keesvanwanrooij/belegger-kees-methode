@@ -12,9 +12,9 @@ Sommige bedrijven vragen meer tijd. Als ik na vijftig uur onderzoek nog een rele
 
 Ik leg geen vast aantal analyses of uren per jaar op. Ik kijk naar de kansen, de openstaande vragen en de tijd die ik beschikbaar heb. Ik wil mijn tijd goed besteden en de methode verder ontwikkelen door haar te gebruiken.
 
-## 5.2 De elf fasen
+## 5.2 De twaalf fasen
 
-De elf fasen geven mij een overzicht van het werk. Ik kan ertussen teruggaan wanneer nieuwe informatie mijn eerdere beeld verandert. De waardering hoort er sinds december 2026 gewoon bij, want ik wil bij elke bevinding weten wat ze met de waarde doet. Hier leg ik uit waarom elke fase er is. Hoe ik haar uitvoer staat in [stap 3](../03-Analyseproces/03-Uitgebreid-Analyseren.md).
+De twaalf fasen geven mij een overzicht van het werk. Ik kan ertussen teruggaan wanneer nieuwe informatie mijn eerdere beeld verandert. De waardering hoort er sinds december 2026 gewoon bij, want ik wil bij elke bevinding weten wat ze met de waarde doet. Hier leg ik uit waarom elke fase er is. Hoe ik haar uitvoer staat in [stap 3](../03-Analyseproces/03-Uitgebreid-Analyseren.md).
 
 ### Fase 0: startpunt en hefboom
 
@@ -22,41 +22,47 @@ De snelle analyse gaf mij een forecast. Ik begin met de vraag welke aannames daa
 
 Een verkeerde aanname over een kleine kostenpost merk ik nauwelijks. Een verkeerde aanname over de marge in jaar 11 kan mijn hele oordeel omdraaien. Daar gaat mijn tijd dus heen.
 
-### Fase 1: de analisten
+### Fase 1: tien jaar en twintig kwartalen
+
+In tien jaar aan jaarcijfers zie ik hoe een bedrijf zich over een langere tijd ontwikkelt. In de kwartalen zie ik wanneer iets veranderde. Daarom vul ik ook de laatste vijf jaar per kwartaal in, als het bedrijf die cijfers geeft.
+
+Zo zie ik het seizoen, de kwartalen waarin de groei omsloeg en de maatstaf die als eerste bewoog. Die maatstaf wil ik later volgen, want hij waarschuwt mij eerder dan de winst. Een los kwartaal zegt weinig, dus ik vergelijk altijd met hetzelfde kwartaal een jaar eerder.
+
+### Fase 2: de analisten
 
 Ik onderzoek de analisten die het aandeel volgen één voor één. Hun opleiding, werkervaring en dekkingslijst kunnen helpen hun perspectief te begrijpen. Het meeste leer ik van hun vragen, want daarin zie je welk deel van hun model nog niet is ingevuld.
 
 Een ontbrekende vraag in een call bewijst niet dat niemand dat onderwerp heeft onderzocht. Ik noteer wat in de beschikbare bronnen zichtbaar is. Hoe ik hiermee omga staat bij [analistenonderzoek](../05-Resources/Analistenonderzoek.md).
 
-### Fase 2: wat de markt gelooft
+### Fase 3: wat de markt gelooft
 
 Een aandeel is alleen interessant als ik iets anders verwacht dan de markt en daar een goede reden voor heb. Daarom leg ik de verwachtingen van analisten naast mijn eigen forecast.
 
 Uit de verschillen kies ik maximaal drie onderzoeksvragen. Zonder vraag ga ik verzamelen, en dan heb ik na twintig uur veel informatie en nog geen antwoord.
 
-### Fase 3: het bedrijfsmodel
+### Fase 4: het bedrijfsmodel
 
 Hoe hangen volumes, prijzen, klanten of locaties samen? Wat verklaart de historische groei en welke ontwikkeling verwacht ik per variabele? Meer klanten kunnen een lagere gemiddelde opbrengst betekenen. Nieuwe locaties kunnen klanten weghalen bij bestaande locaties.
 
 Ik wil ook weten wat groei kost. Een bedrijf dat voor elke nieuwe klant meer betaalt dan die klant ooit opbrengt, wordt groter en toch minder waard.
 
-### Fase 4: markt en concurrenten
+### Fase 5: markt en concurrenten
 
 Een bedrijf vertelt zijn eigen verhaal. Daarom lees ik ook wat concurrenten schrijven en wat klanten ervaren. Het gaat mij om de vraag hoeveel ruimte het bedrijf heeft om zijn plannen uit te voeren.
 
-### Fase 5: de toelichtingen bij de jaarrekening
+### Fase 6: de toelichtingen bij de jaarrekening
 
 De winst op de voorkant van een verslag steunt op keuzes en schattingen. Die staan in de toelichtingen. Ik lees ze allemaal, want ik weet vooraf niet in welke toelichting het probleem zit.
 
 Hier zie ik wanneer schulden aflopen, welke rechtszaken er zijn en met wie het bestuur zakendoet. Een jonger bedrijf heeft een kortere historie. Ook een overname of gewijzigde boekhouding kan de vergelijkbaarheid beperken.
 
-### Fase 6: het bestuur
+### Fase 7: het bestuur
 
 Ik vergelijk beloofde en gerealiseerde resultaten. Daarna kijk ik hoe het bestuur daarover communiceert. Een reeks van acht calls laat meer zien dan één, want dan kan ik een spreker vergelijken met zijn eigen eerdere uitspraken.
 
 Opnames, transcriptkwaliteit en vertalingen kunnen invloed hebben op wat ik zie. Ik zoek daarom altijd of de cijfers mijn vermoeden ondersteunen.
 
-### Fase 7: risico's en tegenbewijs
+### Fase 8: risico's en tegenbewijs
 
 Ik onderzoek waar het verhaal kan tegenvallen. Het bedrijf moet zijn risico's zelf melden, dus daar begin ik. Een risico dat dit jaar voor het eerst in het verslag staat, verdient mijn aandacht.
 
@@ -70,17 +76,17 @@ Ik onderzoek waar het verhaal kan tegenvallen. Het bedrijf moet zijn risico's ze
 
 Ik tel niet automatisch tot drie om daarna af te wijzen. Eén ernstig financieringsprobleem kan meer betekenen dan drie kleinere onzekerheden. Daarna schrijf ik het sterkste verhaal tegen mijn eigen idee, want na twintig uur werk is het verleidelijk om alleen nog bevestiging te zoeken.
 
-### Fase 8: waardering
+### Fase 9: waardering
 
 Ik reken door wat mijn verwachtingen betekenen voor waarde en intern rendement. Mijn basisprognose loopt over jaren 1 tot en met 11, met mijn investering in jaar 0. Ik vergelijk een tegenvallend, midden- en gunstig scenario.
 
 De waardering komt pas nu, want de risico's en het oordeel over het bestuur horen in de scenario's te zitten. Hoe de berekening werkt staat met een volledig voorbeeld in [het DCF-model](06-DCF-Model.md).
 
-### Fase 9: modelcontrole
+### Fase 10: modelcontrole
 
 Wie zijn eigen werk naleest, leest al snel wat hij bedoelde. Daarom laat ik het model nakijken door een tweede lezer die mijn redenering niet kent. AI kan daarbij helpen met narekenen. Ik wil de berekeningen zelf kunnen volgen en kunnen uitleggen waarom een aanname verandert.
 
-### Fase 10: koopzone en besluit
+### Fase 11: koopzone en besluit
 
 Ik schrijf op bij welke combinatie van prijs, verwacht rendement en risico ik het aandeel aantrekkelijk vind voor mijn eigen afweging. Daarbij hoort wat mijn verwachting zou veranderen en welk cijfer ik volg.
 

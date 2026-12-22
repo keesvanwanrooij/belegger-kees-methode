@@ -62,7 +62,7 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
 
 ## Prompts
 
-De prompts staan in [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) en ik gebruik ze op volgorde in één gesprek, met de projectinstructie erboven. Het nummer van de prompt is het nummer van de fase: fase 0 is prompt 2.0, fase 1 is 2.1 en zo verder tot fase 7 met 2.7. De pre-mortem is 2.8 en de checks en de keuze zijn 2.9. Bij een duidelijke belemmering ga ik meteen naar 2.9. Prompt 2.10 gebruik ik als ik meerdere kandidaten vergelijk. Na mijn keuze maakt prompt 2.11 het beleggingsrapport in Word en pdf, en met een agent gebeurt dat vanzelf. Volgen veel analisten het bedrijf, dan helpt [prompt 3.2, wat de markt gelooft,](../05-Resources/AI-Prompts/prompts-library.md#32-wat-de-markt-gelooft-en-mijn-onderzoeksvragen) al bij fase 5. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
+De prompts staan in [de promptbibliotheek](../05-Resources/AI-Prompts/prompts-library.md) en ik gebruik ze op volgorde in één gesprek, met de projectinstructie erboven. Het nummer van de prompt is het nummer van de fase: fase 0 is prompt 2.0, fase 1 is 2.1 en zo verder tot fase 7 met 2.7. De pre-mortem is 2.8 en de checks en de keuze zijn 2.9. Bij een duidelijke belemmering ga ik meteen naar 2.9. Prompt 2.10 gebruik ik als ik meerdere kandidaten vergelijk. Na mijn keuze maakt prompt 2.11 het beleggingsrapport in Word en pdf, en met een agent gebeurt dat vanzelf. Volgen veel analisten het bedrijf, dan helpt [prompt 3.3, wat de markt gelooft,](../05-Resources/AI-Prompts/prompts-library.md#33-wat-de-markt-gelooft-en-mijn-onderzoeksvragen) al bij fase 5. Elk cijfer dat mijn keuze draagt controleer ik zelf bij de bron.
 
 ## Checks
 
