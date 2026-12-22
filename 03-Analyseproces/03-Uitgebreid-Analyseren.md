@@ -83,10 +83,10 @@ Ik lees de risicohoofdstukken van het jaarverslag helemaal: item 1A, 1C, 3 en 7A
 ### Fase 9. Waardering
 
 1. **Grenzen vóór parameters.** Ik zet eerst de eigen historie, de guidance en de cijfers van concurrenten op papier. Daarna kies ik parameters binnen die grenzen. Ik verander een parameter alleen met een reden, anders ben ik de uitkomst aan het sturen.
-2. **Drie scenario's.** Tegenvallend, midden en gunstig, met per jaar 1 tot en met 11 de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen. Het midden is mijn forecast uit financials, dus die hoef ik maar één keer in te vullen. Hoge groei hoort bij hoge investeringen en dus bij een lagere conversie in de eerste jaren.
+2. **Drie scenario's.** Tegenvallend, midden en gunstig, met per jaar 1 tot en met 10 de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen. Het midden is mijn forecast uit financials, dus die hoef ik maar één keer in te vullen. Hoge groei hoort bij hoge investeringen en dus bij een lagere conversie in de eerste jaren.
 3. **De discount rate.** Ik kies één discount rate voor alle drie de scenario's, binnen 8 tot 12 procent, en schrijf op welke risico's die keuze dragen.
-4. **De exit P/E.** Ik kijk naar de eigen historie, naar volwassen concurrenten en naar de groei in jaar 11. Voor een uitgegroeid bedrijf begin ik bij 12 tot 15 en voor een bedrijf dat nog groeit bij 15 tot 20. Daarboven moet ik het kunnen uitleggen.
-5. **De Gordon-controle.** Ligt mijn exit P/E ver boven de P/E uit de Gordon-formule, dan schrijf ik op welke groei na jaar 11 dat verschil verklaart. Kan ik dat niet, dan is mijn multiple te hoog.
+4. **De exit P/E.** Ik kijk naar de eigen historie, naar volwassen concurrenten en naar de groei in jaar 10. Voor een uitgegroeid bedrijf begin ik bij 12 tot 15 en voor een bedrijf dat nog groeit bij 15 tot 20. Daarboven moet ik het kunnen uitleggen.
+5. **De Gordon-controle.** Ligt mijn exit P/E ver boven de P/E uit de Gordon-formule, dan schrijf ik op welke groei na jaar 10 dat verschil verklaart. Kan ik dat niet, dan is mijn multiple te hoog.
 6. **De uitkomst lezen.** Per scenario kijk ik naar het rendement per jaar en naar het deel van de waarde dat uit de eindwaarde komt. Het tegenvallende scenario zegt mij het meest.
 7. **De gevoeligheid.** Slaat de uitkomst om bij twee punten in de multiple, dan is dat de aanname waar mijn onderzoek nog heen moet.
 8. **Omgekeerd rekenen.** Met Doelzoeken zoek ik welke omzetgroei bij de huidige koers past als de rest gelijk blijft.

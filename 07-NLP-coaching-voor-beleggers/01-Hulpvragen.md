@@ -364,7 +364,7 @@ Begin bij het verdienmodel: kun je in twee minuten uitleggen wie betaalt, waarvo
 
 ### 7.3 Hoe bepaal ik wat een aandeel waard is?
 
-Een waardering zet de verwachte toekomstige winst of kasstroom om in een waarde vandaag, met een rendement dat je zelf eist. De uitkomst hangt sterk af van je aannames. Hoe ik dat doe met een model over elf jaar, staat in [het DCF-model](../02-Manifesto/06-DCF-Model.md).
+Een waardering zet de verwachte toekomstige winst of kasstroom om in een waarde vandaag, met een rendement dat je zelf eist. De uitkomst hangt sterk af van je aannames. Hoe ik dat doe met een model over tien jaar, staat in [het DCF-model](../02-Manifesto/06-DCF-Model.md).
 
 ### 7.4 Hoe beoordeel ik het management van een bedrijf?
 

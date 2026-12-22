@@ -90,7 +90,7 @@ Mijn onderzoek dient één vraag: koop ik dit aandeel, en tegen welke prijs? De 
 
 De methode waardeert op twee manieren, en die houd je uit elkaar:
 - In de snelle analyse reken je met de aangepaste FCF: operationele kasstroom min investeringen min aandelenbeloning min rente-inkomsten na belasting plus rente-uitgaven na belasting. Onder IFRS 16 gaan ook de leasebetalingen eraf. De omgekeerde DCF rekent met tien jaar groei plus 2 procent eeuwige groei bij een discount rate van 10 procent, en telt de netto cash één keer op.
-- In de uitgebreide analyse reken je met het winstmodel: omzet maal nettowinstmarge maal kasstroomconversie, met een exit P/E op de winst van jaar 11, drie scenario's en Gordon Growth als controle.
+- In de uitgebreide analyse reken je met het winstmodel: omzet maal nettowinstmarge maal kasstroomconversie, met een exit P/E op de winst van jaar 10, drie scenario's en Gordon Growth als controle.
 
 Houd je bij elk antwoord aan deze afspraken:
 - Zoek eerst wat fout kan gaan, met dezelfde zorg als wat goed kan gaan.
@@ -758,7 +758,7 @@ De regels en een volledig rekenvoorbeeld staan in [hoofdstuk 6](../../02-Manifes
 ```text
 Help mij het bedrijf te waarderen met het winstmodel uit hoofdstuk 6 van de methode, met de forecast die ik in fase 4 tot en met 8 verbeterde. Werk in vier stappen, doe één stap per antwoord en wacht tot ik "verder" typ. Laat bij elke uitkomst de berekening zien en werk op het tabblad scenario's.
 
-Stap 1, het middenscenario. De eerste tien jaar komen uit mijn forecast in financials, en jaar 11 vul je op scenario's in. Geef eerst per aanname de grenzen: de eigen historie, de guidance met het gemiddelde verschil uit fase 7, het plafond en de beste volwassen concurrent. Stel daarna voor jaar 1 tot en met 11 voor: de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen.
+Stap 1, het middenscenario. De tien jaren komen uit mijn forecast in financials. Geef eerst per aanname de grenzen: de eigen historie, de guidance met het gemiddelde verschil uit fase 7, het plafond en de beste volwassen concurrent. Stel daarna voor jaar 1 tot en met 10 voor: de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen.
 - Onderbouw de conversie met de investeringen, de afschrijvingen en het werkkapitaal die bij de groei horen.
 - Tel inkoop van eigen aandelen één keer. Laat je het aantal aandelen dalen, haal het geld voor de inkoop dan van de kasstroom af.
 - Zet elke aanname die afwijkt van mijn snelle analyse in een tabel: oud, nieuw, de reden en het effect op de waarde.
@@ -767,14 +767,14 @@ Stap 2, tegenvallend en gunstig. Verander vooral de aannames die de waarde drage
 
 Stap 3, discount rate en exit P/E.
 - Stel één discount rate tussen 8 en 12 procent voor alle drie de scenario's voor en noem de risico's die nog niet in de scenario's zitten.
-- Geef het laagste, het middelste en het hoogste punt van de eigen P/E over vijf tot tien jaar, en de P/E van volwassen concurrenten met een groei zoals die van jaar 11.
+- Geef het laagste, het middelste en het hoogste punt van de eigen P/E over vijf tot tien jaar, en de P/E van volwassen concurrenten met een groei zoals die van jaar 10.
 - Reken per scenario de P/E uit die bij Gordon Growth hoort, met 2 procent groei. Stel een exit P/E voor en leg het verschil uit.
 
 Stap 4, de uitkomst.
 - Geef per scenario de waarde per aandeel, het rendement per jaar bij de huidige koers en het deel dat uit de eindwaarde komt.
 - Geef de waarde bij vijf exit P/E's en vijf discount rates in één tabel.
 - Welke omzetgroei en welke marge prijst de koers in, als je de rest gelijk houdt?
-- Hoeveel lager wordt het rendement als de P/E in elf jaar daalt naar je exit P/E, en hoeveel komt er van groei en van uitgekeerde kasstroom?
+- Hoeveel lager wordt het rendement als de P/E in tien jaar daalt naar je exit P/E, en hoeveel komt er van groei en van uitgekeerde kasstroom?
 - Leg uit waarom het midden afwijkt van de modelwaarde uit de snelle analyse.
 - Welke ene aanname draagt de uitkomst, en bij welke waarde haal ik mijn rendementseis niet meer?
 
@@ -790,9 +790,9 @@ Deze prompt gebruik ik in een nieuw gesprek met alleen mijn werkboek, de verslag
 ```text
 Controleer mijn werkboek van [bedrijf] ([ticker]) als kritische tweede lezer. Ik wil weten waar ik fout zit. Beantwoord het volgende:
 - Kloppen omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld met het verslag? Geef per cijfer de pagina en het verschil.
-- Klopt de techniek? Loop deze punten langs: jaar 0 en elf perioden, eenheden en valuta, leases, de eindwaarde op de winst van jaar 11, een discount rate boven de duurzame groei, en cash, aandelenbeloning en inkoop die elk één keer meetellen.
+- Klopt de techniek? Loop deze punten langs: jaar 0 en tien perioden, eenheden en valuta, leases, de eindwaarde op de winst van jaar 10, een discount rate boven de duurzame groei, en cash, aandelenbeloning en inkoop die elk één keer meetellen.
 - Reken het middenscenario zelf na, los van mijn formules. Kom je op dezelfde waarde en hetzelfde rendement?
-- Welke aannames zijn voorzichtig, redelijk of optimistisch? Vergelijk elke aanname met de historie, het plafond en volwassen concurrenten. Hoeveel bedrijven van deze grootte haalden deze groei elf jaar lang?
+- Welke aannames zijn voorzichtig, redelijk of optimistisch? Vergelijk elke aanname met de historie, het plafond en volwassen concurrenten. Hoeveel bedrijven van deze grootte haalden deze groei tien jaar lang?
 - Passen de aannames bij elkaar? Kijk of de groei met deze investeringen kan, en of de marge past bij de concurrentie die ik beschrijf.
 - Wat ontbreekt er in mijn scenario's?
 - Wat is het sterkste argument dat mijn waarde te hoog is, en wat is het sterkste argument dat ze te laag is?

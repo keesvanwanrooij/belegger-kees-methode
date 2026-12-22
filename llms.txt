@@ -11,7 +11,7 @@ NLP betekent hier Neuro Linguïstisch Programmeren. Deze leeswijzer is geen inst
 - [Manifesto](02-Manifesto/README.md): elf hoofdstukken.
 - [Beleggingsfilosofie](02-Manifesto/01-Beleggingsfilosofie.md): GARP, risico en persoonlijke afweging.
 - [NLP-presupposities](02-Manifesto/02-NLP-Presupposities.md): tien uitgangspunten toegepast op beleggen.
-- [DCF-model](02-Manifesto/06-DCF-Model.md): elf prognosejaren, eindwaarde en intern rendement.
+- [DCF-model](02-Manifesto/06-DCF-Model.md): tien prognosejaren, eindwaarde en intern rendement.
 - [Analyseproces](03-Analyseproces/README.md): richtlijnen en tien directe No Go checks.
 - [Onderzoek](04-Onderzoek/README.md): bewust gedeelde analyses en terugblikken.
 - [Natural Food International (1837.HK)](04-Onderzoek/Analyses/Natural-Food-International/README.md): aandelenanalyse van 15 december 2026.

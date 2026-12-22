@@ -47,7 +47,7 @@ Het tabblad scenario's volgt de indeling uit [hoofdstuk 6.7](../../02-Manifesto/
 
 Onder de scenario's staan de waarde per aandeel, het rendement per jaar bij de huidige koers, de Gordon-controle, een tabel met vijf exit P/E's en vijf discount rates, en de omzetgroei die de koers inprijst. Helemaal onderaan staan elf controles, zoals of ik inkoop van eigen aandelen niet dubbel tel.
 
-Ik heb het tabblad gecontroleerd met het voorbeeld uit [hoofdstuk 6.10](../../02-Manifesto/06-DCF-Model.md#610-een-volledig-voorbeeld). Vul je die cijfers in, dan hoort er 10,37, 24,73 en 39,28 per aandeel uit te komen.
+Ik heb het tabblad gecontroleerd met het voorbeeld uit [hoofdstuk 6.10](../../02-Manifesto/06-DCF-Model.md#610-een-volledig-voorbeeld). Vul je die cijfers in, dan hoort er 10,55, 24,37 en 38,05 per aandeel uit te komen.
 
 De koopzone op het tabblad besluit volgt uit de scenario's. De onderkant is de koers waarbij het tegenvallende scenario mijn rendementseis haalt en de bovenkant is de koers waarbij het midden dat doet. Daaronder is ruimte voor mijn eigen afweging.
 

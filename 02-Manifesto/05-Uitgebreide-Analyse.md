@@ -8,7 +8,7 @@ Naarmate het onderzoek vordert, kan ik de plek van een aandeel in mijn prijs-kwa
 
 Na de snelle analyse beoordeel ik of ongeveer twintig uur verder onderzoek goed besteed kan zijn. Dat is een eerste inschatting van de volgende onderzoeksinspanning, geen vaste omvang voor het hele dossier.
 
-Sommige bedrijven vragen meer tijd. Als ik na vijftig uur onderzoek nog een relevante vraag heb, kan het zinvol zijn om verder te modelleren. Bijvoorbeeld wanneer het bedrijf aan het einde van jaar 11 nog niet in een voldoende stabiele fase zit en de eindwaarde te veel invloed heeft.
+Sommige bedrijven vragen meer tijd. Als ik na vijftig uur onderzoek nog een relevante vraag heb, kan het zinvol zijn om verder te modelleren. Bijvoorbeeld wanneer het bedrijf aan het einde van jaar 10 nog niet in een voldoende stabiele fase zit en de eindwaarde te veel invloed heeft.
 
 Ik leg geen vast aantal analyses of uren per jaar op. Ik kijk naar de kansen, de openstaande vragen en de tijd die ik beschikbaar heb. Ik wil mijn tijd goed besteden en de methode verder ontwikkelen door haar te gebruiken.
 
@@ -20,7 +20,7 @@ De twaalf fasen geven mij een overzicht van het werk. Ik kan ertussen teruggaan 
 
 De snelle analyse gaf mij een forecast. Ik begin met de vraag welke aannames daarin de waarde het meest bewegen. Dat noem ik de hefboom.
 
-Een verkeerde aanname over een kleine kostenpost merk ik nauwelijks. Een verkeerde aanname over de marge in jaar 11 kan mijn hele oordeel omdraaien. Daar gaat mijn tijd dus heen.
+Een verkeerde aanname over een kleine kostenpost merk ik nauwelijks. Een verkeerde aanname over de marge in jaar 10 kan mijn hele oordeel omdraaien. Daar gaat mijn tijd dus heen.
 
 ### Fase 1: tien jaar en twintig kwartalen
 
@@ -78,7 +78,7 @@ Ik tel niet automatisch tot drie om daarna af te wijzen. Eén ernstig financieri
 
 ### Fase 9: waardering
 
-Ik reken door wat mijn verwachtingen betekenen voor waarde en intern rendement. Mijn basisprognose loopt over jaren 1 tot en met 11, met mijn investering in jaar 0. Ik vergelijk een tegenvallend, midden- en gunstig scenario.
+Ik reken door wat mijn verwachtingen betekenen voor waarde en intern rendement. Mijn basisprognose loopt over jaren 1 tot en met 10, met mijn investering in jaar 0. Ik vergelijk een tegenvallend, midden- en gunstig scenario.
 
 De waardering komt pas nu, want de risico's en het oordeel over het bestuur horen in de scenario's te zitten. Hoe de berekening werkt staat met een volledig voorbeeld in [het DCF-model](06-DCF-Model.md).
 
@@ -124,11 +124,11 @@ Ik werk met wat zij openbaar hebben gezegd of geschreven. Ik kan hun innerlijke 
 
 ## 5.4 Wat verdere verdieping kan toevoegen
 
-Na veel onderzoek kan een model verfijnder worden. Ik kan landen of vestigingen afzonderlijk modelleren, meer calls vergelijken, schuldscenario's uitwerken of jaren 12 tot en met 15 toevoegen.
+Na veel onderzoek kan een model verfijnder worden. Ik kan landen of vestigingen afzonderlijk modelleren, meer calls vergelijken, schuldscenario's uitwerken of jaren 11 tot en met 15 toevoegen.
 
 Ik doe dat wanneer het mijn afweging kan verbeteren. Meer detail kan ook nieuwe aannames toevoegen. Daarom wil ik kunnen uitleggen welk probleem de extra uitwerking oplost.
 
-Dat geldt vooral voor de eindwaarde. Als het aandeel van de contante eindwaarde te groot is voor mijn vertrouwen in die aanname, onderzoek ik wat er na jaar 11 nog moet veranderen. Meer jaren modelleren helpt alleen als ik die ontwikkeling zinvol kan onderbouwen.
+Dat geldt vooral voor de eindwaarde. Als het aandeel van de contante eindwaarde te groot is voor mijn vertrouwen in die aanname, onderzoek ik wat er na jaar 10 nog moet veranderen. Meer jaren modelleren helpt alleen als ik die ontwikkeling zinvol kan onderbouwen.
 
 ## 5.5 Wanneer het dossier bruikbaar is
 

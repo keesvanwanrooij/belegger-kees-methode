@@ -19,8 +19,8 @@ abstract: >-
   De methode beschrijft screening, snelle en uitgebreide analyse,
   instappen, onderhoud en terugkijken. Tien directe No Go checks en zes
   aanvullende onderzoeksvragen zijn richtlijnen zonder verplichte
-  puntentelling. Het DCF-model gebruikt jaar 0 en elf prognosejaren met
-  een exit P/E op de winst van jaar 11 en Gordon Growth als controle. De
+  puntentelling. Het DCF-model gebruikt jaar 0 en tien prognosejaren met
+  een exit P/E op de winst van jaar 10 en Gordon Growth als controle. De
   werkset bestaat uit vier Excel-werkboeken en drie Word-sjablonen die als
   werkversie in de repository staan. De documentatie, templates en prompts
   zijn werkversies, geen persoonlijk beleggingsadvies of rendementsbelofte.

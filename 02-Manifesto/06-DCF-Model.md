@@ -4,7 +4,7 @@ Waardering is voor mij een manier om mijn verwachtingen zichtbaar te maken. Ik w
 
 Dit is het langste hoofdstuk van het manifesto, en dat is bewust. Hier staat welke cijfers ik uit een jaarverslag haal en waar ze staan, wat het verschil is tussen de kasstroom voor het hele bedrijf en de kasstroom voor de aandeelhouder, waar IFRS en US GAAP mijn getallen anders maken, welke parameters ik schat, hoe ik de eindwaarde kies en hoe het model in Excel staat. De afleidingen achter de formules staan in [de bijlage](#bijlage-de-formules-die-eronder-liggen), zodat je de uitleg kunt volgen zonder ze eerst door te werken.
 
-Ik gebruik twee rekenmethoden, elk voor een eigen vraag. De uitgebreide analyse gebruikt het winstmodel uit 6.1 tot en met 6.8, want daar neem ik mijn besluit. Een [volledig voorbeeld met alle elf jaren](#610-een-volledig-voorbeeld) staat aan het eind. De snelle analyse gebruikt [een korte omgekeerde DCF](#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom), want daar wil ik snel weten of ik moet stoppen.
+Ik gebruik twee rekenmethoden, elk voor een eigen vraag. De uitgebreide analyse gebruikt het winstmodel uit 6.1 tot en met 6.8, want daar neem ik mijn besluit. Een [volledig voorbeeld met alle tien jaren](#610-een-volledig-voorbeeld) staat aan het eind. De snelle analyse gebruikt [een korte omgekeerde DCF](#69-de-korte-route-omgekeerde-dcf-op-de-aangepaste-vrije-kasstroom), want daar wil ik snel weten of ik moet stoppen.
 
 ## 6.1 Wat ik uit een waardering wil halen
 
@@ -16,7 +16,7 @@ Waarde vandaag = bedrag in jaar t / (1 + r)^t
 
 Dat doe ik voor elk jaar en daarna tel ik alles op. Een aandeel is zo de som van alle kasstromen die ik verwacht, elk teruggerekend naar vandaag. Dat is wat DCF betekent: discounted cash flow.
 
-Mijn model loopt over jaren 1 tot en met 11, met mijn investering in jaar 0. Aan het einde van jaar 11 schat ik wat het aandeel dan waard is met een exit multiple: een koers-winstverhouding waartegen de markt het bedrijf dan naar mijn verwachting waardeert. Gordon Growth, een formule voor de waarde van kasstromen die daarna blijven groeien, gebruik ik alleen als controle.
+Mijn model loopt over jaren 1 tot en met 10, met mijn investering in jaar 0. Aan het einde van jaar 10 schat ik wat het aandeel dan waard is met een exit multiple: een koers-winstverhouding waartegen de markt het bedrijf dan naar mijn verwachting waardeert. Gordon Growth, een formule voor de waarde van kasstromen die daarna blijven groeien, gebruik ik alleen als controle.
 
 De uitkomst die ik gebruik is het interne rendement, afgekort IRR. Dat is het percentage waarbij de contante waarde van alle kasstromen, inclusief mijn aankoop, op nul uitkomt. Het volgt dus uit wat ik invoer. Het vertelt mij welk rendement bij mijn scenario past, niet dat dat scenario uitkomt.
 
@@ -75,7 +75,7 @@ FCFE = nettowinst voor gewone aandeelhouders
 
 Ik werk met het aandelenmodel, omdat mijn eindwaarde een koers-winstverhouding op de nettowinst is. Een P/E maal nettowinst geeft een aandelenwaarde, dus de kasstromen ervoor moeten ook aandelenkasstromen zijn. Wie een P/E combineert met FCFF, vergelijkt twee verschillende dingen. Damodaran beschrijft dit onderscheid in zijn [onderwijsmateriaal over waardering](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/lectures/val.html).
 
-Wat ik niet doe, is FCFE regel voor regel opbouwen voor elk van de elf prognosejaren. Afschrijvingen, investeringen, werkkapitaal, nieuwe schuld en aflossingen zijn elk apart moeilijk te schatten, en vijf onzekere schattingen bij elkaar geven geen zekerder antwoord dan één. In plaats daarvan schat ik de kasstroomconversie: welk deel van de nettowinst komt als vrije kasstroom beschikbaar voor de aandeelhouder.
+Wat ik niet doe, is FCFE regel voor regel opbouwen voor elk van de tien prognosejaren. Afschrijvingen, investeringen, werkkapitaal, nieuwe schuld en aflossingen zijn elk apart moeilijk te schatten, en vijf onzekere schattingen bij elkaar geven geen zekerder antwoord dan één. In plaats daarvan schat ik de kasstroomconversie: welk deel van de nettowinst komt als vrije kasstroom beschikbaar voor de aandeelhouder.
 
 ```text
 kasstroomconversie c = vrije kasstroom / nettowinst
@@ -136,13 +136,13 @@ Ik lees de 10-K, het jaarverslag dat bij de toezichthouder wordt gedeponeerd. He
 
 Mijn model heeft weinig parameters, en elke parameter heeft een herkomst. Dit is de volledige lijst.
 
-| Parameter | Per jaar 1 tot en met 11 | Waar ik de schatting op baseer |
+| Parameter | Per jaar 1 tot en met 10 | Waar ik de schatting op baseer |
 | --- | --- | --- |
 | Omzet | Uit de bedrijfsparameters, zoals aantal clubs maal leden per club maal omzet per lid, of als groeipercentage per jaar | De historie van elke parameter, de eigen verwachting van het bestuur, de grens van de markt uit de snelle analyse |
 | Nettowinstmarge | Percentage van de omzet | De historie onder dezelfde boekhoudstandaard, de operationele hefboom, de marge van een volwassen sectorgenoot als bovengrens |
 | Kasstroomconversie c | Vrije kasstroom gedeeld door nettowinst | De historie, gecorrigeerd voor leases, en het investeringsplan van het bedrijf |
 | Verandering aantal aandelen | Percentage per jaar, positief bij verwatering. Een daling door inkoop alleen als het geld voor de inkoop van de kasstroom af gaat | De nieuwe aandelen voor het personeel, uit de toelichting op aandelenbeloning |
-| Exit P/E | Eén getal voor het einde van jaar 11 | De eigen historische range van het bedrijf, sectorgenoten op dezelfde boekhoudbasis, de groei die ik in jaar 11 nog verwacht |
+| Exit P/E | Eén getal voor het einde van jaar 10 | De eigen historische range van het bedrijf, sectorgenoten op dezelfde boekhoudbasis, de groei die ik in jaar 10 nog verwacht |
 | Discount rate r | Eén getal | Mijn inschatting van het risico, doorgaans 8 tot 12 procent |
 | Duurzame groei g | Eén getal, alleen voor de Gordon-controle | Rond de groei van de economie: ik reken met 2 procent |
 
@@ -175,7 +175,7 @@ FCFE per aandeel_t  = FCFE_t / aandelen_t
 
 Een bedrijf kan zijn vrije kasstroom maar één keer uitgeven. In mijn model telt die kasstroom al als opbrengst voor mij. Laat ik daarnaast het aantal aandelen dalen omdat het bedrijf met hetzelfde geld aandelen inkoopt, dan tel ik dat geld dubbel.
 
-Een fictief voorbeeld laat zien hoeveel dat scheelt. Een bedrijf groeit niet, zet al zijn winst om in kasstroom en kost 20 keer de winst, ook in jaar 11. Mijn rendement is dan 5,0 procent per jaar. Laat ik het aantal aandelen elk jaar 3 procent dalen zonder het geld van de kasstroom af te halen, dan toont het model 8,2 procent. Haal ik het geld er wel af, dan kom ik weer uit op ongeveer 5 procent, want inkoop tegen dezelfde waardering levert hetzelfde op als dividend.
+Een fictief voorbeeld laat zien hoeveel dat scheelt. Een bedrijf groeit niet, zet al zijn winst om in kasstroom en kost 20 keer de winst, ook in jaar 10. Mijn rendement is dan 5,0 procent per jaar. Laat ik het aantal aandelen elk jaar 3 procent dalen zonder het geld van de kasstroom af te halen, dan toont het model 8,2 procent. Haal ik het geld er wel af, dan kom ik weer uit op ongeveer 5 procent, want inkoop tegen dezelfde waardering levert hetzelfde op als dividend.
 
 Daarom reken ik standaard zonder inkoop en neem ik alleen de verwatering mee: de nieuwe aandelen die het personeel krijgt. Wil ik inkoop wel laten zien, dan haal ik per jaar het aankoopbedrag van de FCFE af. Inkoop maakt een aandeel alleen meer waard als het bedrijf onder de werkelijke waarde koopt.
 
@@ -183,39 +183,39 @@ Daarom reken ik standaard zonder inkoop en neem ik alleen de verwatering mee: de
 
 Ik reken drie scenario's door: tegenvallend, midden en gunstig. Ik varieer daarin de echte groeidragers, de marge, de conversie, de verwatering en de exit multiple, en ik zorg dat een scenario intern klopt. Een tegenvallend scenario met hoge omzetgroei en lage investeringen is geen scenario maar een fout.
 
-## 6.6 Jaar 11, de exit multiple en Gordon Growth als controle
+## 6.6 Jaar 10, de exit multiple en Gordon Growth als controle
 
-Ik kies in het basismodel voor verkoop aan het einde van jaar 11, na de kasstroom van dat jaar. De elf prognosejaren krijgen elk een kolom en jaar 0 staat ervoor. Het is dus een reeks van twaalf meetmomenten.
+Ik kies in het basismodel voor verkoop aan het einde van jaar 10, na de kasstroom van dat jaar. De tien prognosejaren krijgen elk een kolom en jaar 0 staat ervoor. Het is dus een reeks van elf meetmomenten. De snelle analyse rekent ook met tien jaar, dus één forecast is genoeg voor allebei.
 
-| Moment | Jaar 0 | Jaar 1 tot en met 10 | Jaar 11 |
+| Moment | Jaar 0 | Jaar 1 tot en met 9 | Jaar 10 |
 |---|---|---|---|
 | Betekenis | Mijn investering | Tussentijdse kasstromen | Laatste expliciete kasstroom plus eindwaarde |
-| Kasstroom | Negatief | Volgens het model | FCFE jaar 11 plus aandelenwaarde eind jaar 11 |
-| Discontering | Geen | Met de eigen jaarexponent | Met exponent 11 |
+| Kasstroom | Negatief | Volgens het model | FCFE jaar 10 plus aandelenwaarde eind jaar 10 |
+| Discontering | Geen | Met de eigen jaarexponent | Met exponent 10 |
 
-De eindwaarde is een multiple op de winst van jaar 11:
+De eindwaarde is een multiple op de winst van jaar 10:
 
 ```text
-Aandelenwaarde eind jaar 11 = exit P/E × nettowinst jaar 11
-Waarde per aandeel eind jaar 11 = exit P/E × winst per aandeel jaar 11
+Aandelenwaarde eind jaar 10 = exit P/E × nettowinst jaar 10
+Waarde per aandeel eind jaar 10 = exit P/E × winst per aandeel jaar 10
 ```
 
-Dit is een multiple op de winst van het dan afgesloten jaar. Gebruik ik een forward P/E op de verwachte winst van jaar 12, dan moet dat expliciet zo in het model staan.
+Dit is een multiple op de winst van het dan afgesloten jaar. Gebruik ik een forward P/E op de verwachte winst van jaar 11, dan moet dat expliciet zo in het model staan.
 
-De exit P/E is de aanname met de meeste invloed op de uitkomst, en ik kies hem in drie stappen. Eerst kijk ik naar de eigen historische range van het bedrijf over vijf tot tien jaar: waar heeft de markt dit bedrijf in rustige jaren gewaardeerd? Dan kijk ik naar sectorgenoten die in jaar 11 op het bedrijf lijken, dus een volwassen bedrijf in dezelfde sector op dezelfde boekhoudbasis. Ten slotte kijk ik naar de groei die ik in jaar 11 nog verwacht. Een bedrijf dat dan nog met 10 tot 15 procent groeit, verdient een hogere multiple dan een bedrijf dat is uitgegroeid naar de groei van de economie. Als vertrekpunt neem ik voor een uitgegroeid bedrijf 12 tot 15, en voor een bedrijf dat nog groeit 15 tot 20. Boven de 20 moet ik kunnen uitleggen waarom, en meestal kan ik dat niet.
+De exit P/E is de aanname met de meeste invloed op de uitkomst, en ik kies hem in drie stappen. Eerst kijk ik naar de eigen historische range van het bedrijf over vijf tot tien jaar: waar heeft de markt dit bedrijf in rustige jaren gewaardeerd? Dan kijk ik naar sectorgenoten die in jaar 10 op het bedrijf lijken, dus een volwassen bedrijf in dezelfde sector op dezelfde boekhoudbasis. Ten slotte kijk ik naar de groei die ik in jaar 10 nog verwacht. Een bedrijf dat dan nog met 10 tot 15 procent groeit, verdient een hogere multiple dan een bedrijf dat is uitgegroeid naar de groei van de economie. Als vertrekpunt neem ik voor een uitgegroeid bedrijf 12 tot 15, en voor een bedrijf dat nog groeit 15 tot 20. Boven de 20 moet ik kunnen uitleggen waarom, en meestal kan ik dat niet.
 
 Een exit multiple bevat mijn verwachting van een toekomstige marktprijs. Het is daarmee ook een prijsaanname, en niet alleen een berekende intrinsieke waarde. Dat onderscheid wordt uitgelegd bij [exit multiples in Damodarans waarderingsmateriaal](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/AppldCF/derivn/ch12deriv.html).
 
-Gordon Growth gebruik ik als controle op die multiple. De formule rekent de waarde van de kasstromen na jaar 11 uit bij een constante groei g die eeuwig doorgaat:
+Gordon Growth gebruik ik als controle op die multiple. De formule rekent de waarde van de kasstromen na jaar 10 uit bij een constante groei g die eeuwig doorgaat:
 
 ```text
-TV11 = FCFE11 × (1 + g) / (r - g)
-PV(TV11) = TV11 / (1 + r)^11
+TV10 = FCFE10 × (1 + g) / (r - g)
+PV(TV10) = TV10 / (1 + r)^10
 ```
 
-Hier is TV11 de eindwaarde aan het einde van jaar 11, PV(TV11) de contante waarde daarvan vandaag, r mijn discount rate en g de duurzame groei vanaf jaar 12. De formule veronderstelt dat r groter is dan g. Uit dezelfde formule volgt welke P/E de Gordon-eindwaarde impliceert: c × (1 + g) / (r - g), met c de kasstroomconversie in jaar 11. Bij c van 0,8, g van 2 procent en r van 10 procent is dat 10,2.
+Hier is TV10 de eindwaarde aan het einde van jaar 10, PV(TV10) de contante waarde daarvan vandaag, r mijn discount rate en g de duurzame groei vanaf jaar 11. De formule veronderstelt dat r groter is dan g. Uit dezelfde formule volgt welke P/E de Gordon-eindwaarde impliceert: c × (1 + g) / (r - g), met c de kasstroomconversie in jaar 10. Bij c van 0,8, g van 2 procent en r van 10 procent is dat 10,2.
 
-Dat getal laat meteen zien waarom ik Gordon niet als eindwaarde gebruik. De formule gaat ervan uit dat het bedrijf vanaf jaar 12 alleen nog met de economie meegroeit. Voor een bedrijf dat in jaar 11 nog markten opent, is dat te vroeg, en dan valt de waarde te laag uit. Zo zou een groeibedrijf afvallen zonder goede reden. Ik gebruik de Gordon-uitkomst daarom als ondergrens: ligt mijn exit P/E ver boven de geïmpliceerde P/E, dan moet ik kunnen uitleggen welke groei na jaar 11 dat verschil rechtvaardigt. Kan ik dat niet, dan is mijn multiple te hoog. De afleiding staat in [de bijlage](#bijlage-de-formules-die-eronder-liggen).
+Dat getal laat meteen zien waarom ik Gordon niet als eindwaarde gebruik. De formule gaat ervan uit dat het bedrijf vanaf jaar 11 alleen nog met de economie meegroeit. Voor een bedrijf dat in jaar 10 nog markten opent, is dat te vroeg, en dan valt de waarde te laag uit. Zo zou een groeibedrijf afvallen zonder goede reden. Ik gebruik de Gordon-uitkomst daarom als ondergrens: ligt mijn exit P/E ver boven de geïmpliceerde P/E, dan moet ik kunnen uitleggen welke groei na jaar 10 dat verschil rechtvaardigt. Kan ik dat niet, dan is mijn multiple te hoog. De afleiding staat in [de bijlage](#bijlage-de-formules-die-eronder-liggen).
 
 ## 6.7 Excel: zo staat het model in mijn werkboek
 
@@ -223,32 +223,32 @@ Het [werkboek van de aandelenanalyse](../05-Resources/Templates/README.md) heeft
 
 | Cellen | Inhoud |
 |---|---|
-| D4 tot en met O4 | De jaarnummers 0 tot en met 11, met op rij 5 het kalenderjaar |
+| D4 tot en met N4 | De jaarnummers 0 tot en met 10, met op rij 5 het kalenderjaar |
 | C8 | Mijn discount rate, één voor alle scenario's |
-| Rij 12 tot en met 26 | Het midden, met de omzet en de nettowinst uit mijn forecast in financials. Alleen jaar 11 vul ik hier in, want financials heeft tien forecastjaren |
+| Rij 12 tot en met 26 | Het midden, met de omzet en de nettowinst uit mijn forecast in financials |
 | Rij 28 tot en met 42 | Tegenvallend |
 | Rij 44 tot en met 58 | Gunstig |
 | D25 | De koers als negatieve begininvestering |
-| E25 tot en met N25 | De vrije kasstroom per aandeel in jaar 1 tot en met 10 |
-| O25 | De vrije kasstroom per aandeel in jaar 11 plus de eindwaarde |
+| E25 tot en met M25 | De vrije kasstroom per aandeel in jaar 1 tot en met 9 |
+| N25 | De vrije kasstroom per aandeel in jaar 10 plus de eindwaarde |
 
 In Nederlandstalig Excel:
 
 ```excel
-=IR(D25:O25)
-=NHW(C8;E25:O25)+D25
+=IR(D25:N25)
+=NHW(C8;E25:N25)+D25
 ```
 
-De eerste formule berekent het interne rendement. De tweede geeft de netto contante waarde na aftrek van de investering. Alleen NHW(C8;E25:O25) geeft de huidige waarde van de toekomstige ontvangsten.
+De eerste formule berekent het interne rendement. De tweede geeft de netto contante waarde na aftrek van de investering. Alleen NHW(C8;E25:N25) geeft de huidige waarde van de toekomstige ontvangsten.
 
 In Engelstalig Excel heten deze functies IRR en NPV. Bij onregelmatige betaaldata gebruik ik IR.SCHEMA of XIRR met een rij van bijbehorende datums. Microsoft beschrijft dit onderscheid in [de uitleg over NHW en IR](https://support.microsoft.com/nl-NL/Excel/go-with-the-cash-flow-calculate-npv-and-irr-in-excel).
 
-De begininvestering moet in de IR-reeks zitten. Als ik uitsluitend jaren 1 tot en met 11 selecteer en daarin alleen positieve kasstromen staan, bereken ik niet het rendement op mijn aankoop. Lege tussencellen kunnen door Excel worden overgeslagen; een jaar zonder betaling krijgt daarom expliciet 0.
+De begininvestering moet in de IR-reeks zitten. Als ik uitsluitend jaren 1 tot en met 10 selecteer en daarin alleen positieve kasstromen staan, bereken ik niet het rendement op mijn aankoop. Lege tussencellen kunnen door Excel worden overgeslagen; een jaar zonder betaling krijgt daarom expliciet 0.
 
-Als fictieve controle investeer ik 100 in jaar 0, ontvang ik tien jaar niets en krijg ik 200 aan het einde van jaar 11. Het interne rendement is dan:
+Als fictieve controle investeer ik 100 in jaar 0, ontvang ik negen jaar niets en krijg ik 200 aan het einde van jaar 10. Het interne rendement is dan:
 
 ```text
-(200 / 100)^(1/11) - 1 ≈ 6,50% per jaar
+(200 / 100)^(1/10) - 1 ≈ 7,18% per jaar
 ```
 
 Bij wisselende tekens in de kasstromen kunnen meerdere interne rendementen bestaan. Een foutmelding of een onverwachte uitkomst vraagt controle van de reeks en de netto contante waarde. Ik vervang een fout niet door nul.
@@ -262,11 +262,11 @@ Een uitkomst is pas bruikbaar als ik weet hoeveel ik erop kan bouwen. Daar gebru
 **Het aandeel van de eindwaarde.** Ik bereken hoeveel van mijn waardering uit de eindwaarde komt:
 
 ```text
-Aandeel eindwaarde = PV(TV11) /
-                    (som contante expliciete kasstromen + PV(TV11))
+Aandeel eindwaarde = PV(TV10) /
+                    (som contante expliciete kasstromen + PV(TV10))
 ```
 
-De noemer is de modelwaarde vóór aftrek van de aankoopprijs. Is die nul of negatief, dan is dit percentage niet zinvol. Bij negatieve expliciete kasstromen kan het boven 100 procent komen, en dat laat juist zien hoe afhankelijk het model van de toekomst is. Ik heb hiervoor geen vaste bovengrens. Ik beoordeel of dat aandeel past bij mijn vertrouwen in de exit multiple. Verandert het bedrijf in jaar 11 nog sterk, dan kan ik jaren 12 tot en met 15 toevoegen en de eindwaarde naar het einde van jaar 15 verplaatsen. Meer jaren modelleren verlaagt de onzekerheid niet vanzelf; het geeft mij vooral ruimte om de overgang naar een stabielere fase uit te leggen.
+De noemer is de modelwaarde vóór aftrek van de aankoopprijs. Is die nul of negatief, dan is dit percentage niet zinvol. Bij negatieve expliciete kasstromen kan het boven 100 procent komen, en dat laat juist zien hoe afhankelijk het model van de toekomst is. Ik heb hiervoor geen vaste bovengrens. Ik beoordeel of dat aandeel past bij mijn vertrouwen in de exit multiple. Verandert het bedrijf in jaar 10 nog sterk, dan kan ik jaren 11 tot en met 15 toevoegen en de eindwaarde naar het einde van jaar 15 verplaatsen. Meer jaren modelleren verlaagt de onzekerheid niet vanzelf; het geeft mij vooral ruimte om de overgang naar een stabielere fase uit te leggen.
 
 **De afstand tussen koers en berekende waarde.** Daar bestaan twee getallen voor, en ik benoem altijd de noemer:
 
@@ -341,7 +341,7 @@ Een fictief rekenvoorbeeld: een aangepaste FCF van 100, een koers van 40, 40 mil
 | Kasstroom | Aangepaste FCF van het bedrijf, zonder rente | Nettowinst × kasstroomconversie, voor de aandeelhouder |
 | Rente en cash | Rente eruit, netto cash één keer erbij | Rente zit in de winst, cash komt er niet apart bij |
 | Aandelenbeloning | Aftrekken, aantal aandelen vlak | In de nettowinst, verwatering apart in het aantal aandelen |
-| Eindwaarde | Eeuwige groei, EV/FCF als controle | Exit P/E op jaar 11, Gordon als controle |
+| Eindwaarde | Eeuwige groei, EV/FCF als controle | Exit P/E op jaar 10, Gordon als controle |
 | Uitkomst | Ingeprijsde groei en één modelwaarde per aandeel uit mijn base | Intern rendement en koopzone uit drie scenario's |
 
 Elke kolom klopt op zichzelf, en de fouten ontstaan als je ze mengt. Daarom controleer ik elke berekening op drie vragen. Zit de rente in de kasstroom en tel ik de cash ook op? Trek ik aandelenbeloning af en laat ik het aantal aandelen ook groeien of krimpen? Staat er een P/E op een kasstroom van de onderneming, of een EV/FCF op een winst voor de aandeelhouder?
@@ -354,7 +354,7 @@ Dit bedrijf bestaat niet. Het heeft in jaar 0 een omzet van 1.000 miljoen, een n
 
 ### Stap 1: het middenscenario per jaar
 
-De omzetgroei zakt van 12 naar 5 procent. De marge stijgt van 10 naar 13 procent. De kasstroomconversie loopt op van 0,60 naar 0,90, want het bedrijf investeert steeds minder in verhouding tot zijn winst. Er komt elk jaar 1 procent aandelen bij voor het personeel.
+De omzetgroei zakt van 12 naar 5,7 procent. De marge stijgt van 10 naar 12,7 procent. De kasstroomconversie loopt op van 0,60 naar 0,87, want het bedrijf investeert steeds minder in verhouding tot zijn winst. Er komt elk jaar 1 procent aandelen bij voor het personeel.
 
 | Jaar | Groei | Omzet | Marge | Nettowinst | Conversie | FCFE | Aandelen | Winst per aandeel | FCFE per aandeel | Waarde vandaag |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -368,42 +368,41 @@ De omzetgroei zakt van 12 naar 5 procent. De marge stijgt van 10 naar 13 procent
 | 8 | 7,1% | 2.073 | 12,1% | 250,8 | 0,81 | 203,1 | 108,3 | 2,32 | 1,88 | 0,88 |
 | 9 | 6,4% | 2.205 | 12,4% | 273,5 | 0,84 | 229,7 | 109,4 | 2,50 | 2,10 | 0,89 |
 | 10 | 5,7% | 2.331 | 12,7% | 296,0 | 0,87 | 257,6 | 110,5 | 2,68 | 2,33 | 0,90 |
-| 11 | 5,0% | 2.448 | 13,0% | 318,2 | 0,90 | 286,4 | 111,6 | 2,85 | 2,57 | 0,90 |
 
-De laatste kolom is de FCFE per aandeel gedeeld door 1,10 tot de macht van het jaar. Alle elf jaren samen zijn vandaag 8,74 per aandeel waard.
+De laatste kolom is de FCFE per aandeel gedeeld door 1,10 tot de macht van het jaar. Alle tien jaren samen zijn vandaag 7,84 per aandeel waard.
 
 ### Stap 2: de eindwaarde
 
-Eind jaar 11 verwacht ik dat de markt 16 keer de winst betaalt:
+Eind jaar 10 verwacht ik dat de markt 16 keer de winst betaalt:
 
 ```text
-Eindwaarde per aandeel = 16 × 2,852 = 45,63
-Waarde vandaag         = 45,63 / 1,10^11 = 15,99
-Waarde per aandeel     = 8,74 + 15,99 = 24,73
+Eindwaarde per aandeel = 16 × 2,680 = 42,88
+Waarde vandaag         = 42,88 / 1,10^10 = 16,53
+Waarde per aandeel     = 7,84 + 16,53 = 24,37
 ```
 
-De eindwaarde is 65 procent van het totaal. De exit P/E doet er in dit voorbeeld dus veel toe.
+De eindwaarde is 68 procent van het totaal. De exit P/E doet er in dit voorbeeld dus veel toe.
 
-De Gordon-controle geeft een P/E van 0,90 × 1,02 / 0,08 = 11,5. Mijn 16 ligt daarboven, want dit bedrijf groeit in jaar 11 nog met 5 procent en Gordon rekent daarna met 2 procent. Ik moet dus kunnen uitleggen waarom het na jaar 11 nog een tijd harder groeit dan de economie. Kan ik dat niet, dan is de waarde met Gordon 20,21.
+De Gordon-controle geeft een P/E van 0,87 × 1,02 / 0,08 = 11,1. Mijn 16 ligt daarboven, want dit bedrijf groeit in jaar 10 nog met 5,7 procent en Gordon rekent daarna met 2 procent. Ik moet dus kunnen uitleggen waarom het na jaar 10 nog een tijd harder groeit dan de economie. Kan ik dat niet, dan is de waarde met Gordon 19,30.
 
 ### Stap 3: het rendement
 
-Ik koop voor 20, krijg elf jaar de FCFE per aandeel en verkoop daarna voor 45,63. Het interne rendement is 12,5 procent per jaar. Dat is hoger dan mijn eis van 10 procent, en daarom ligt de waarde boven de koers.
+Ik koop voor 20, krijg tien jaar de FCFE per aandeel en verkoop daarna voor 42,88. Het interne rendement is 12,6 procent per jaar. Dat is hoger dan mijn eis van 10 procent, en daarom ligt de waarde boven de koers.
 
 ### Stap 4: drie scenario's
 
 | | Tegenvallend | Midden | Gunstig |
 | --- | --- | --- | --- |
-| Omzetgroei, jaar 1 naar jaar 11 | 6% naar 2% | 12% naar 5% | 15% naar 7% |
-| Nettowinstmarge in jaar 11 | 9% | 13% | 15% |
-| Conversie in jaar 11 | 0,80 | 0,90 | 0,90 |
+| Omzetgroei, jaar 1 naar jaar 10 | 6% naar 2,4% | 12% naar 5,7% | 15% naar 7,8% |
+| Nettowinstmarge in jaar 10 | 9,1% | 12,7% | 14,5% |
+| Conversie in jaar 10 | 0,78 | 0,87 | 0,87 |
 | Exit P/E | 12 | 16 | 19 |
-| Winst per aandeel in jaar 11 | 1,24 | 2,85 | 4,23 |
-| Waarde per aandeel bij 10 procent | 10,37 | 24,73 | 39,28 |
-| Rendement per jaar bij een koers van 20 | 2,0% | 12,5% | 18,1% |
-| Deel uit de eindwaarde | 50% | 65% | 72% |
+| Winst per aandeel in jaar 10 | 1,24 | 2,68 | 3,86 |
+| Waarde per aandeel bij 10 procent | 10,55 | 24,37 | 38,05 |
+| Rendement per jaar bij een koers van 20 | 1,7% | 12,6% | 18,3% |
+| Deel uit de eindwaarde | 54% | 68% | 74% |
 
-Mijn koopzone loopt hier van ongeveer 10 tot 25. De koers van 20 ligt erin, maar dichter bij de bovenkant. In het midden verdien ik dan genoeg en als het tegenvalt maar 2 procent per jaar. Of dat goed genoeg is hangt af van hoe waarschijnlijk ik het tegenvallende scenario vind en van mijn andere kansen.
+Mijn koopzone loopt hier van ongeveer 10,50 tot 24,50. De koers van 20 ligt erin, maar dichter bij de bovenkant. In het midden verdien ik dan genoeg en als het tegenvalt maar 1,7 procent per jaar. Of dat goed genoeg is hangt af van hoe waarschijnlijk ik het tegenvallende scenario vind en van mijn andere kansen.
 
 ### Stap 5: hoe gevoelig is de uitkomst?
 
@@ -411,15 +410,15 @@ De waarde per aandeel in het middenscenario bij een andere exit P/E en een ander
 
 | Exit P/E | 8% | 9% | 10% | 11% | 12% |
 | --- | --- | --- | --- | --- | --- |
-| 12 | 24,5 | 22,5 | 20,7 | 19,1 | 17,6 |
-| 14 | 27,0 | 24,7 | 22,7 | 20,9 | 19,3 |
-| 16 | 29,4 | 27,0 | 24,7 | 22,7 | 20,9 |
-| 18 | 31,9 | 29,2 | 26,7 | 24,5 | 22,6 |
-| 20 | 34,3 | 31,4 | 28,7 | 26,4 | 24,2 |
+| 12 | 23,6 | 21,9 | 20,2 | 18,8 | 17,4 |
+| 14 | 26,1 | 24,1 | 22,3 | 20,7 | 19,1 |
+| 16 | 28,6 | 26,4 | 24,4 | 22,5 | 20,9 |
+| 18 | 31,1 | 28,7 | 26,4 | 24,4 | 22,6 |
+| 20 | 33,6 | 30,9 | 28,5 | 26,3 | 24,3 |
 
 Onder de 20 is het aandeel bij die aannames te duur. Twee punten in de P/E schelen hier ongeveer 2 euro per aandeel.
 
-Omgekeerd kan ik vragen welke groei de koers van 20 inprijst. Houd ik de rest gelijk en verlaag ik de groei in elk jaar met 2,5 procentpunt, dan komt de waarde uit op 20. De omzet groeit dan gemiddeld 6,0 procent per jaar in plaats van 8,5 procent. Nu heb ik een vraag die ik kan onderzoeken: hoe zeker ben ik dat dit bedrijf harder groeit dan 6,0 procent?
+Omgekeerd kan ik vragen welke groei de koers van 20 inprijst. Houd ik de rest gelijk en verlaag ik de groei in elk jaar met 2,5 procentpunt, dan komt de waarde uit op 20. De omzet groeit dan gemiddeld 6,3 procent per jaar in plaats van 8,8 procent. Nu heb ik een vraag die ik kan onderzoeken: hoe zeker ben ik dat dit bedrijf harder groeit dan 6,3 procent?
 
 ### Waar ik elk model op controleer
 
@@ -433,37 +432,31 @@ Omgekeerd kan ik vragen welke groei de koers van 20 inprijst. Houd ik de rest ge
 
 Dit deel is er om na te rekenen. Je hebt het niet nodig om de methode te begrijpen.
 
-### Gordon Growth, en rekenen vanuit jaar 10
+### Gordon Growth
 
-De formule gebruikt de eerstvolgende kasstroom na de prognoseperiode, dus die van jaar 12:
-
-```text
-TV11 = FCFE12 / (r - g)
-FCFE12 = FCFE11 × (1 + g)
-
-TV11 = FCFE11 × (1 + g) / (r - g)
-```
-
-Groei, valuta en inflatie moeten op dezelfde basis staan, en de kasstroom moet de investeringen bevatten die de groei mogelijk maken. Reken ik vanuit jaar 10, dan mag dit alleen als dezelfde g ook tussen jaar 10 en jaar 11 geldt:
+De formule gebruikt de eerstvolgende kasstroom na de prognoseperiode, dus die van jaar 11:
 
 ```text
-TV11 = FCFE10 × (1 + g)^2 / (r - g)
+TV10 = FCFE11 / (r - g)
+FCFE11 = FCFE10 × (1 + g)
+
+TV10 = FCFE10 × (1 + g) / (r - g)
 ```
 
-Gebruik ik een eigen groeiverwachting voor jaar 11, dan reken ik eerst de werkelijke modelkasstroom van jaar 11 uit en kan ik de kwadraatformule niet gebruiken.
+Groei, valuta en inflatie moeten op dezelfde basis staan, en de kasstroom moet de investeringen bevatten die de groei mogelijk maken.
 
 ### Kasstroomconversie en de bijbehorende P/E
 
-Noem c de verhouding tussen FCFE en nettowinst in jaar 11:
+Noem c de verhouding tussen FCFE en nettowinst in jaar 10:
 
 ```text
-c = FCFE11 / nettowinst11
+c = FCFE10 / nettowinst10
 
-P/E op jaar-11-winst = TV11 / nettowinst11
+P/E op jaar-10-winst = TV10 / nettowinst10
                      = c × (1 + g) / (r - g)
 ```
 
-Zijn FCFE en nettowinst gelijk, dan is c gelijk aan 1. De factor (1 + g) komt hier één keer voor: de kwadraatfactor uit de vorige paragraaf verdwijnt omdat de P/E wordt gedeeld door de winst van jaar 11.
+Zijn FCFE en nettowinst gelijk, dan is c gelijk aan 1. De factor (1 + g) staat erin omdat de formule begint bij de kasstroom van het jaar erna.
 
 ### Waarom een FCF-marge hier niet in de noemer hoort
 
@@ -477,7 +470,7 @@ c = FCFE-marge / nettowinstmarge
 
 Ik vermenigvuldig de afgeleide P/E dus met de kasstroomconversie. Ik deel niet door een los genoemde FCF-marge, en `P/E × winst / FCF-marge` is geen juiste definitie van aandelenwaarde.
 
-Een fictief rekenvoorbeeld: nettowinst in jaar 11 is 10, FCFE is 6, r is 10 procent en g is 2 procent. Dan is c gelijk aan 0,6, is de eindwaarde 6 × 1,02 / 0,08 = 76,5 en is de bijbehorende P/E 7,65. Dit voorbeeld laat alleen zien dat de formules op elkaar aansluiten.
+Een fictief rekenvoorbeeld: nettowinst in jaar 10 is 10, FCFE is 6, r is 10 procent en g is 2 procent. Dan is c gelijk aan 0,6, is de eindwaarde 6 × 1,02 / 0,08 = 76,5 en is de bijbehorende P/E 7,65. Dit voorbeeld laat alleen zien dat de formules op elkaar aansluiten.
 
 ### Van ondernemingswaarde naar aandelenwaarde
 

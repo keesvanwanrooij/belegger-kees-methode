@@ -18,7 +18,7 @@ Wil je begrijpen hoe ik naar beleggen kijk? Begin bij de [beleggingsfilosofie](0
 
 Wil je een aandeel onderzoeken? Ga van [screening](02-Manifesto/03-Screening-Systeem.md) naar de [snelle analyse](02-Manifesto/04-Snelle-Analyse.md). Die helpt je afwegen of verder onderzoek de tijd waard is.
 
-Wil je vooral leren waarderen? Lees de [uitgebreide analyse](02-Manifesto/05-Uitgebreide-Analyse.md) en het [DCF-model met 10 prognosejaren](02-Manifesto/06-DCF-Model.md), waarbij jaar 11 in de Excel formules de exit cashflow is. Daar verbind ik verwachtingen, kasstromen, eindwaarde, intern rendement en risico.
+Wil je vooral leren waarderen? Lees de [uitgebreide analyse](02-Manifesto/05-Uitgebreide-Analyse.md) en het [DCF-model met 10 prognosejaren](02-Manifesto/06-DCF-Model.md), waarbij jaar 10 de laatste kasstroom en de verkoop bevat. Daar verbind ik verwachtingen, kasstromen, eindwaarde, intern rendement en risico.
 
 ## De onderdelen van de repository
 
@@ -67,7 +67,7 @@ Mijn doel is een ronde per kwartaal en mijn minimum een ronde per jaar. Als er n
 
 ### Wat zegt een DCF over de waarde van een aandeel?
 
-Een DCF maakt zichtbaar wat mijn verwachte toekomstige kasstromen onder gekozen aannames vandaag waard zijn. In de uitgebreide analyse modelleer ik gewoonlijk jaren 1 tot en met 11, met een eindwaarde op basis van een aannemelijke multiple en Gordon Growth als aanvullende controle. In de snelle analyse reken ik korter terug: welke groei van de vrije kasstroom vraagt de koers? De uitkomst hangt sterk af van aannames en is geen objectief koersdoel.
+Een DCF maakt zichtbaar wat mijn verwachte toekomstige kasstromen onder gekozen aannames vandaag waard zijn. In de uitgebreide analyse modelleer ik gewoonlijk jaren 1 tot en met 10, met een eindwaarde op basis van een aannemelijke multiple en Gordon Growth als aanvullende controle. In de snelle analyse reken ik korter terug: welke groei van de vrije kasstroom vraagt de koers? De uitkomst hangt sterk af van aannames en is geen objectief koersdoel.
 
 ### Kan AI helpen bij dit onderzoek?
 
