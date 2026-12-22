@@ -8,7 +8,7 @@ Tijd is mijn grootste bezit. Ik besteed mijn analysetijd aan vragen die mijn afw
 
 Ik hoef niet eerst ieder hulpmiddel perfect te maken. Ik kan beginnen met een kandidaat, een duidelijk geformuleerde vraag en een plek om informatie en mijn afweging vast te leggen.
 
-De werkwijze gebruikt vijf Excel-werkboeken en drie Word-sjablonen: universum, screening, snelle analyse, uitgebreide analyse en portefeuille, plus het oordeel bij de snelle analyse, een blogpost en een onderzoeksrapport. Technische analyse is fase 6 van de snelle analyse en een tabblad in de uitgebreide analyse.
+De werkwijze gebruikt vier Excel-werkboeken en drie Word-sjablonen: universum, screening, aandelenanalyse en portefeuille, plus het oordeel bij de snelle analyse, een blogpost en een onderzoeksrapport. De snelle en de uitgebreide analyse van een bedrijf staan in hetzelfde werkboek. Technische analyse is fase 6 van de snelle analyse.
 
 Ze staan bij [Templates](../05-Resources/Templates/README.md) als werkversie. De formules zijn in Excel gecontroleerd; een echte doorloop van de methode moet nog laten zien wat er in de praktijk ontbreekt. Ik maak dat onderscheid zichtbaar, zodat een lezer weet wat al te gebruiken is en wat nog getoetst wordt.
 

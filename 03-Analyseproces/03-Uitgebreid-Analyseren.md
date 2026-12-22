@@ -10,9 +10,10 @@ Een dossier waarmee ik mijn verwachting kan uitleggen en verdedigen, met drie sc
 
 ## Wat ik klaarzet
 
-- Mijn afgeronde snelle analyse, met het werkboek en de open vragen. De jaarcijfers van tien jaar en de laatste acht kwartalen staan daar al in, dus die typ ik niet opnieuw over.
+- Mijn afgeronde snelle analyse, met het werkboek en de open vragen. Ik werk in hetzelfde werkboek verder, want de tien boekjaren, de twintig kwartalen en mijn forecast staan er al in.
 - De verslagen uit fase 0 van de snelle analyse. In fase 0 hieronder vul ik ze aan met de kwartaalberichten van vijf jaar, het beloningsverslag, de leningovereenkomsten, de laatste acht calls en de verslagen van drie tot vijf concurrenten.
-- Een kopie van `04-Uitgebreide-Analyse.xlsx` met de naam van het bedrijf.
+
+De tabbladen scenario's, concurrenten, management, rode vlaggen en besluit zijn dan nog leeg. Die vul ik in deze stap. Is het werkboek ouder dan 22 december 2026, dan voeg ik ze eerst toe uit het [template](../05-Resources/Templates/README.md).
 
 ## De fasen
 
@@ -20,18 +21,18 @@ Het nummer van de fase is het nummer van [de prompt](../05-Resources/AI-Prompts/
 
 | Fase | Prompt | Wat ik wil weten | Tabblad | Uren |
 | --- | --- | --- | --- | --- |
-| 0. Startpunt en hefboom | 3.0 | Welke twee of drie aannames dragen de waarde? | Invoer, Historie | 1 |
-| 1. Tien jaar en twintig kwartalen | 3.1 | Wanneer sloeg de groei of de marge om, en waardoor? | financials en notes in het werkboek van de snelle analyse | 2 |
-| 2. Analisten, één voor één | 3.2 | Wie volgt dit aandeel en wat proberen ze te begrijpen? | Analisten | 3 |
-| 3. Wat de markt gelooft | 3.3 | Waar wijk ik af, en welke drie vragen zoek ik uit? | Analisten | 1 |
-| 4. Bedrijfsmodel | 3.4 | Wat kost groei en wat levert die op? | Parameters | 3 |
-| 5. Markt en concurrenten | 3.5 | Kan het bedrijf zijn plek houden? | Parameters | 3 |
-| 6. Toelichtingen bij de jaarrekening | 3.6 | Kan ik de cijfers vertrouwen en slechte jaren betalen? | EV en kapitaalstructuur, Rode vlaggen | 3 |
-| 7. Bestuur | 3.7 | Vertrouw ik dit bestuur mijn geld toe? | Analisten, Rode vlaggen | 2 |
-| 8. Risico's en tegenbewijs | 3.8 | Wat kan mijn idee onderuithalen? | Rode vlaggen | 1 |
-| 9. Waardering | 3.9 | Welk rendement volgt uit drie scenario's? | Parameters, Model, Gevoeligheid | 2 |
-| 10. Modelcontrole | 3.10 | Waar zit ik fout? | Controles | ½ |
-| 11. Koopzone en besluit | 3.11 | Tegen welke prijs wil ik kopen? | Technisch en instap | ½ |
+| 0. Startpunt en hefboom | 3.0 | Welke twee of drie aannames dragen de waarde? | financials, besluit | 1 |
+| 1. Tien jaar en twintig kwartalen | 3.1 | Wanneer sloeg de groei of de marge om, en waardoor? | financials, notes | 2 |
+| 2. Analisten, één voor één | 3.2 | Wie volgt dit aandeel en wat proberen ze te begrijpen? | management | 3 |
+| 3. Wat de markt gelooft | 3.3 | Waar wijk ik af, en welke drie vragen zoek ik uit? | management, vragen | 1 |
+| 4. Bedrijfsmodel | 3.4 | Wat kost groei en wat levert die op? | financials | 3 |
+| 5. Markt en concurrenten | 3.5 | Kan het bedrijf zijn plek houden? | concurrenten | 3 |
+| 6. Toelichtingen bij de jaarrekening | 3.6 | Kan ik de cijfers vertrouwen en slechte jaren betalen? | financials, rode vlaggen | 3 |
+| 7. Bestuur | 3.7 | Vertrouw ik dit bestuur mijn geld toe? | management, rode vlaggen | 2 |
+| 8. Risico's en tegenbewijs | 3.8 | Wat kan mijn idee onderuithalen? | rode vlaggen, signalen | 1 |
+| 9. Waardering | 3.9 | Welk rendement volgt uit drie scenario's? | scenario's | 2 |
+| 10. Modelcontrole | 3.10 | Waar zit ik fout? | scenario's | ½ |
+| 11. Koopzone en besluit | 3.11 | Tegen welke prijs wil ik kopen? | besluit | ½ |
 
 Vind ik in een fase een duidelijke reden om te stoppen, dan ga ik meteen naar fase 11. Verandert een latere fase een eerder antwoord, dan pas ik dat aan en schrijf ik erbij waarom.
 
@@ -39,13 +40,13 @@ Vind ik in een fase een duidelijke reden om te stoppen, dan ga ik meteen naar fa
 
 ### Fase 0. Startpunt en hefboom
 
-Ik werk eerst de snelle analyse bij met nieuwe cijfers en nieuws. Daarna zoek ik de hefboom: de aanname die de waarde het meest beweegt. Ik verander één aanname tegelijk en kijk wat de modelwaarde doet.
+Ik werk eerst de snelle analyse bij met nieuwe cijfers en nieuws. Daarna zoek ik de hefboom: de aanname die de waarde het meest beweegt. Ik verander één aanname tegelijk en kijk wat de modelwaarde doet. De modelwaarde van de snelle analyse schrijf ik eerst met de datum op, want in de fasen hierna pas ik de forecast aan.
 
 Bij een analyse ontdekte ik pas na dertien uur modelleren dat de waarde nauwelijks op de omzetgroei reageerde en sterk op de marges. Daarom doe ik dit nu als eerste, want de hefboom bepaalt waar mijn uren heen gaan.
 
 ### Fase 1. Tien jaar en twintig kwartalen
 
-Ik maak de jaarcijfers van tien jaar compleet en vul alle kwartalen van de laatste vijf jaar in, als ze er zijn. De tien jaar laten zien hoe het bedrijf door goede en slechte tijden kwam. Bij een bedrijf dat per halfjaar rapporteert zijn dat tien halfjaren. In een jaarcijfer zie je niet wanneer de groei of de marge omsloeg, maar in twintig kwartalen wel. Per kwartaal schrijf ik er in één zin bij wat er toen gebeurde.
+De meeste cijfers staan er al sinds de snelle analyse. Ik vul de gaten, reken na of vier kwartalen samen het jaar geven en lees daarna de hele reeks. De tien jaar laten zien hoe het bedrijf door goede en slechte tijden kwam. Bij een bedrijf dat per halfjaar rapporteert zijn dat tien halfjaren. In een jaarcijfer zie je niet wanneer de groei of de marge omsloeg, maar in twintig kwartalen wel. Per kwartaal schrijf ik er in één zin bij wat er toen gebeurde.
 
 Ik doe dit vóór de analisten, want dan begrijp ik hun vragen beter. Ik zie dan zelf welk cijfer er in dat kwartaal tegenviel.
 
@@ -82,8 +83,8 @@ Ik lees de risicohoofdstukken van het jaarverslag helemaal: item 1A, 1C, 3 en 7A
 ### Fase 9. Waardering
 
 1. **Grenzen vóór parameters.** Ik zet eerst de eigen historie, de guidance en de cijfers van concurrenten op papier. Daarna kies ik parameters binnen die grenzen. Ik verander een parameter alleen met een reden, anders ben ik de uitkomst aan het sturen.
-2. **Drie scenario's.** Tegenvallend, midden en gunstig, met per jaar 1 tot en met 11 de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen. Hoge groei hoort bij hoge investeringen en dus bij een lagere conversie in de eerste jaren.
-3. **De discount rate.** Ik kies binnen 8 tot 12 procent en schrijf op welke risico's die keuze dragen.
+2. **Drie scenario's.** Tegenvallend, midden en gunstig, met per jaar 1 tot en met 11 de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen. Het midden is mijn forecast uit financials, dus die hoef ik maar één keer in te vullen. Hoge groei hoort bij hoge investeringen en dus bij een lagere conversie in de eerste jaren.
+3. **De discount rate.** Ik kies één discount rate voor alle drie de scenario's, binnen 8 tot 12 procent, en schrijf op welke risico's die keuze dragen.
 4. **De exit P/E.** Ik kijk naar de eigen historie, naar volwassen concurrenten en naar de groei in jaar 11. Voor een uitgegroeid bedrijf begin ik bij 12 tot 15 en voor een bedrijf dat nog groeit bij 15 tot 20. Daarboven moet ik het kunnen uitleggen.
 5. **De Gordon-controle.** Ligt mijn exit P/E ver boven de P/E uit de Gordon-formule, dan schrijf ik op welke groei na jaar 11 dat verschil verklaart. Kan ik dat niet, dan is mijn multiple te hoog.
 6. **De uitkomst lezen.** Per scenario kijk ik naar het rendement per jaar en naar het deel van de waarde dat uit de eindwaarde komt. Het tegenvallende scenario zegt mij het meest.
@@ -92,7 +93,7 @@ Ik lees de risicohoofdstukken van het jaarverslag helemaal: item 1A, 1C, 3 en 7A
 
 ### Fase 10. Modelcontrole
 
-Ik laat mijn werkboek nakijken in een nieuw gesprek, door een model dat mijn redenering niet kent. Het tabblad Controles moet overal In orde tonen. De zes cijfers die mijn waardering dragen controleer ik altijd zelf: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld.
+Ik laat mijn werkboek nakijken in een nieuw gesprek, door een model dat mijn redenering niet kent. De controles onderaan het tabblad scenario's moeten In orde tonen, of ik leg uit waarom ik afwijk. De zes cijfers die mijn waardering dragen controleer ik altijd zelf: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld.
 
 ### Fase 11. Koopzone en besluit
 
@@ -102,7 +103,7 @@ Ik schrijf ook op wat er waar moet zijn om te kopen, welk cijfer ik volg en wat 
 
 ## Checks
 
-Alle [zestien checks](Bijlagen/02-NoGo-Checks.md) opnieuw in fase 11, nu met bewijs. Check 5 en 10 doe ik volledig in fase 9. De controlelijst op het tabblad Rode vlaggen werkt check 6, 7 en 8 en vraag 15 uit.
+Alle [zestien checks](Bijlagen/02-NoGo-Checks.md) opnieuw in fase 11, nu met bewijs. Check 5 en 10 doe ik volledig in fase 9. De controlelijst op het tabblad rode vlaggen werkt check 6, 7 en 8 en vraag 15 uit.
 
 ## Wat ik vastleg
 

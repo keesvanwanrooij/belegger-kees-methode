@@ -156,6 +156,8 @@ De discount rate kies ik binnen mijn band op basis van het vertrouwen dat ik in 
 | Meer onzekerheid | Rond 10 procent | Variatie in groei, marges, concurrentie en benodigde investeringen |
 | Hoger risico | Rond 12 procent | Grotere afhankelijkheid van aannames of een minder voorspelbaar verloop |
 
+Ik gebruik één discount rate voor alle drie de scenario's. Het risico dat het tegenvalt zit al in het tegenvallende scenario, dus met een hogere rate daarbovenop tel ik het dubbel.
+
 Dit zijn mijn persoonlijke richtpunten en geen marktnormen. Risico in een discount rate verwerken lijkt exact, maar de keuze blijft subjectief. Ik maak daarom liever duidelijk welke risico's ik zie dan dat ik extra decimalen gebruik. De WACC, de gewogen gemiddelde vermogenskosten van schuld en eigen vermogen, past bij het ondernemingsmodel en niet bij het mijne; binnen één berekening gebruik ik dezelfde grondslag.
 
 Het rekenwerk per jaar is dan:
@@ -217,27 +219,27 @@ Dat getal laat meteen zien waarom ik Gordon niet als eindwaarde gebruik. De form
 
 ## 6.7 Excel: zo staat het model in mijn werkboek
 
-Het [template voor de uitgebreide analyse](../05-Resources/Templates/README.md) heeft een tabblad Model met deze indeling. De bedragen staan op rij 5, in de schaal die ik op het tabblad Invoer heb gekozen: per aandeel of voor de hele positie. Die twee schalen mogen niet door elkaar lopen.
+Het [werkboek van de aandelenanalyse](../05-Resources/Templates/README.md) heeft een tabblad scenario's met deze indeling. Alle uitkomsten zijn per aandeel, want dan kan ik ze naast de koers leggen.
 
 | Cellen | Inhoud |
 |---|---|
-| B3 | Jaar 0 |
-| C3 tot en met L3 | Jaar 1 tot en met 10 |
-| M3 | Jaar 11 |
-| B4 tot en met M4 | Het kalenderjaar bij elk jaarnummer, zodat ik zie over welk jaar ik het heb |
-| B5 | Negatieve begininvestering |
-| C5 tot en met L5 | FCFE per jaar; 0 als er geen kasstroom is |
-| M5 | FCFE jaar 11 plus eindwaarde |
-| B8 | Gekozen discount rate |
+| D4 tot en met O4 | De jaarnummers 0 tot en met 11, met op rij 5 het kalenderjaar |
+| C8 | Mijn discount rate, één voor alle scenario's |
+| Rij 12 tot en met 26 | Het midden, met de omzet en de nettowinst uit mijn forecast in financials. Alleen jaar 11 vul ik hier in, want financials heeft tien forecastjaren |
+| Rij 28 tot en met 42 | Tegenvallend |
+| Rij 44 tot en met 58 | Gunstig |
+| D25 | De koers als negatieve begininvestering |
+| E25 tot en met N25 | De vrije kasstroom per aandeel in jaar 1 tot en met 10 |
+| O25 | De vrije kasstroom per aandeel in jaar 11 plus de eindwaarde |
 
 In Nederlandstalig Excel:
 
 ```excel
-=IR(B5:M5)
-=NHW(B8;C5:M5)+B5
+=IR(D25:O25)
+=NHW(C8;E25:O25)+D25
 ```
 
-De eerste formule berekent het interne rendement. De tweede geeft de netto contante waarde na aftrek van de investering. Alleen NHW(B8;C5:M5) geeft de huidige waarde van de toekomstige ontvangsten.
+De eerste formule berekent het interne rendement. De tweede geeft de netto contante waarde na aftrek van de investering. Alleen NHW(C8;E25:O25) geeft de huidige waarde van de toekomstige ontvangsten.
 
 In Engelstalig Excel heten deze functies IRR en NPV. Bij onregelmatige betaaldata gebruik ik IR.SCHEMA of XIRR met een rij van bijbehorende datums. Microsoft beschrijft dit onderscheid in [de uitleg over NHW en IR](https://support.microsoft.com/nl-NL/Excel/go-with-the-cash-flow-calculate-npv-and-irr-in-excel).
 
@@ -251,7 +253,7 @@ Als fictieve controle investeer ik 100 in jaar 0, ontvang ik tien jaar niets en 
 
 Bij wisselende tekens in de kasstromen kunnen meerdere interne rendementen bestaan. Een foutmelding of een onverwachte uitkomst vraagt controle van de reeks en de netto contante waarde. Ik vervang een fout niet door nul.
 
-Onder rij 11 staan in het werkboek de opbouwrijen uit 6.5: omzet, nettowinst, FCFE, aantal aandelen en winst per aandeel per jaar, en daaronder de eindwaarde, de contante waarde per jaar, de som daarvan, de modelwaarde en de waarde per aandeel. Het tabblad Parameters bevat de drie scenario's; het tabblad Invoer kiest welk scenario doorwerkt.
+Elk scenario heeft de rijen uit 6.5: omzetgroei, omzet, nettowinstmarge, nettowinst, kasstroomconversie, het aantal aandelen, het geld voor inkoop, de vrije kasstroom en de winst per aandeel. Daaronder staan de drie uitkomsten naast elkaar, met het deel dat uit de eindwaarde komt en de Gordon-controle. Onderaan staan de gevoeligheid, het omgekeerd rekenen en een lijst controles die In orde moeten tonen.
 
 ## 6.8 Hoe ik de uitkomst weeg
 
@@ -275,7 +277,7 @@ Korting op berekende waarde = (berekende waarde - koers) / berekende waarde
 
 Bij een koers van 100 en een berekende waarde van 130 is de koersruimte 30 procent en de korting op waarde ongeveer 23,1 procent. Andersom: een korting van 30 procent op een berekende waarde van 100 betekent een prijs van 70, en de koersruimte naar 100 is dan ongeveer 42,9 procent. Beide getallen kunnen helpen, maar ze zijn geen synoniemen. Een marge in een model beschermt ook niet tegen iedere fout.
 
-**De gevoeligheid.** Het werkboek toont de waarde per aandeel bij combinaties van exit multiple en discount rate, en van exit multiple en groei. Als de uitkomst omslaat bij een verschuiving van twee punten in de multiple, weet ik waar mijn onderzoek naartoe moet.
+**De gevoeligheid.** Het werkboek toont de waarde per aandeel bij vijf exit multiples en vijf discount rates. Als de uitkomst omslaat bij een verschuiving van twee punten in de multiple, weet ik waar mijn onderzoek naartoe moet.
 
 **De omgekeerde waardering.** Ik reken terug welke aanname bij de huidige koers past. Ik houd alle andere aannames vast en los één variabele op, meestal de omzetgroei, met de functie Doelzoeken. Uit één koers kan ik niet tegelijk een unieke groei, marge en multiple afleiden, maar ik zie wel of de markt meer of minder inprijst dan het bedrijf historisch heeft laten zien.
 

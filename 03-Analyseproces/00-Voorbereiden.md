@@ -20,7 +20,7 @@ Ik weet wat er aan het eind van deze sessie op papier staat, ik werk in de goede
 
 ## Template en tabblad
 
-Geen eigen template. De incheck staat bovenaan het Word-document van de snelle analyse en bovenaan het tabblad Overzicht van de uitgebreide analyse. Bij een screeningronde schrijf ik haar op papier of bovenaan mijn notities; het screeningwerkboek houdt alleen de kandidaten bij.
+Geen eigen template. De incheck staat bovenaan het Word-document van de snelle analyse en bovenaan het document van de uitgebreide analyse. Bij een screeningronde schrijf ik haar op papier of bovenaan mijn notities; het screeningwerkboek houdt alleen de kandidaten bij.
 
 ## Prompts
 

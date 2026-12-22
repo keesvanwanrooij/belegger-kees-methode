@@ -12,7 +12,7 @@ Het afgeronde dossier met koopzone en verwacht rendement per scenario. De weekgr
 
 ## Template en tabblad
 
-`04-Uitgebreide-Analyse.xlsx`, tabblad Technisch en instap: notering, koersdatum, grafiekperiode, de indicator met instelling, de waarneming en de interpretatie in aparte kolommen, de zones, en hoe de koerscontext meeweegt met de waardering. `05-Portefeuille.xlsx`, tabblad Posities voor de positie zelf met these, verkoopregel en volgende gebeurtenis, tabblad Transacties voor elke aankoop en verkoop, tabblad Cash en inleg voor het geheel.
+Het werkboek van het bedrijf, tabblad besluit: de koopzone met rekendatum, mijn voorwaarden om te kopen, het cijfer dat ik volg, de verkoopregel en het kopen in delen. De grafiek lees ik in het hoofdstuk Technische analyse van het Word-document. `05-Portefeuille.xlsx`, tabblad Posities voor de positie zelf met these, verkoopregel en volgende gebeurtenis, tabblad Transacties voor elke aankoop en verkoop, tabblad Cash en inleg voor het geheel.
 
 ## Hoe ik beslis
 

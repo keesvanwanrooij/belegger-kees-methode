@@ -1,6 +1,6 @@
-# Templates: vijf Excel-werkboeken en drie Word-sjablonen
+# Templates: vier Excel-werkboeken en drie Word-sjablonen
 
-Dit zijn de bestanden waarin ik mijn methode uitvoer. Elk Excel-werkboek begint met een tabblad Lees mij dat zegt waar het bestand voor is, hoe je het gebruikt en wat de kleuren betekenen. De uitleg staat daar, niet boven de tabellen, zodat alleen de kopregel vastgezet hoeft te zijn. Het werkboek voor de snelle analyse is de uitzondering: daar staat de uitleg bovenaan het tabblad notes, want zo werk ik er zelf in.
+Dit zijn de bestanden waarin ik mijn methode uitvoer. Elk Excel-werkboek begint met een tabblad Lees mij dat zegt waar het bestand voor is, hoe je het gebruikt en wat de kleuren betekenen. De uitleg staat daar, niet boven de tabellen, zodat alleen de kopregel vastgezet hoeft te zijn. Het werkboek voor de aandelenanalyse is de uitzondering: daar staat de uitleg bovenaan het tabblad notes, want zo werk ik er zelf in.
 
 Ik kopieer een template naar mijn privé werkmap, geef de kopie de naam van het bedrijf of de ronde, en vul die kopie in. De templates hier blijven leeg.
 
@@ -10,14 +10,13 @@ Ik kopieer een template naar mijn privé werkmap, geef de kopie de naam van het 
 | --- | --- | --- | --- |
 | [01-Universum.xlsx](01-Universum.xlsx) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) | Eén rij per bedrijf met onderzoeksfase, reden om te volgen, gekoppelde koersdata, een mini-waardering en de koopzone bij mijn rendementseis; een overzicht met tellingen en signalen; een onderhoudslijst | Werkversie, formules gecontroleerd |
 | [02-Screening.xlsx](02-Screening.xlsx) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Kandidaten met ticker, DeGiro-code, land, screener, sector, industrie, businessmodel, reden, risico en omzetmodel, met marktgegevens via het gegevenstype Aandelen; wisselkoersen op Fiat; een automatisch overzicht op Ronde; de acht universums en drie landenlijsten uit de [screeners](../Screeners/screeners.md) | Werkversie, in gebruik bij de ronde van september 2026 |
-| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Vijf tabbladen. main heeft de koers en het aantal aandelen. financials heeft de prestatieparameters, de jaarrekening over acht kwartalen en tien boekjaren, de modelparameters, een forecast van tien jaar, de waardering en de omgekeerde DCF op de aangepaste vrije kasstroom. signalen volgt de signalen uit de pre-mortem per kwartaal, vragen houdt de onbeantwoorde vragen per groep bij, en notes is voor wat ik las en welke keuzes ik maakte | Werkversie, gemaakt uit het werkboek van mijn eerste echte snelle analyse (december 2026) |
-| [04-Uitgebreide-Analyse.xlsx](04-Uitgebreide-Analyse.xlsx) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) | Historie, ondernemingswaarde, drie scenario's, het model uit hoofdstuk 6.7, gevoeligheid, rode vlaggen, analisten, technisch en instap, controles | Werkversie, formules gecontroleerd |
+| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) en [stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) | Eén werkboek per bedrijf. Voor de snelle analyse: main met de koers en het aantal aandelen, financials met twintig kwartalen, tien boekjaren, een forecast van tien jaar, de waardering en de omgekeerde DCF, en verder signalen, vragen en notes. Voor de uitgebreide analyse: scenario's, concurrenten, management, rode vlaggen en besluit | Werkversie. De tabbladen voor de snelle analyse komen uit mijn eerste echte analyse (december 2026). De vijf voor de uitgebreide analyse zijn nieuw en alleen met testcijfers gecontroleerd |
 | [05-Portefeuille.xlsx](05-Portefeuille.xlsx) | [Stap 6](../../03-Analyseproces/06-Kopen-Aanhouden-Verkopen.md) | Posities met these, verkoopregel en signalen; transacties; cash en inleg | Werkversie, formules gecontroleerd |
 | [Snelle-Analyse.docx](Snelle-Analyse.docx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Mijn oordeel bij de snelle analyse: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, technische analyse, management, de zestien checks, pre-mortem en keuze | Werkversie |
 | [Blogpost.docx](Blogpost.docx) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De korte aandelenanalyse volgens de stappen van de snelle analyse: verhaal met conclusie, kerncijfers en zeven kopjes | Werkversie |
 | [Onderzoeksrapport.docx](Onderzoeksrapport.docx) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De acht hoofdstukken uit [hoofdstuk 9](../../02-Manifesto/09-Rapportage.md), een correctietabel en de publicatiecontrole | Werkversie |
 
-Werkversie betekent: de formules zijn in Excel doorgerekend en gecontroleerd met testcijfers, maar de bestanden zijn nog niet in een echte doorloop van de methode gebruikt. De snelle en de uitgebreide analyse tonen de echte jaartallen, zodat je bij elke kolom ziet over welk jaar het gaat. Ik verbeter ze aan de hand van die doorlopen, te beginnen met een uitgewerkt voorbeeld in mijn werkmap. Technische analyse is een tabblad in de uitgebreide analyse geworden; een apart bestand voor leren en begeleiding is er niet meer.
+Werkversie betekent: de formules zijn in Excel doorgerekend en gecontroleerd met testcijfers, maar de bestanden zijn nog niet in een echte doorloop van de methode gebruikt. De snelle en de uitgebreide analyse tonen de echte jaartallen, zodat je bij elke kolom ziet over welk jaar het gaat. Ik verbeter ze aan de hand van die doorlopen, te beginnen met een uitgewerkt voorbeeld in mijn werkmap. De snelle en de uitgebreide analyse staan sinds 22 december 2026 in één werkboek, want zo hoef ik geen cijfers over te nemen. Bestandsnummer 04 is daardoor vervallen.
 
 ## Wat alle werkboeken gemeen hebben
 
@@ -44,11 +43,13 @@ De snelle en de uitgebreide analyse rekenen met één valuta, want meestal is de
 
 ## Het model in de uitgebreide analyse
 
-Het tabblad Model volgt de indeling uit [hoofdstuk 6.7](../../02-Manifesto/06-DCF-Model.md): rij 3 de jaarnummers 0 tot en met 11, rij 4 de kalenderjaren, rij 5 de kasstroom voor de aandeelhouder per jaar, B8 de discount rate, B9 het interne rendement met IR en B10 de netto contante waarde met NHW. Daaronder staan de opbouw per jaar, de eindwaarde als exit P/E op de winst van jaar 11, de contante waarden, de koersruimte en de korting, de Gordon-controle en de drie scenario's naast elkaar.
+Het tabblad scenario's volgt de indeling uit [hoofdstuk 6.7](../../02-Manifesto/06-DCF-Model.md). Het midden haalt de omzet en de nettowinst uit mijn forecast in financials. Voor tegenvallend en gunstig vul ik per jaar de groei, de marge, de kasstroomconversie en het aantal aandelen in. Er is één discount rate voor alle drie.
 
-Het tabblad Controles bevat de vaste rekencontroles uit hoofdstuk 6: de reeks van min 100, tien keer 0 en 200 geeft 6,50 procent, drie keer je geld in tien jaar is 11,61 procent, en Gordon met nettowinst 10, conversie 0,6, groei 2 procent en discount rate 10 procent geeft een eindwaarde van 76,5 en een P/E van 7,65. Wijzig die rijen niet; ze laten zien dat het werkboek rekent zoals het hoofdstuk zegt.
+Onder de scenario's staan de waarde per aandeel, het rendement per jaar bij de huidige koers, de Gordon-controle, een tabel met vijf exit P/E's en vijf discount rates, en de omzetgroei die de koers inprijst. Helemaal onderaan staan elf controles, zoals of ik inkoop van eigen aandelen niet dubbel tel.
 
-De koopzone volgt uit de scenario's: de onderkant is de koers waarbij het tegenvallende scenario mijn rendementseis haalt, de bovenkant de koers waarbij het middenscenario dat doet. Het tabblad Technisch en instap neemt die twee getallen over en laat mij daar mijn eigen afweging naast zetten.
+Ik heb het tabblad gecontroleerd met het voorbeeld uit [hoofdstuk 6.10](../../02-Manifesto/06-DCF-Model.md#610-een-volledig-voorbeeld). Vul je die cijfers in, dan hoort er 10,37, 24,73 en 39,28 per aandeel uit te komen.
+
+De koopzone op het tabblad besluit volgt uit de scenario's. De onderkant is de koers waarbij het tegenvallende scenario mijn rendementseis haalt en de bovenkant is de koers waarbij het midden dat doet. Daaronder is ruimte voor mijn eigen afweging.
 
 ## Werk en controle
 
@@ -64,4 +65,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

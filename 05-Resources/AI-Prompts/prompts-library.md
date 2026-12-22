@@ -19,16 +19,26 @@ Ik gebruik één model per taak en controleer daarna zelf. Drie modellen naast e
 
 ## Het werkboek van de snelle analyse
 
-Bij de snelle analyse werk ik in één werkboek, gemaakt uit het [sjabloon](../Templates/03-Snelle-Analyse.xlsx), en één Word-document. Het werkboek heeft deze tabbladen:
+Per bedrijf werk ik in één werkboek, gemaakt uit het [sjabloon](../Templates/03-Snelle-Analyse.xlsx), en één Word-document. In de uitgebreide analyse ga ik in hetzelfde werkboek verder. Bij de snelle analyse vul ik deze tabbladen in:
 
 | Tabblad | Wat erin komt |
 | --- | --- |
 | main | De koers, het aantal aandelen en de marktkapitalisatie. De koers en het aantal aandelen komen uit het gegevenstype Aandelen van Excel. |
-| financials | De prestatieparameters, de resultatenrekening, de kasstroom en de balans over tien jaar, met de forecast, de waardering en de omgekeerde DCF. |
+| financials | De prestatieparameters, de resultatenrekening, de kasstroom en de balans over tien boekjaren en twintig kwartalen, met de forecast, de waardering en de omgekeerde DCF. |
 | signalen | De signalen uit de pre-mortem met hun drempel, per kwartaal bijgewerkt, en de maatstaven die het bestuur niet meer noemt. |
 | vragen | De onbeantwoorde vragen per groep, met de bron en de datum, de status, aan wie ik ze stel en het antwoord. |
 | notes | Wat ik las, welke bronnen ik koos en welke keuzes ik maakte, per onderwerp. |
 | Een extra tabblad | Een eigen berekening die niet in financials past, zoals een plafond in aantal vestigingen of de historische multiples. |
+
+De tabbladen voor de uitgebreide analyse staan er al in en blijven tot die tijd leeg:
+
+| Tabblad | Wat erin komt | Fase |
+| --- | --- | --- |
+| scenario's | Tegenvallend, midden en gunstig, met het rendement per jaar, de Gordon-controle, de gevoeligheid en de controles. Het midden komt uit de forecast in financials. | 9, 10 |
+| concurrenten | De cijfers van drie tot vijf concurrenten naast die van het bedrijf, en het bewijs dat ik buiten het bedrijf vond. | 5 |
+| management | Guidance en uitkomst, beloftes, waar het geld heen ging, de taal in acht calls en elke analist met zijn vragen. | 2, 3, 7 |
+| rode vlaggen | De controlelijst van 28 punten en de tien belangrijkste risico's uit het jaarverslag. | 6, 7, 8 |
+| besluit | Mijn idee in vijf zinnen, de koopzone, de voorwaarden om te kopen, het cijfer dat ik volg en mijn verkoopregel. | 11 |
 
 Notes en vragen houd ik bij terwijl ik onderzoek, van prompt 2.0 tot en met 2.9, en met een agent gebeurt dat na elk antwoord vanzelf. Na elk antwoord zet ik een gekozen bron of aanname in notes en de onbeantwoorde vragen in vragen. Elke prompt van stap 2 sluit daarom af met de kop Onbeantwoorde vragen, in dezelfde groepen als het tabblad: operationeel, financieel en cijfers, management en beloning, kapitaalallocatie, markt en concurrentie, en waardering. Is een vraag beantwoord, dan zet ik de status op beantwoord en schrijf ik het antwoord met de bron erbij. Aan het eind zie ik zo welke vragen nog open staan, en die bepalen waar mijn volgende twintig uur heen gaan.
 
@@ -97,7 +107,7 @@ In de uitgebreide analyse bouw je voort op de snelle analyse:
 
 Werk na elk antwoord in de snelle en de uitgebreide analyse mijn bestanden bij, zonder dat ik erom vraag:
 - Zet het antwoord onder dezelfde kop in het analysedocument van het bedrijf, boven Correcties van Kees. Verbeter een eerder antwoord dat door deze stap niet meer klopt, en zet erbij wat er veranderde.
-- Werk in het werkboek het tabblad van deze stap of fase bij. In de snelle analyse is dat financials, signalen of een extra tabblad.
+- Werk in het werkboek het tabblad van deze stap of fase bij. In de snelle analyse is dat financials, signalen of een extra tabblad. In de uitgebreide analyse is dat financials, scenario's, concurrenten, management, rode vlaggen of besluit.
 - Zet op vragen de nieuwe onbeantwoorde vragen in hun groep, dezelfde als onder ### Onbeantwoorde vragen in je antwoord. Loop daarna alle open vragen langs: geef een vraag die deze stap beantwoordt de status beantwoord of deels, met het antwoord en de bron, en voeg een dubbele vraag samen met de eerste.
 - Zet op notes de gekozen bronnen, de kerncijfers van deze stap en de keuzes die ik maakte.
 - Kun je mijn bestanden niet openen, sluit dan af met ### Voor het werkboek: per tabblad de regels die ik moet overnemen.
@@ -123,18 +133,18 @@ Maak na prompt 2.9 en mijn keuze het beleggingsrapport volgens prompt 2.11, zond
 | [2.9 Checks en keuze](#29-checks-en-keuze) | Stap 2, afsluiting | Hoofdstukken Checks en Keuze |
 | [2.10 Kandidaten vergelijken](#210-kandidaten-vergelijken) | Stap 2, meerdere kandidaten | De voorkeursvolgorde in het hoofdstuk Keuze |
 | [2.11 Beleggingsrapport](#211-beleggingsrapport) | Stap 2, na de keuze | Het rapport in Word en pdf in de map van het bedrijf |
-| [3.0 Startpunt en hefboom](#30-startpunt-en-hefboom) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), fase 0 | Invoer, Historie en de map Documents |
-| [3.1 Tien jaar en twintig kwartalen](#31-tien-jaar-en-twintig-kwartalen) | Stap 3, fase 1 | financials in het werkboek van de snelle analyse, en notes |
-| [3.2 Analisten, één voor één](#32-analisten-één-voor-één) | Stap 3, fase 2 | Analisten |
-| [3.3 Wat de markt gelooft en mijn onderzoeksvragen](#33-wat-de-markt-gelooft-en-mijn-onderzoeksvragen) | Stap 3, fase 3 | Analisten en de volgorde van mijn onderzoek |
-| [3.4 Bedrijfsmodel van binnen](#34-bedrijfsmodel-van-binnen) | Stap 3, fase 4 | Parameters |
-| [3.5 Markt en concurrenten van buitenaf](#35-markt-en-concurrenten-van-buitenaf) | Stap 3, fase 5 | Parameters |
-| [3.6 Alle toelichtingen bij de jaarrekening](#36-alle-toelichtingen-bij-de-jaarrekening) | Stap 3, fase 6 | EV en kapitaalstructuur en Rode vlaggen |
-| [3.7 Bestuur over vijf jaar](#37-bestuur-over-vijf-jaar) | Stap 3, fase 7 | Analisten en Rode vlaggen |
-| [3.8 Risico's en tegenbewijs](#38-risicos-en-tegenbewijs) | Stap 3, fase 8 | Rode vlaggen en de signalen |
-| [3.9 Waarderen](#39-waarderen) | Stap 3, fase 9 | Parameters, Model en Gevoeligheid |
-| [3.10 Model controleren](#310-model-controleren) | Stap 3, fase 10 | Controles |
-| [3.11 Koopzone en besluit](#311-koopzone-en-besluit) | Stap 3, fase 11 | Technisch en instap en de regel in het universum |
+| [3.0 Startpunt en hefboom](#30-startpunt-en-hefboom) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), fase 0 | financials, besluit en de map Documents |
+| [3.1 Tien jaar en twintig kwartalen](#31-tien-jaar-en-twintig-kwartalen) | Stap 3, fase 1 | financials en notes |
+| [3.2 Analisten, één voor één](#32-analisten-één-voor-één) | Stap 3, fase 2 | management |
+| [3.3 Wat de markt gelooft en mijn onderzoeksvragen](#33-wat-de-markt-gelooft-en-mijn-onderzoeksvragen) | Stap 3, fase 3 | management, en vragen met mijn onderzoeksvragen |
+| [3.4 Bedrijfsmodel van binnen](#34-bedrijfsmodel-van-binnen) | Stap 3, fase 4 | financials |
+| [3.5 Markt en concurrenten van buitenaf](#35-markt-en-concurrenten-van-buitenaf) | Stap 3, fase 5 | concurrenten |
+| [3.6 Alle toelichtingen bij de jaarrekening](#36-alle-toelichtingen-bij-de-jaarrekening) | Stap 3, fase 6 | rode vlaggen, en de looptijden van de schuld onderaan financials |
+| [3.7 Bestuur over vijf jaar](#37-bestuur-over-vijf-jaar) | Stap 3, fase 7 | management en rode vlaggen |
+| [3.8 Risico's en tegenbewijs](#38-risicos-en-tegenbewijs) | Stap 3, fase 8 | rode vlaggen en signalen |
+| [3.9 Waarderen](#39-waarderen) | Stap 3, fase 9 | scenario's |
+| [3.10 Model controleren](#310-model-controleren) | Stap 3, fase 10 | De controles onderaan scenario's |
+| [3.11 Koopzone en besluit](#311-koopzone-en-besluit) | Stap 3, fase 11 | besluit en de regel in het universum |
 | [5.1 Nieuws](#51-nieuws) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) en [stap 6](../../03-Analyseproces/06-Kopen-Aanhouden-Verkopen.md) | Universum en de signalen per positie |
 | [7.1 Rapport voorbereiden](#71-rapport-voorbereiden) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De outline van het rapport |
 | [7.2 Tweede lezer](#72-tweede-lezer) | Stap 7 | Mijn correctielijst voor publicatie |
@@ -239,7 +249,7 @@ Stap 6, forecast. Zoek eerst de guidance voor het lopende jaar. Leg mij daarna m
 Stap 7, omgekeerde DCF. Neem de aangepaste FCF van het lopende jaar als start. De ondernemingswaarde is de koers maal de verwaterde aandelen min de netto cash. Zoek de groei over tien jaar die deze waarde verklaart bij een discount rate van 10 procent en 2 procent eeuwige groei. Reken met de forecast ook de modelwaarde per aandeel uit. Zet de ingeprijsde groei naast de groei in de forecast en de historische groei.
 
 Zo vul je het werkboek:
-- Tien boekjaren en de laatste acht kwartalen of vier halfjaren. Is het bedrijf korter beursgenoteerd, neem dan elk jaar dat beschikbaar is.
+- Tien boekjaren en de laatste twintig kwartalen of tien halfjaren, met ook de kasstroom en de balans per periode. Is het bedrijf korter beursgenoteerd, neem dan elk jaar dat beschikbaar is.
 - Elk getal staat er één keer, en een tweede plek verwijst met een formule naar de eerste.
 - Een getal uit een bron is blauw, een berekening zwart en een aanname zwart op geel.
 - Bronnen en uitleg staan als opmerking in de cel.
@@ -459,7 +469,7 @@ Elke fase leest iets wat ik in de snelle analyse nog niet las:
 | Prompt | Wat ik al weet uit stap 2 | Wat ik nu ga doen |
 | --- | --- | --- |
 | 3.0 | De forecast en de modelwaarde | Uitrekenen welke aannames de waarde dragen |
-| 3.1 | Tien jaar en acht kwartalen aan cijfers | De tien jaar compleet maken, twintig kwartalen invullen en de omslagen verklaren |
+| 3.1 | Tien jaar en twintig kwartalen aan cijfers | De gaten vullen, alles narekenen en elke omslag verklaren |
 | 3.2 | Hoeveel analisten het bedrijf volgen | Elke analist leren kennen, met alle vragen uit acht calls |
 | 3.3 | Het negatieve verhaal uit de markt | De verwachting van de markt naast mijn forecast leggen en drie onderzoeksvragen kiezen |
 | 3.4 | Wat het bedrijf doet en hoe de omzet is opgebouwd | Uitzoeken wat een nieuwe klant of vestiging kost en oplevert |
@@ -485,6 +495,8 @@ Deel 2, documenten. Vul de map Documents aan met:
 - het laatste jaarverslag en de laatste call van drie tot vijf concurrenten.
 Controleer elk bestand en geef een tabel met wat er is en wat ontbreekt, met een link.
 
+Zet de koers, de modelwaarde en de datum van de snelle analyse op het tabblad besluit, want de forecast verandert in de fasen hierna.
+
 Deel 3, hefboom. Verander in mijn forecast één aanname tegelijk en houd de rest gelijk. Doe dat voor de omzetgroei per segment, de brutomarge, elke grote kostenpost, de belasting, de investeringen en het aantal aandelen. Reken elke aanname op twee manieren door: met twee procentpunt meer en minder, en met de slechtste en de beste waarde uit de eigen historie. Geef een tabel met de modelwaarde per aandeel, van het grootste naar het kleinste effect.
 
 Beantwoord daarna het volgende:
@@ -501,11 +513,11 @@ Begin je antwoord met ## Fase 0: startpunt en hefboom
 ### 3.1 Tien jaar en twintig kwartalen
 
 ```text
-Help mij tien jaar aan jaarcijfers en vijf jaar aan kwartaalcijfers compleet in mijn werkboek te zetten en te lezen. In mijn snelle analyse staan al tien boekjaren en acht kwartalen. Vul de gaten in de jaren en maak er twintig kwartalen van. Rapporteert het bedrijf per halfjaar, neem dan tien halfjaren. Is het bedrijf korter genoteerd, neem dan alles wat er is, ook uit het prospectus. Werk in twee stappen, doe één stap per antwoord en wacht tot ik "verder" typ.
+Help mij tien jaar aan jaarcijfers en vijf jaar aan kwartaalcijfers in mijn werkboek compleet te maken en te lezen. De meeste staan er al sinds mijn snelle analyse. Vul de gaten in de tien boekjaren en de twintig kwartalen. Rapporteert het bedrijf per halfjaar, neem dan tien halfjaren. Is het bedrijf korter genoteerd, neem dan alles wat er is, ook uit het prospectus. Werk in twee stappen, doe één stap per antwoord en wacht tot ik "verder" typ.
 
 Stap 1, invullen. Gebruik de jaarverslagen, kwartaalberichten en persberichten van het bedrijf. Download eerst wat nog ontbreekt.
 - Loop eerst de tien boekjaren na: welke cellen zijn leeg, en welke jaren zijn door een overname of nieuwe regels niet goed te vergelijken?
-- Vul per kwartaal dezelfde rijen als in mijn snelle analyse: de maatstaven van het bedrijf, de omzet per segment, de resultatenrekening, de kasstroom en de balans. Zet de oudere kwartalen links van de bestaande, op dezelfde rijen.
+- Vul per kwartaal dezelfde rijen als in mijn snelle analyse: de maatstaven van het bedrijf, de omzet per segment, de resultatenrekening, de kasstroom en de balans. Zoek ook de kwartalen die ik eerder overnam nog eens op in het verslag, met een steekproef van tien getallen.
 - Geeft een verslag alleen cijfers vanaf het begin van het boekjaar, trek dan het vorige kwartaalbericht ervan af. Reken het vierde kwartaal uit als het jaar min de eerste negen maanden. Dat zijn berekeningen, dus zwart.
 - Zijn cijfers later herzien, gebruik dan de nieuwste versie en zet de oude in een opmerking.
 - Controleer of vier kwartalen samen het jaar geven en of de balans sluit. Laat een ontbrekend getal leeg en noem het.
@@ -663,10 +675,11 @@ Stap 6, het oordeel. Beantwoord het volgende:
 - Welke schatting van het bestuur kan de winst het meest veranderen, en hoeveel?
 - Welke eenmalige posten komen steeds terug, en wat is de winst als ik ze als gewone kosten zie?
 - Welk deel van de investeringen is onderhoud en welk deel is groei?
+- Welk deel van de schuld moet binnen twee jaar worden terugbetaald? Zet de looptijden onderaan financials.
 - Hoeveel cash is echt vrij? Haal eraf wat geblokkeerd is, van klanten is of vastzit in een land of dochterbedrijf.
 - Wat moet het bedrijf de komende vijf jaar per jaar betalen aan schuld, leases en andere verplichtingen?
 - Houdt het bedrijf het vol als de omzet twee jaar achter elkaar 20 procent daalt? Reken de kasstroom en de schuldvoorwaarden door.
-- Welke punten van de controlelijst op het tabblad Rode vlaggen zijn in orde, verdacht of onbekend?
+- Welke punten van de controlelijst op het tabblad rode vlaggen zijn in orde, verdacht of onbekend?
 
 Sluit elke stap af met ### Wat opvalt en stap 6 ook met ### Antwoord op mijn onderzoeksvragen, ### Wat dit verandert in mijn forecast en ### Onbeantwoorde vragen, per groep.
 
@@ -743,9 +756,9 @@ Begin elk antwoord met ## Fase 8: risico's, stap [nummer]
 De regels en een volledig rekenvoorbeeld staan in [hoofdstuk 6](../../02-Manifesto/06-DCF-Model.md).
 
 ```text
-Help mij het bedrijf te waarderen met het winstmodel uit hoofdstuk 6 van de methode, met de forecast die ik in fase 4 tot en met 8 verbeterde. Werk in vier stappen, doe één stap per antwoord en wacht tot ik "verder" typ. Laat bij elke uitkomst de berekening zien.
+Help mij het bedrijf te waarderen met het winstmodel uit hoofdstuk 6 van de methode, met de forecast die ik in fase 4 tot en met 8 verbeterde. Werk in vier stappen, doe één stap per antwoord en wacht tot ik "verder" typ. Laat bij elke uitkomst de berekening zien en werk op het tabblad scenario's.
 
-Stap 1, het middenscenario. Geef eerst per aanname de grenzen: de eigen historie, de guidance met het gemiddelde verschil uit fase 7, het plafond en de beste volwassen concurrent. Stel daarna voor jaar 1 tot en met 11 voor: de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen.
+Stap 1, het middenscenario. De eerste tien jaar komen uit mijn forecast in financials, en jaar 11 vul je op scenario's in. Geef eerst per aanname de grenzen: de eigen historie, de guidance met het gemiddelde verschil uit fase 7, het plafond en de beste volwassen concurrent. Stel daarna voor jaar 1 tot en met 11 voor: de omzet, de nettowinstmarge, de kasstroomconversie en het aantal aandelen.
 - Onderbouw de conversie met de investeringen, de afschrijvingen en het werkkapitaal die bij de groei horen.
 - Tel inkoop van eigen aandelen één keer. Laat je het aantal aandelen dalen, haal het geld voor de inkoop dan van de kasstroom af.
 - Zet elke aanname die afwijkt van mijn snelle analyse in een tabel: oud, nieuw, de reden en het effect op de waarde.
@@ -753,7 +766,7 @@ Stap 1, het middenscenario. Geef eerst per aanname de grenzen: de eigen historie
 Stap 2, tegenvallend en gunstig. Verander vooral de aannames die de waarde dragen. Het tegenvallende scenario beschrijft wat er gebeurt als het belangrijkste risico uit fase 8 uitkomt, en het gunstige wat er gebeurt als mijn onderzoeksvragen goed uitvallen. Schrijf per scenario drie zinnen over wat er dan in het bedrijf gebeurt, en controleer of groei, marge en investeringen bij elkaar passen.
 
 Stap 3, discount rate en exit P/E.
-- Stel één discount rate tussen 8 en 12 procent voor en noem de risico's die nog niet in de scenario's zitten.
+- Stel één discount rate tussen 8 en 12 procent voor alle drie de scenario's voor en noem de risico's die nog niet in de scenario's zitten.
 - Geef het laagste, het middelste en het hoogste punt van de eigen P/E over vijf tot tien jaar, en de P/E van volwassen concurrenten met een groei zoals die van jaar 11.
 - Reken per scenario de P/E uit die bij Gordon Growth hoort, met 2 procent groei. Stel een exit P/E voor en leg het verschil uit.
 
@@ -803,7 +816,7 @@ Help mij mijn besluit over het bedrijf voor te bereiden. Gebruik alle fasen en d
 - Welk cijfer volg ik, bij welke drempel klopt mijn idee niet meer en wanneer komt het volgende bericht?
 - Wat pleit voor kopen, voor de watchlist en voor stoppen?
 
-Schrijf mijn idee op in vijf zinnen, zo dat ik het over een jaar kan controleren. Vul daarna het werkboek en de regel voor mijn universum in als voorstel. De keuze maak ik zelf.
+Schrijf mijn idee op in vijf zinnen, zo dat ik het over een jaar kan controleren. Vul daarna het tabblad besluit en de regel voor mijn universum in als voorstel. De keuze maak ik zelf.
 
 Sluit af met ### Onbeantwoorde vragen, per groep.
 
