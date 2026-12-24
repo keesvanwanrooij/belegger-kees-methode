@@ -549,7 +549,7 @@ Help mij elke analist te begrijpen die dit bedrijf volgt. Ik wil weten hoe hun m
 
 Stap 1, overzicht en rapporten.
 - Geef een tabel met alle analisten: naam, huis, volgt sinds, het laatste oordeel en koersdoel met datum, het vorige koersdoel, het aantal rapporten en het aantal vragen in de laatste acht calls. Zet de analist van wie het meeste te lezen is bovenaan.
-- Download de openbare rapporten van de laatste twee jaar naar Documents/Analisten. De naam is JJMMDD, analist en een korte titel in het Nederlands, zoals 260820 Song Jian Schaars luxe merk.pdf. Controleer in elk bestand de datum, de analist en het bedrijf.
+- Download de openbare rapporten van de laatste twee jaar naar Documents/Analisten. De naam is JJMMDD, huis, analist en een korte titel in het Nederlands, zoals 260820 Industrial Securities Song Jian Schaars luxe merk.pdf. Controleer in elk bestand de datum, de analist en het bedrijf.
 - Zeg per analist of je het hele model kunt lezen, een deel of alleen het koersdoel. Geef een link bij wat je niet kon downloaden.
 
 Stap 2, het onderzoek per analist. Lees eerst alle rapporten van deze analist en beantwoord dan het volgende:
