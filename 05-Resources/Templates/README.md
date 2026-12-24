@@ -43,7 +43,7 @@ De snelle en de uitgebreide analyse rekenen met één valuta, want meestal is de
 
 ## De analisten in de uitgebreide analyse
 
-Op het tabblad analisten staat bovenaan de lijst van iedereen die het bedrijf volgt. Daaronder is ruimte voor vijf analisten, elk in een eigen blok: wie het is, de verwachting naast mijn forecast, wat er in twee jaar veranderde, de vragen, de twijfel, de taal en mijn eigen vraag. Heb ik er meer nodig, dan kopieer ik een blok.
+Op het tabblad analisten staat bovenaan de lijst van iedereen die het bedrijf volgt. Daaronder is ruimte voor vijf analisten, elk in een eigen blok: wie het is, de verwachting naast mijn forecast, wat er in twee jaar veranderde, de vragen, de twijfel, de taal en wat ik zelf nog niet zag. Heb ik er meer nodig, dan kopieer ik een blok.
 
 ## Het model in de uitgebreide analyse
 

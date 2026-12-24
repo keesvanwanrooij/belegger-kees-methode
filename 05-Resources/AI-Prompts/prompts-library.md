@@ -535,7 +535,7 @@ Stap 2, lezen. Beantwoord het volgende:
 - Wat was de guidance per kwartaal en wat werd het?
 - Past het tempo van de laatste vier kwartalen bij het eerste jaar van mijn forecast?
 
-Geef een tijdlijn van de vijf belangrijkste omslagen: het kwartaal, het cijfer, de oorzaak en de vraag die ik daarover aan analisten, concurrenten of het bestuur wil stellen.
+Geef een tijdlijn van de vijf belangrijkste omslagen: het kwartaal, het cijfer, de oorzaak en de vraag die ik daarover aan concurrenten of het bestuur wil stellen.
 
 Sluit elke stap af met ### Wat opvalt en stap 2 ook met ### Wat dit verandert in mijn forecast en ### Onbeantwoorde vragen, per groep.
 
@@ -557,7 +557,6 @@ Stap 2, één analist per antwoord. Beantwoord het volgende:
 - Hoe veranderden het oordeel en het koersdoel in twee jaar, en liep dat voor of achter op de cijfers?
 - Hoe is het taalgebruik? Beschrijf het vaste patroon en wat er veranderde. Pas het metamodel uit NLP toe op de twee belangrijkste vragen of uitspraken: wat neemt de analist aan en wat blijft weg? Citeer maximaal twintig woorden per vraag.
 - Wat ziet deze analist dat ik nog niet zag, en welk onderwerp uit mijn hefboom ontbreekt?
-- Wat zou ik deze analist willen vragen?
 
 Sluit elke analist af met een profiel van vijf zinnen en wacht tot ik "verder" typ.
 
