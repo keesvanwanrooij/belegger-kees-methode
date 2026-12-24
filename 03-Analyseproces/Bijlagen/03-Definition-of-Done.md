@@ -14,7 +14,7 @@ Ik weet of ik moet stoppen. Blijft de kandidaat overeind, dan begrijp ik de eers
 
 De acht gebruikelijke onderdelen zijn gegevensoverzicht, lezen en overtypen, bedrijfsmodel, markt en groeiruimte, eerste waardering, prijs-kwaliteitafweging, technische analyse en bestuur. Na het overtypen staan de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom, een forecast en de omgekeerde DCF in het werkboek. Een belangrijke vroege bevinding kan verdere uitwerking overbodig maken.
 
-Ik sluit in het Word-document af met mijn afweging, belangrijkste onzekerheid, voorkeursvolgorde en volgende stap. Voor dieper onderzoek werk ik doorgaans een pre-mortem uit: een geloofwaardig bedacht verhaal waarin het tegenvalt, met gebeurtenis, periode, meetbaar gevolg en vroeg signaal.
+Ik sluit in `analyse.md` af met mijn afweging, belangrijkste onzekerheid, voorkeursvolgorde en volgende stap. Voor dieper onderzoek werk ik doorgaans een pre-mortem uit: een geloofwaardig bedacht verhaal waarin het tegenvalt, met gebeurtenis, periode, meetbaar gevolg en vroeg signaal.
 
 ## Uitgebreide analyse
 
@@ -58,4 +58,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

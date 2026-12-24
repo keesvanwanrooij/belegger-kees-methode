@@ -10,11 +10,11 @@ Per kandidaat kies ik tussen verder onderzoeken, later terugkomen of stoppen, me
 
 ## Wat ik klaarzet
 
-De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee kopieën: `Bedrijfsnaam.xlsx` en `Bedrijfsnaam-Snelle-Analyse.docx`. Daarnaast een schermafbeelding van de weekgrafiek. De verslagen haal ik in fase 0 op met prompt 2.0.
+De [voorbereiding](00-Voorbereiden.md) voor dit bedrijf, met de werkmap en twee bestanden: `Bedrijfsnaam.xlsx` en `analyse.md`. Daarnaast een schermafbeelding van de weekgrafiek. De verslagen haal ik in fase 0 op met prompt 2.0.
 
 ## Template en document
 
-Ik werk met één Excel-werkboek en één Word-document.
+Ik werk met één Excel-werkboek en één document in Markdown.
 
 **Excel: `03-Snelle-Analyse.xlsx`.** Bij de snelle analyse gebruik ik vijf tabbladen:
 
@@ -26,26 +26,26 @@ Ik werk met één Excel-werkboek en één Word-document.
 
 Heb ik voor de groeiruimte een eigen berekening nodig, zoals een plafond in aantal hotels of winkels, dan zet ik die op een extra tabblad.
 
-De andere vijf tabbladen, scenario's, concurrenten, management, rode vlaggen en besluit, zijn voor de [uitgebreide analyse](03-Uitgebreid-Analyseren.md). Die laat ik nu leeg.
+De andere zes tabbladen, scenario's, concurrenten, management, analisten, rode vlaggen en besluit, zijn voor de [uitgebreide analyse](03-Uitgebreid-Analyseren.md). Die laat ik nu leeg.
 
-**Word: `Snelle-Analyse.docx`.** Hierin schrijf ik mijn oordeel per onderwerp: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, technische analyse, management, checks, pre-mortem en keuze. De hoofdstukken hebben geen nummers.
+**Document: `analyse.md`.** Hierin staat alles over het bedrijf in één bestand. Bij de snelle analyse schrijf ik er mijn oordeel per onderwerp in: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, technische analyse, management, checks, pre-mortem en keuze. Daaronder komen later de uitgebreide analyse, de bronnenlijst en mijn correcties, zodat ik niet in losse bestanden hoef te zoeken. Werk je liever in Word, dan heeft het sjabloon [Snelle-Analyse.docx](../05-Resources/Templates/Snelle-Analyse.docx) dezelfde hoofdstukken.
 
 | Fase | Waar | Wat ik onderzoek | Checks |
 | --- | --- | --- | --- |
-| 0. Datasnapshot | Documents, main, Word | De verslagen van tien jaar, identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
+| 0. Datasnapshot | Documents, main, analyse.md | De verslagen van tien jaar, identiteit, boekhoudstandaard, valuta, koersdatum, verslagperiode, handelbaarheid, kerncijfers | 1 |
 | 1. Lezen en overtypen | financials, notes | Hoe het bedrijf zichzelf uitlegt, de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom en een eerste omgekeerde DCF | 8, 10 |
-| 2. Business model | Word | Verdienmodel in gewone taal, balans en financiering, winstgevendheid | 3, 6, 7 |
-| 3. Markt en groeiruimte | Word, eventueel een extra tabblad | Groeidragers, plafond, operationele hefboom, concurrentie | 2, 4 |
-| 4. Waardering | financials, Word | De forecast bijstellen, de omgekeerde DCF opnieuw, P/E zonder eenmalige posten, PEG en EV/FCF van sectorgenoten | 5, 10 |
-| 5. Prijs-kwaliteitmatrix | Word | De bear case van de markt, scores voor prijs en kwaliteit, vergelijking met andere kansen | 9, en vragen 11 tot en met 14 |
-| 6. Technische analyse | Word | Toppen en bodems op de weekgrafiek, steun en weerstand, Fibonacci 38,2 procent, een zone voor een hogere bodem | Geen |
-| 7. Management | Word | Beloftes tegenover resultaten, kapitaalallocatie, eigen belang, taal in de laatste call | Vragen 15 en 16 |
+| 2. Business model | analyse.md | Verdienmodel in gewone taal, balans en financiering, winstgevendheid | 3, 6, 7 |
+| 3. Markt en groeiruimte | analyse.md, eventueel een extra tabblad | Groeidragers, plafond, operationele hefboom, concurrentie | 2, 4 |
+| 4. Waardering | financials, analyse.md | De forecast bijstellen, de omgekeerde DCF opnieuw, P/E zonder eenmalige posten, PEG en EV/FCF van sectorgenoten | 5, 10 |
+| 5. Prijs-kwaliteitmatrix | analyse.md | De bear case van de markt, scores voor prijs en kwaliteit, vergelijking met andere kansen | 9, en vragen 11 tot en met 14 |
+| 6. Technische analyse | analyse.md | Toppen en bodems op de weekgrafiek, steun en weerstand, Fibonacci 38,2 procent, een zone voor een hogere bodem | Geen |
+| 7. Management | analyse.md | Beloftes tegenover resultaten, kapitaalallocatie, eigen belang, taal in de laatste call | Vragen 15 en 16 |
 
-In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en de zes aanvullende vragen onder elkaar. Elk krijgt een uitkomst (geen belemmering, belemmering, onbekend of niet van toepassing), een toelichting, een bron en het gevolg voor mijn afweging. Er komt geen totaalscore onder, want een belemmering bij check 6 weegt niet hetzelfde als een vraagteken bij vraag 13.
+In het hoofdstuk Checks zet ik de tien directe checks en de zes aanvullende vragen onder elkaar. Elk krijgt een uitkomst (geen belemmering, belemmering, onbekend of niet van toepassing), een toelichting, een bron en het gevolg voor mijn afweging. Er komt geen totaalscore onder, want een belemmering bij check 6 weegt niet hetzelfde als een vraagteken bij vraag 13.
 
 ## Hoe ik de fasen doe
 
-1. **Fase 0, datasnapshot.** Prompt 2.0 downloadt eerst de documenten van de laatste tien boekjaren en het lopende jaar naar de map Documents: jaarverslagen, kwartaal- of halfjaarberichten, persberichten, slides, scripts en transcripts. Ze komen van de website van het bedrijf, en wat daar ontbreekt van de toezichthouder of de beurs. De naam begint met het boekjaar en de periode, zoals `2025Q4 10-K annual report.pdf`, zodat ze op volgorde staan. Wat ik niet kan vinden, komt met een link in een tabel. Daarna vul ik main in met de koers en het aantal aandelen. In Word schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij. Ik schrijf ook op wat het bedrijf verwacht, wanneer de volgende cijfers komen, wie de grootste aandeelhouders zijn en welk nieuws er na het laatste verslag kwam.
+1. **Fase 0, datasnapshot.** Prompt 2.0 downloadt eerst de documenten van de laatste tien boekjaren en het lopende jaar naar de map Documents: jaarverslagen, kwartaal- of halfjaarberichten, persberichten, slides, scripts en transcripts. Ze komen van de website van het bedrijf, en wat daar ontbreekt van de toezichthouder of de beurs. De naam begint met het boekjaar en de periode, zoals `2025Q4 10-K annual report.pdf`, zodat ze op volgorde staan. Wat ik niet kan vinden, komt met een link in een tabel. Daarna vul ik main in met de koers en het aantal aandelen. In `analyse.md` schrijf ik de identiteit op: beurs, valuta, IFRS of US GAAP, boekjaar en de laatste verslagperiode, want die bepalen hoe ik de rest lees; zie [hoofdstuk 6](../02-Manifesto/06-DCF-Model.md). De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van het laatste verslag, en de waarde per aandeel met het verwaterde gewogen aantal van het laatste kwartaal. Een grote inkoop of uitgifte daarna noem ik erbij. Ik schrijf ook op wat het bedrijf verwacht, wanneer de volgende cijfers komen, wie de grootste aandeelhouders zijn en welk nieuws er na het laatste verslag kwam.
 2. **Fase 1, lezen en overtypen.** Dit is de grootste fase, want hier leer ik het bedrijf kennen. Prompt 2.1 vult het werkboek in zeven stappen: omzetmodel, resultatenrekening, kasstroom, balans, historische verhoudingen, forecast en omgekeerde DCF. Na elke stap controleer ik de getallen tegen het verslag en geef ik mijn feedback, want juist door dat controleren krijg ik gevoel voor het bedrijf. Pas daarna typ ik "verder". Een fout in het omzetmodel zit dan nog niet in de forecast. Het lezen doe ik zelf.
    - **Lezen.** De kwartaalberichten van de laatste twee jaar en de delen van het jaarverslag waarin het bedrijf zelf uitlegt wat het doet. In een 20-F zijn dat Item 4 en Item 5, in een 10-K Item 1 en Item 7, en in een Europees jaarverslag het bestuursverslag.
    - **De prestatieparameters overtypen.** Bovenaan financials zet ik de maatstaven waarmee het bedrijf zichzelf meet, per kwartaal en over tien jaar. Bij een hotelketen zijn dat het aantal hotels, de kamers, de prijs per kamer en de bezetting. Ik neem tien jaar, want dan zie ik ook hoe het bedrijf door een slechte periode kwam. Is het korter beursgenoteerd, dan neem ik elk jaar dat er is.
@@ -60,7 +60,7 @@ In het hoofdstuk Checks van het Word-document zet ik de tien directe checks en d
 6. **Fase 5, prijs-kwaliteitmatrix.** Ik zoek de bear case die de markt al heeft voordat ik er zelf een bedenk. Dan geef ik een score van 1 tot 10 voor kwaliteit (hoe goed is het bedrijf) en van 1 tot 10 voor prijs (hoe laag is de waardering tegenover de eigen historie en vergelijkbare bedrijven, waarbij een hoge score een lage prijs is). Een goed bedrijf kan duur zijn en een slecht bedrijf goedkoop, dus ik zoek de combinatie van twee hoge scores. De scores en de modelwaarde zet ik in mijn overzicht van de prijs-kwaliteitmatrix.
 7. **Fase 6, technische analyse.** Nu ik een modelwaarde heb, kijk ik naar het moment. Mijn doel is kopen op een hogere bodem. Op de weekgrafiek zoek ik de hogere en lagere toppen en bodems, steun en weerstand bij recente toppen en bodems, en het niveau van 38,2 procent van de laatste bodem naar de nieuwe top. Prompt 2.6 leest daarvoor mijn schermafbeelding van de grafiek. De uitkomst is een zone voor de volgende hogere bodem, wat die bevestigt en bij welke koers het patroon mislukt. Ligt de modelwaarde niet boven die zone, dan helpt een mooie grafiek mij niet.
 8. **Fase 7, management.** Ik vergelijk wat het bestuur drie tot vijf jaar geleden beloofde met wat er kwam. Daarna kijk ik naar inkoop, overnames en beloning, en ik lees de laatste call op wat er ontbreekt of verschuift.
-9. **Afsluiting.** In het Word-document vul ik de checks in en kies ik per kandidaat. Ik schrijf de voorkeursvolgorde op, de belangrijkste open vraag en de eerstvolgende stap. Voor de kandidaat die doorgaat schrijf ik de pre-mortem: het is drie jaar later en de belegging is tegengevallen, wat is er gebeurd en wat had ik eerder kunnen zien?
+9. **Afsluiting.** In `analyse.md` vul ik de checks in en kies ik per kandidaat. Ik schrijf de voorkeursvolgorde op, de belangrijkste open vraag en de eerstvolgende stap. Voor de kandidaat die doorgaat schrijf ik de pre-mortem: het is drie jaar later en de belegging is tegengevallen, wat is er gebeurd en wat had ik eerder kunnen zien?
 
 ## Prompts
 
@@ -72,11 +72,11 @@ Alle zestien, verdeeld over de fasen zoals in de tabel. Een belemmering bij een 
 
 ## Wat ik vastleg
 
-Het werkboek en het Word-document in de werkmap. In het [universumbestand](05-Universum-Bijhouden.md) zet ik de fase (uitgebreide analyse, later terugkomen met datum, of gestopt), de these in één zin, de belangrijkste open vraag en de volgende actie. Een kandidaat die stopt krijgt de reden erbij, want van een No Go zonder reden leer ik niets.
+Het werkboek en `analyse.md` in de werkmap. In het [universumbestand](05-Universum-Bijhouden.md) zet ik de fase (uitgebreide analyse, later terugkomen met datum, of gestopt), de these in één zin, de belangrijkste open vraag en de volgende actie. Een kandidaat die stopt krijgt de reden erbij, want van een No Go zonder reden leer ik niets.
 
 ## Wanneer de stap af is
 
-De [Definition of Done](Bijlagen/03-Definition-of-Done.md) voor de snelle analyse: ik begrijp de eerste kans en de belangrijkste belemmeringen genoeg om te kiezen waar mijn volgende twintig uur heen gaan. Ik heb de kandidaat vergeleken met de andere kansen en de keuze staat in het Word-document. Voor dieper onderzoek ligt er een pre-mortem.
+De [Definition of Done](Bijlagen/03-Definition-of-Done.md) voor de snelle analyse: ik begrijp de eerste kans en de belangrijkste belemmeringen genoeg om te kiezen waar mijn volgende twintig uur heen gaan. Ik heb de kandidaat vergeleken met de andere kansen en de keuze staat in `analyse.md`. Voor dieper onderzoek ligt er een pre-mortem.
 
 ## Hoe lang het duurt
 
@@ -90,4 +90,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

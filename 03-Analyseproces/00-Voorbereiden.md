@@ -12,7 +12,7 @@ Ik weet wat er aan het eind van deze sessie op papier staat, ik werk in de goede
 
 **De werkmap.** Voor elk bedrijf maak ik een map in mijn privé werkmap `Work-in-Progress` met de bedrijfsnaam, bijvoorbeeld `Work-in-Progress/Basic-Fit/`. Daar komen de ingevulde templates, de gedownloade bronnen en mijn notities. Een screeningronde krijgt een eigen map met de maand, bijvoorbeeld `Work-in-Progress/Screening 2026-10/`.
 
-**De templates.** Ik kopieer het lege template uit [Templates](../05-Resources/Templates/README.md) naar de werkmap en geef de kopie de bedrijfsnaam. Bij een snelle analyse zijn dat twee bestanden: `Basic-Fit.xlsx` voor de cijfers en `Basic-Fit-Snelle-Analyse.docx` voor mijn oordeel. Het lege template blijft leeg. In de kopie werk ik.
+**De templates.** Ik kopieer het lege template uit [Templates](../05-Resources/Templates/README.md) naar de werkmap en geef de kopie de bedrijfsnaam. Bij een snelle analyse werk ik met twee bestanden: `Basic-Fit.xlsx` voor de cijfers en `analyse.md` voor mijn oordeel. Dat tweede bestand maak ik zelf aan of laat ik door de agent maken, en het blijft bij de uitgebreide analyse in gebruik. Het lege template blijft leeg. In de kopie werk ik.
 
 **De bronnen.** Bij een screeningronde: de undercovered-lijst van Seeking Alpha, TradingView met de opgeslagen screeners, de investor-relationspagina's van de namen die ik bekijk, en een submap `Jaarverslagen/` in de map van de ronde voor de jaarverslagen die ik per industrie met AI wil vergelijken. Bij een snelle analyse: de investor-relationspagina van het bedrijf. Prompt 2.0 downloadt daar de jaarverslagen, kwartaal- of halfjaarberichten, persberichten, slides, scripts en transcripts van de laatste tien jaar. Bij een uitgebreide analyse komt daar het beloningsverslag bij, en wat er openbaar is over insidertransacties. Ik sla de bestanden op in de map Documents van het bedrijf. De naam begint met het boekjaar en de periode, zodat ik later weet wat ik heb gelezen.
 
@@ -20,7 +20,7 @@ Ik weet wat er aan het eind van deze sessie op papier staat, ik werk in de goede
 
 ## Template en tabblad
 
-Geen eigen template. De incheck staat bovenaan het Word-document van de snelle analyse en bovenaan het document van de uitgebreide analyse. Bij een screeningronde schrijf ik haar op papier of bovenaan mijn notities; het screeningwerkboek houdt alleen de kandidaten bij.
+Geen eigen template. De incheck staat in `analyse.md`, bovenaan het deel van de snelle of de uitgebreide analyse. Bij een screeningronde schrijf ik haar op papier of bovenaan mijn notities; het screeningwerkboek houdt alleen de kandidaten bij.
 
 ## Prompts
 
@@ -50,4 +50,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

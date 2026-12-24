@@ -11,15 +11,15 @@ Hierbij is een kortere prompt die nog steeds de belangrijkste informatie bevat b
 ## Zo gebruik ik ze
 
 1. Ik zet de projectinstructie hieronder in het gesprek, of plak hem boven de eerste prompt.
-2. Ik kopieer de prompt en vul de vierkante haken in.
-3. Het antwoord komt in mijn eigen document. Bij de snelle analyse is dat het Word-document, of bij een agent het markdownbestand `JJJJ-MM-DD-snelle-analyse.md`, en bij de uitgebreide analyse `JJJJ-MM-DD-uitgebreide-analyse.md`, onder het hoofdstuk met dezelfde naam als de kop. Een agent werkt dat document en het werkboek na elke stap zelf bij, want dat staat in de projectinstructie. Zie ik in de bron iets anders dan het model schreef, dan verbeter ik het daar meteen.
+2. Ik kopieer de prompt. De naam van het bedrijf vul ik alleen in waar een gesprek begint: 2.0, 3.0, 3.10, 7.1 en 7.2.
+3. Het antwoord komt in mijn eigen document. Dat is `analyse.md` in de map van het bedrijf, met de snelle analyse, de uitgebreide analyse en de bronnenlijst in één bestand. Elk antwoord krijgt daarin een hoofdstuk met dezelfde naam als de kop. Een agent werkt dat document en het werkboek na elke stap zelf bij, want dat staat in de projectinstructie. Zie ik in de bron iets anders dan het model schreef, dan verbeter ik het daar meteen.
 4. Moet ik drie keer hetzelfde verbeteren, dan pas ik de prompt aan.
 
 Ik gebruik één model per taak en controleer daarna zelf. Drie modellen naast elkaar leverden mij vooral meer tekst en meer fouten op. De zes cijfers die mijn waardering dragen controleer ik altijd bij de bron: omzet, winst, vrije kasstroom, koers, aantal aandelen en nettoschuld. Wat AI voor mij doet staat in [hoofdstuk 10](../../02-Manifesto/10-AI-Werkwijze.md), en het oordeel is van mij.
 
 ## Het werkboek van de snelle analyse
 
-Per bedrijf werk ik in één werkboek, gemaakt uit het [sjabloon](../Templates/03-Snelle-Analyse.xlsx), en één Word-document. In de uitgebreide analyse ga ik in hetzelfde werkboek verder. Bij de snelle analyse vul ik deze tabbladen in:
+Per bedrijf werk ik in één werkboek, gemaakt uit het [sjabloon](../Templates/03-Snelle-Analyse.xlsx), en één document, `analyse.md`. In de uitgebreide analyse ga ik in dezelfde twee bestanden verder. Bij de snelle analyse vul ik deze tabbladen in:
 
 | Tabblad | Wat erin komt |
 | --- | --- |
@@ -36,7 +36,8 @@ De tabbladen voor de uitgebreide analyse staan er al in en blijven tot die tijd 
 | --- | --- | --- |
 | scenario's | Tegenvallend, midden en gunstig, met het rendement per jaar, de Gordon-controle, de gevoeligheid en de controles. Het midden komt uit de forecast in financials. | 9, 10 |
 | concurrenten | De cijfers van drie tot vijf concurrenten naast die van het bedrijf, en het bewijs dat ik buiten het bedrijf vond. | 5 |
-| management | Guidance en uitkomst, beloftes, waar het geld heen ging, de taal in acht calls en elke analist met zijn vragen. | 2, 3, 7 |
+| management | Guidance en uitkomst, beloftes, waar het geld heen ging, de taal in acht calls en de verwachting van analisten naast mijn forecast. | 3, 7 |
+| analisten | De lijst van alle analisten, en een blok voor elk van de vijf die ik helemaal leer kennen. | 2 |
 | rode vlaggen | De controlelijst van 28 punten en de tien belangrijkste risico's uit het jaarverslag. | 6, 7, 8 |
 | besluit | Mijn idee in vijf zinnen, de koopzone, de voorwaarden om te kopen, het cijfer dat ik volg en mijn verkoopregel. | 11 |
 
@@ -69,9 +70,9 @@ De checks 1 tot en met 10 zijn de directe checks en 11 tot en met 16 de aanvulle
 
 ## Chatbot of AI coding agent
 
-De prompts werken in een gewone chatbot, zoals ChatGPT, Claude of Gemini. Dan zet ik de projectinstructie erboven en plak ik de prompts één voor één. De tabellen en antwoorden zet ik zelf in mijn werkboek en mijn Word-document. Prompt 2.1 gaat in zeven stappen, want een chatbot kan anders tegen zijn limiet aanlopen. Na elke stap bekijk ik het deel in mijn werkboek en typ ik "verder".
+De prompts werken in een gewone chatbot, zoals ChatGPT, Claude of Gemini. Dan zet ik de projectinstructie erboven en plak ik de prompts één voor één. De tabellen en antwoorden zet ik zelf in mijn werkboek en in `analyse.md`. Prompt 2.1 gaat in zeven stappen, want een chatbot kan anders tegen zijn limiet aanlopen. Na elke stap bekijk ik het deel in mijn werkboek en typ ik "verder".
 
-Zelf werk ik het liefst met Claude Code. Dat is een AI coding agent die in een map op mijn computer werkt. Ik open hem in de map van deze methode, en daarin staat ook mijn eigen werkmap met per bedrijf de verslagen, het werkboek en het Word-document. De agent leest dan zelf de hoofdstukken, de templates en de verslagen. Ik hoef niets te plakken, en in fase 1 zet de agent de cijfers meteen in mijn werkboek in plaats van in een tabel. Met Codex van OpenAI zou dit op dezelfde manier moeten werken, maar dat heb ik zelf niet getest.
+Zelf werk ik het liefst met Claude Code. Dat is een AI coding agent die in een map op mijn computer werkt. Ik open hem in de map van deze methode, en daarin staat ook mijn eigen werkmap met per bedrijf de verslagen, het werkboek en `analyse.md`. De agent leest dan zelf de hoofdstukken, de templates en de verslagen. Ik hoef niets te plakken, en in fase 1 zet de agent de cijfers meteen in mijn werkboek in plaats van in een tabel. Met Codex van OpenAI zou dit op dezelfde manier moeten werken, maar dat heb ik zelf niet getest.
 
 Wil je het zelf proberen, kopieer dan deze repository naar je computer en maak er een werkmap in die niet mee naar GitHub gaat. Maak daar per bedrijf een map in. Met prompt 2.0 downloadt de agent de verslagen naar de map Documents van het bedrijf. Het bestand [AGENTS.md](../../AGENTS.md) vertelt een agent waar hij moet beginnen, en daarna vraag je hem om de prompts van deze pagina in de map van het bedrijf uit te voeren.
 
@@ -106,8 +107,8 @@ In de uitgebreide analyse bouw je voort op de snelle analyse:
 - Reken elke belangrijke bevinding door: de oude aanname, de nieuwe, de reden en het effect op de modelwaarde per aandeel.
 
 Werk na elk antwoord in de snelle en de uitgebreide analyse mijn bestanden bij, zonder dat ik erom vraag:
-- Zet het antwoord onder dezelfde kop in het analysedocument van het bedrijf, boven Correcties van Kees. Verbeter een eerder antwoord dat door deze stap niet meer klopt, en zet erbij wat er veranderde.
-- Werk in het werkboek het tabblad van deze stap of fase bij. In de snelle analyse is dat financials, signalen of een extra tabblad. In de uitgebreide analyse is dat financials, scenario's, concurrenten, management, rode vlaggen of besluit.
+- Zet het antwoord onder dezelfde kop in analyse.md in de map van het bedrijf, boven de bronnenlijst. Alles over het bedrijf staat in dat ene bestand: de snelle analyse, de uitgebreide analyse, de bronnenlijst en onderaan Correcties van Kees. Vul de bronnenlijst aan met wat je las. Verbeter een eerder antwoord dat door deze stap niet meer klopt, en zet erbij wat er veranderde.
+- Werk in het werkboek het tabblad van deze stap of fase bij. In de snelle analyse is dat financials, signalen of een extra tabblad. In de uitgebreide analyse is dat financials, scenario's, concurrenten, management, analisten, rode vlaggen of besluit.
 - Zet op vragen de nieuwe onbeantwoorde vragen in hun groep, dezelfde als onder ### Onbeantwoorde vragen in je antwoord. Loop daarna alle open vragen langs: geef een vraag die deze stap beantwoordt de status beantwoord of deels, met het antwoord en de bron, en voeg een dubbele vraag samen met de eerste.
 - Zet op notes de gekozen bronnen, de kerncijfers van deze stap en de keuzes die ik maakte.
 - Kun je mijn bestanden niet openen, sluit dan af met ### Voor het werkboek: per tabblad de regels die ik moet overnemen.
@@ -443,7 +444,7 @@ Begin je antwoord met # Volgorde kandidaten, [datum]
 ### 2.11 Beleggingsrapport
 
 ```text
-Maak van mijn snelle analyse van [bedrijf] een beleggingsrapport in Word en pdf, als [ticker] snelle analyse in de map van het bedrijf. Gebruik alleen wat in mijn analysedocument en mijn werkboek staat, met mijn keuze uit 2.9, en schrijf in mijn ik-vorm.
+Maak van mijn snelle analyse een beleggingsrapport in Word en pdf, in de map van het bedrijf en met de ticker en snelle analyse als naam. Gebruik alleen wat in analyse.md en mijn werkboek staat, met mijn keuze uit 2.9, en schrijf in mijn ik-vorm.
 
 Houd deze opbouw aan:
 - Voorblad: het bedrijf, een ondertitel van één zin, en een tabel met aandeel, rekendatum, koers, auteur, mijn positie en status werkversie.
@@ -544,29 +545,30 @@ Begin elk antwoord met ## Fase 1: tien jaar en twintig kwartalen, stap [nummer]
 ### 3.2 Analisten, één voor één
 
 ```text
-Help mij elke analist te leren kennen die [bedrijf] volgt, want zij stellen de vragen waarop de markt let. Gebruik de omslagen uit fase 1, de transcripts van de laatste acht calls, de pagina voor beleggers en openbare publicaties en interviews. Houd het bij beroepsmatige informatie. Zeg alleen iets over gestelde vragen uit een transcript dat je hebt gelezen.
+Help mij de analisten te leren kennen die dit bedrijf volgen, want zij stellen de vragen waarop de markt let. Gebruik de omslagen uit fase 1, de transcripts van de laatste acht calls, openbare rapporten en samenvattingen daarvan, en interviews. Houd het bij beroepsmatige informatie. Schrijf een vraag alleen aan een analist toe als je het transcript hebt gelezen. Zijn er geen transcripts, haal de twijfel van de analist dan uit de rapporten en zeg dat erbij.
 
-Stap 1, de lijst. Geef een tabel met elke analist: naam, huis, in welke van de acht calls de analist sprak, het aantal vragen, en het laatste oordeel en koersdoel met datum. Zet de analist met de meeste vragen bovenaan. Wacht daarna tot ik "verder" typ.
+Stap 1, de lijst. Geef een tabel met elke analist: naam, huis, volgt sinds, het aantal vragen in acht calls, en het laatste oordeel en koersdoel met datum. Zet de analist met de meeste vragen bovenaan, of zonder transcripts de analist van wie het meeste te lezen is. Stel de vijf voor die ik helemaal moet leren kennen, en zeg waarom. Wacht tot ik "verder" typ.
 
-Daarna één analist per antwoord. Beantwoord per analist het volgende:
-- Wie is het? Geef de functie, de loopbaan en opleiding voor zover openbaar, de sector, sinds wanneer de analist dit bedrijf volgt en welke andere bedrijven de analist volgt.
-- Welke vragen stelde de analist? Geef alle vragen in een tabel: datum, onderwerp, de vraag in één zin, naar welk cijfer de analist zoekt, of er een duidelijk antwoord kwam en of de analist doorvroeg.
-- Welk model zit achter die vragen? Leg uit welke aanname de analist probeert in te vullen en waar de twijfel zit.
-- Hoe veranderde het oordeel of het koersdoel in twee jaar, en liep dat voor of achter op de cijfers?
-- Hoe is het taalgebruik? Beschrijf eerst het vaste patroon en daarna wat scherper, vager of anders werd. Pas het metamodel uit NLP toe op de twee belangrijkste vragen: wat neemt de analist aan en wat blijft weg? Citeer maximaal twintig woorden per vraag.
-- Wat ziet deze analist dat ik nog niet zag, en wat vraagt de analist nooit terwijl mijn model het nodig heeft?
+Stap 2, één analist per antwoord. Beantwoord het volgende:
+- Wie is het? Geef de functie, de loopbaan en opleiding voor zover openbaar, en welke andere bedrijven de analist volgt.
+- Wat vraagt de analist? Geef alle vragen in een tabel: datum, onderwerp, de vraag in één zin, naar welk cijfer de analist zoekt, of er een duidelijk antwoord kwam en of de analist doorvroeg.
+- Wat verwacht de analist? Zet omzet, marge, winst per aandeel en de gebruikte P/E of discount rate naast mijn forecast. Waar zit het grootste verschil, en wie heeft het beste bewijs?
+- Welke aanname probeert de analist in te vullen, en waar zit de twijfel?
+- Hoe veranderden het oordeel en het koersdoel in twee jaar, en liep dat voor of achter op de cijfers?
+- Hoe is het taalgebruik? Beschrijf het vaste patroon en wat er veranderde. Pas het metamodel uit NLP toe op de twee belangrijkste vragen of uitspraken: wat neemt de analist aan en wat blijft weg? Citeer maximaal twintig woorden per vraag.
+- Wat ziet deze analist dat ik nog niet zag, en welk onderwerp uit mijn hefboom ontbreekt?
 - Wat zou ik deze analist willen vragen?
 
 Sluit elke analist af met een profiel van vijf zinnen en wacht tot ik "verder" typ.
 
-Vergelijk na de laatste analist alle profielen in één tabel. Welke aanname delen ze, waarover verschillen ze, wie kent het bedrijf het best en welk onderwerp uit mijn hefboom vroeg niemand? Geef ook wie de laatste twee jaar stopte of begon met volgen.
+Stap 3, vergelijken. Zet alle profielen in één tabel. Welke aanname delen ze, waarover verschillen ze, wie kent het bedrijf het best en welk onderwerp uit mijn hefboom noemt niemand? Geef ook wie de laatste twee jaar stopte of begon met volgen.
 
-Sluit af met ### Onbeantwoorde vragen, per groep.
+Sluit elk antwoord af met ### Onbeantwoorde vragen, per groep.
 
 Begin elk antwoord met ## Fase 2: analisten, [naam of onderdeel]
 ```
 
-Zijn er geen transcripts, dan gebruik ik rapporten en citaten die openbaar zijn. Bij een bedrijf met meer dan tien analisten doe ik de vijf met de meeste vragen helemaal en de rest alleen in de tabel. Een vraag die niemand op een call stelt kan een analist nog wel zelf hebben uitgezocht. Welke informatie ik verzamel staat bij [analistenonderzoek](../Analistenonderzoek.md).
+Een vraag die niemand op een call stelt, kan een analist nog wel zelf hebben uitgezocht. De lijst en de vijf analisten staan op het tabblad analisten, elk in een eigen blok. Wil ik er meer leren kennen, dan kopieer ik een blok. Welke informatie ik verzamel staat bij [analistenonderzoek](../Analistenonderzoek.md).
 
 ### 3.3 Wat de markt gelooft en mijn onderzoeksvragen
 
@@ -877,4 +879,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

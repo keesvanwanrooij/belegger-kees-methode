@@ -19,7 +19,7 @@ Ik werk met twee fasen waarin ik gegevens verzamel en het bedrijf leer kennen, e
 | 6. Technische analyse | De trend op de weekgrafiek, steun en weerstand, en waar een hogere bodem kan ontstaan | Geen |
 | 7. Management | Kapitaalallocatie, eigen belang en openbare communicatie | Vragen 15 en 16 |
 
-De cijfers staan in één Excel-werkboek en mijn oordeel per onderwerp schrijf ik in één Word-document. Hoe dat eruitziet staat in [stap 2 van het analyseproces](../03-Analyseproces/02-Snel-Analyseren.md).
+De cijfers staan in één Excel-werkboek en mijn oordeel per onderwerp schrijf ik in één document, `analyse.md`. Hoe dat eruitziet staat in [stap 2 van het analyseproces](../03-Analyseproces/02-Snel-Analyseren.md).
 
 Er staat geen kolom met fasen die automatisch beslissen. Het gaat om het totaalbeeld. Als één onderwerp een groot probleem oplevert, kan dat voldoende reden zijn om te stoppen. Een andere uitkomst kan aanleiding zijn om een bedrijf te blijven volgen.
 
@@ -147,6 +147,8 @@ Bijgewerkt op 15 december 2026: fase 1 gaat in zeven stappen met een controle na
 
 De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en vormt geen persoonlijk beleggingsadvies. Beleggen brengt risico's met zich mee. De waarde van beleggingen kan fluctueren en je kunt je inleg verliezen. Resultaten uit het verleden bieden geen garantie voor de toekomst. Raadpleeg een erkende financieel adviseur voor advies op maat. Belegger Kees is geen geregistreerde beleggingsonderneming bij de AFM.
 
+Bijgewerkt op 24 december 2026: mijn oordeel staat nu in één Markdown-bestand, samen met de uitgebreide analyse en de bronnenlijst.
+
 ---
 
-Bijgewerkt: 15 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

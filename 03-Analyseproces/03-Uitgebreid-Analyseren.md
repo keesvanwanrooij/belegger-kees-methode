@@ -10,10 +10,10 @@ Een dossier waarmee ik mijn verwachting kan uitleggen en verdedigen, met drie sc
 
 ## Wat ik klaarzet
 
-- Mijn afgeronde snelle analyse, met het werkboek en de open vragen. Ik werk in hetzelfde werkboek verder, want de tien boekjaren, de twintig kwartalen en mijn forecast staan er al in.
+- Mijn afgeronde snelle analyse, met het werkboek, `analyse.md` en de open vragen. Ik werk in dezelfde twee bestanden verder, want de tien boekjaren, de twintig kwartalen en mijn forecast staan er al in.
 - De verslagen uit fase 0 van de snelle analyse. In fase 0 hieronder vul ik ze aan met de kwartaalberichten van vijf jaar, het beloningsverslag, de leningovereenkomsten, de laatste acht calls en de verslagen van drie tot vijf concurrenten.
 
-De tabbladen scenario's, concurrenten, management, rode vlaggen en besluit zijn dan nog leeg. Die vul ik in deze stap. Is het werkboek ouder dan 22 december 2026, dan voeg ik ze eerst toe uit het [template](../05-Resources/Templates/README.md).
+De tabbladen scenario's, concurrenten, management, analisten, rode vlaggen en besluit zijn dan nog leeg. Die vul ik in deze stap. Is het werkboek ouder dan 24 december 2026, dan voeg ik ze eerst toe uit het [template](../05-Resources/Templates/README.md).
 
 ## De fasen
 
@@ -23,7 +23,7 @@ Het nummer van de fase is het nummer van [de prompt](../05-Resources/AI-Prompts/
 | --- | --- | --- | --- | --- |
 | 0. Startpunt en hefboom | 3.0 | Welke twee of drie aannames dragen de waarde? | financials, besluit | 1 |
 | 1. Tien jaar en twintig kwartalen | 3.1 | Wanneer sloeg de groei of de marge om, en waardoor? | financials, notes | 2 |
-| 2. Analisten, één voor één | 3.2 | Wie volgt dit aandeel en wat proberen ze te begrijpen? | management | 3 |
+| 2. Analisten, één voor één | 3.2 | Wie volgt dit aandeel en wat proberen ze te begrijpen? | analisten | 3 |
 | 3. Wat de markt gelooft | 3.3 | Waar wijk ik af, en welke drie vragen zoek ik uit? | management, vragen | 1 |
 | 4. Bedrijfsmodel | 3.4 | Wat kost groei en wat levert die op? | financials | 3 |
 | 5. Markt en concurrenten | 3.5 | Kan het bedrijf zijn plek houden? | concurrenten | 3 |
@@ -52,7 +52,7 @@ Ik doe dit vóór de analisten, want dan begrijp ik hun vragen beter. Ik zie dan
 
 ### Fase 2. Analisten, één voor één
 
-Ik maak een lijst van alle analisten en leer ze daarna één voor één kennen. Per analist lees ik alle vragen uit de laatste acht calls. Zo zie ik welk model de analist probeert in te vullen en waar die over twijfelt. Een goede vraag van een analist neem ik over in mijn eigen onderzoek.
+Ik maak een lijst van alle analisten en leer er daarna vijf één voor één kennen. Per analist lees ik alle vragen uit de laatste acht calls en leg ik de verwachting naast mijn forecast. Zo zie ik welk model de analist probeert in te vullen en waar die over twijfelt. Bij kleine of buitenlandse bedrijven zijn er vaak geen transcripts. Dan lees ik de rapporten die openbaar zijn. Een goede vraag van een analist neem ik over in mijn eigen onderzoek.
 
 Ik gebruik alleen openbare, beroepsmatige informatie. Wat ik wel en niet verzamel staat bij [analistenonderzoek](../05-Resources/Analistenonderzoek.md).
 
@@ -107,9 +107,9 @@ Alle [zestien checks](Bijlagen/02-NoGo-Checks.md) opnieuw in fase 11, nu met bew
 
 ## Wat ik vastleg
 
-- Alle antwoorden in één document, `JJJJ-MM-DD-uitgebreide-analyse.md` of een Word-document, met een hoofdstuk per fase.
+- Alle antwoorden in `analyse.md`, onder de snelle analyse, met een hoofdstuk per fase.
 - De cijfers, de scenario's en de koopzone met rekendatum in het werkboek, met de reden voor mijn discount rate en exit P/E.
-- Een bronnenlijst met publicatiedatum, verslagperiode en vindplaats. Een samenvatting telt niet als het document zelf.
+- Een bronnenlijst onderaan `analyse.md`, met publicatiedatum, verslagperiode en vindplaats. Een samenvatting telt niet als het document zelf.
 - In het [universumbestand](05-Universum-Bijhouden.md) na elke fase de belangrijkste open vraag en de volgende actie. Na fase 11 ook de koopzone, het verwachte rendement en het cijfer dat ik volg.
 
 ## Wanneer de stap af is
@@ -128,4 +128,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

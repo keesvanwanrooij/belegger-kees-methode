@@ -10,9 +10,9 @@ Ik kopieer een template naar mijn privé werkmap, geef de kopie de naam van het 
 | --- | --- | --- | --- |
 | [01-Universum.xlsx](01-Universum.xlsx) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) | Eén rij per bedrijf met onderzoeksfase, reden om te volgen, gekoppelde koersdata, een mini-waardering en de koopzone bij mijn rendementseis; een overzicht met tellingen en signalen; een onderhoudslijst | Werkversie, formules gecontroleerd |
 | [02-Screening.xlsx](02-Screening.xlsx) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Kandidaten met ticker, DeGiro-code, land, screener, sector, industrie, businessmodel, reden, risico en omzetmodel, met marktgegevens via het gegevenstype Aandelen; wisselkoersen op Fiat; een automatisch overzicht op Ronde; de acht universums en drie landenlijsten uit de [screeners](../Screeners/screeners.md) | Werkversie, in gebruik bij de ronde van september 2026 |
-| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) en [stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) | Eén werkboek per bedrijf. Voor de snelle analyse: main met de koers en het aantal aandelen, financials met twintig kwartalen, tien boekjaren, een forecast van tien jaar, de waardering en de omgekeerde DCF, en verder signalen, vragen en notes. Voor de uitgebreide analyse: scenario's, concurrenten, management, rode vlaggen en besluit | Werkversie. De tabbladen voor de snelle analyse komen uit mijn eerste echte analyse (december 2026). De vijf voor de uitgebreide analyse zijn nieuw en alleen met testcijfers gecontroleerd |
+| [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) en [stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) | Eén werkboek per bedrijf. Voor de snelle analyse: main met de koers en het aantal aandelen, financials met twintig kwartalen, tien boekjaren, een forecast van tien jaar, de waardering en de omgekeerde DCF, en verder signalen, vragen en notes. Voor de uitgebreide analyse: scenario's, concurrenten, management, analisten, rode vlaggen en besluit | Werkversie. De tabbladen voor de snelle analyse komen uit mijn eerste echte analyse (december 2026). De zes voor de uitgebreide analyse zijn nieuw en alleen met testcijfers gecontroleerd |
 | [05-Portefeuille.xlsx](05-Portefeuille.xlsx) | [Stap 6](../../03-Analyseproces/06-Kopen-Aanhouden-Verkopen.md) | Posities met these, verkoopregel en signalen; transacties; cash en inleg | Werkversie, formules gecontroleerd |
-| [Snelle-Analyse.docx](Snelle-Analyse.docx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Mijn oordeel bij de snelle analyse: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, technische analyse, management, de zestien checks, pre-mortem en keuze | Werkversie |
+| [Snelle-Analyse.docx](Snelle-Analyse.docx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) | Mijn oordeel bij de snelle analyse: incheck, datasnapshot, business model, markt en groeiruimte, waardering, prijs-kwaliteitmatrix, technische analyse, management, de zestien checks, pre-mortem en keuze. Zelf schrijf ik dit in `analyse.md`, en dit sjabloon is er voor wie liever in Word werkt | Werkversie |
 | [Blogpost.docx](Blogpost.docx) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De korte aandelenanalyse volgens de stappen van de snelle analyse: verhaal met conclusie, kerncijfers en zeven kopjes | Werkversie |
 | [Onderzoeksrapport.docx](Onderzoeksrapport.docx) | [Stap 7](../../03-Analyseproces/07-Rapporteren-Publiceren.md) | De acht hoofdstukken uit [hoofdstuk 9](../../02-Manifesto/09-Rapportage.md), een correctietabel en de publicatiecontrole | Werkversie |
 
@@ -41,6 +41,10 @@ Koers, marktkapitalisatie en koers-winstverhouding zijn invoercellen die ik zelf
 
 De snelle en de uitgebreide analyse rekenen met één valuta, want meestal is de koers in dezelfde valuta als het jaarverslag. De bedragen staan in de eenheid die ik kies, duizenden of miljoenen. Het aantal aandelen staat in dezelfde eenheid, zodat winst per aandeel vanzelf klopt.
 
+## De analisten in de uitgebreide analyse
+
+Op het tabblad analisten staat bovenaan de lijst van iedereen die het bedrijf volgt. Daaronder is ruimte voor vijf analisten, elk in een eigen blok: wie het is, de verwachting naast mijn forecast, wat er in twee jaar veranderde, de vragen, de twijfel, de taal en mijn eigen vraag. Heb ik er meer nodig, dan kopieer ik een blok.
+
 ## Het model in de uitgebreide analyse
 
 Het tabblad scenario's volgt de indeling uit [hoofdstuk 6.7](../../02-Manifesto/06-DCF-Model.md). Het midden haalt de omzet en de nettowinst uit mijn forecast in financials. Voor tegenvallend en gunstig vul ik per jaar de groei, de marge, de kasstroomconversie en het aantal aandelen in. Er is één discount rate voor alle drie.
@@ -65,4 +69,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
