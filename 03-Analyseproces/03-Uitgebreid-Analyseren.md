@@ -23,7 +23,7 @@ Het nummer van de fase is het nummer van [de prompt](../05-Resources/AI-Prompts/
 | --- | --- | --- | --- | --- |
 | 0. Startpunt en hefboom | 3.0 | Welke twee of drie aannames dragen de waarde? | financials, besluit | 1 |
 | 1. Tien jaar en twintig kwartalen | 3.1 | Wanneer sloeg de groei of de marge om, en waardoor? | financials, notes | 2 |
-| 2. Analisten, één voor één | 3.2 | Wie volgt dit aandeel en wat proberen ze te begrijpen? | analisten | 3 |
+| 2. Analisten, één voor één | 3.2 | Hoe werkt het model van elke analist, en wat mist er in dat van mij? | analisten | 3 |
 | 3. Wat de markt gelooft | 3.3 | Waar wijk ik af, en welke drie vragen zoek ik uit? | management, vragen | 1 |
 | 4. Bedrijfsmodel | 3.4 | Wat kost groei en wat levert die op? | financials | 3 |
 | 5. Markt en concurrenten | 3.5 | Kan het bedrijf zijn plek houden? | concurrenten | 3 |
@@ -52,7 +52,9 @@ Ik doe dit vóór de analisten, want dan begrijp ik hun vragen beter. Ik zie dan
 
 ### Fase 2. Analisten, één voor één
 
-Ik maak een lijst van alle analisten en leer er daarna vijf één voor één kennen. Per analist lees ik alle vragen uit de laatste acht calls en leg ik de verwachting naast mijn forecast. Zo zie ik welk model de analist probeert in te vullen en waar die over twijfelt. Bij kleine of buitenlandse bedrijven zijn er vaak geen transcripts. Dan lees ik de rapporten die openbaar zijn. Een goede vraag van een analist neem ik over in mijn eigen onderzoek.
+Ik maak een lijst van alle analisten en download hun openbare rapporten. Daarna onderzoek ik ze één voor één. Ik bouw hun model na, van de omzet tot het koersdoel, en kijk welke aannames het dragen. Zo zie ik waarom een analist ergens anders uitkomt dan ik. Ik lees ook alle vragen uit de laatste acht calls. Bij kleine of buitenlandse bedrijven zijn er vaak geen transcripts, en dan haal ik de twijfel uit de rapporten.
+
+Elke analist krijgt een score van 1 tot 10 voor hoe betrouwbaar het oordeel is. Bij elke analist schrijf ik ook op wat ik in mijn eigen model heb gemist. Aan het eind reken ik het gemiddelde koersdoel uit, gewogen met die scores, en loop ik mijn lijst langs. Wijk ik ver af, dan onderbouw ik dat of pas ik mijn aanname aan. Ik pas haar alleen aan op bewijs, want anders reken ik naar het gemiddelde toe.
 
 Ik gebruik alleen openbare, beroepsmatige informatie. Wat ik wel en niet verzamel staat bij [analistenonderzoek](../05-Resources/Analistenonderzoek.md).
 

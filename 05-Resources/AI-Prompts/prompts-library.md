@@ -37,7 +37,7 @@ De tabbladen voor de uitgebreide analyse staan er al in en blijven tot die tijd 
 | scenario's | Tegenvallend, midden en gunstig, met het rendement per jaar, de Gordon-controle, de gevoeligheid en de controles. Het midden komt uit de forecast in financials. | 9, 10 |
 | concurrenten | De cijfers van drie tot vijf concurrenten naast die van het bedrijf, en het bewijs dat ik buiten het bedrijf vond. | 5 |
 | management | Guidance en uitkomst, beloftes, waar het geld heen ging, de taal in acht calls en de verwachting van analisten naast mijn forecast. | 3, 7 |
-| analisten | De lijst van alle analisten, en een blok voor elk van de vijf die ik helemaal leer kennen. | 2 |
+| analisten | De lijst van alle analisten met hun score, het gewogen koersdoel, de aanscherpingen voor mijn model en een blok per analist. | 2 |
 | rode vlaggen | De controlelijst van 28 punten en de tien belangrijkste risico's uit het jaarverslag. | 6, 7, 8 |
 | besluit | Mijn idee in vijf zinnen, de koopzone, de voorwaarden om te kopen, het cijfer dat ik volg en mijn verkoopregel. | 11 |
 
@@ -136,7 +136,7 @@ Maak na prompt 2.9 en mijn keuze het beleggingsrapport volgens prompt 2.11, zond
 | [2.11 Beleggingsrapport](#211-beleggingsrapport) | Stap 2, na de keuze | Het rapport in Word en pdf in de map van het bedrijf |
 | [3.0 Startpunt en hefboom](#30-startpunt-en-hefboom) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md), fase 0 | financials, besluit en de map Documents |
 | [3.1 Tien jaar en twintig kwartalen](#31-tien-jaar-en-twintig-kwartalen) | Stap 3, fase 1 | financials en notes |
-| [3.2 Analisten, één voor één](#32-analisten-één-voor-één) | Stap 3, fase 2 | management |
+| [3.2 Analisten, één voor één](#32-analisten-één-voor-één) | Stap 3, fase 2 | analisten |
 | [3.3 Wat de markt gelooft en mijn onderzoeksvragen](#33-wat-de-markt-gelooft-en-mijn-onderzoeksvragen) | Stap 3, fase 3 | management, en vragen met mijn onderzoeksvragen |
 | [3.4 Bedrijfsmodel van binnen](#34-bedrijfsmodel-van-binnen) | Stap 3, fase 4 | financials |
 | [3.5 Markt en concurrenten van buitenaf](#35-markt-en-concurrenten-van-buitenaf) | Stap 3, fase 5 | concurrenten |
@@ -471,7 +471,7 @@ Elke fase leest iets wat ik in de snelle analyse nog niet las:
 | --- | --- | --- |
 | 3.0 | De forecast en de modelwaarde | Uitrekenen welke aannames de waarde dragen |
 | 3.1 | Tien jaar en twintig kwartalen aan cijfers | De gaten vullen, alles narekenen en elke omslag verklaren |
-| 3.2 | Hoeveel analisten het bedrijf volgen | Elke analist leren kennen, met alle vragen uit acht calls |
+| 3.2 | Hoeveel analisten het bedrijf volgen | Het model van elke analist nabouwen, het oordeel een score geven en mijn eigen model aanscherpen |
 | 3.3 | Het negatieve verhaal uit de markt | De verwachting van de markt naast mijn forecast leggen en drie onderzoeksvragen kiezen |
 | 3.4 | Wat het bedrijf doet en hoe de omzet is opgebouwd | Uitzoeken wat een nieuwe klant of vestiging kost en oplevert |
 | 3.5 | Hoe groot de markt is en wie de concurrenten zijn | De verslagen van de concurrenten lezen en bewijs zoeken bij klanten en leveranciers |
@@ -545,29 +545,40 @@ Begin elk antwoord met ## Fase 1: tien jaar en twintig kwartalen, stap [nummer]
 ### 3.2 Analisten, één voor één
 
 ```text
-Help mij de analisten te leren kennen die dit bedrijf volgen, want zij stellen de vragen waarop de markt let. Gebruik de omslagen uit fase 1, de transcripts van de laatste acht calls, openbare rapporten en samenvattingen daarvan, en interviews. Houd het bij beroepsmatige informatie. Schrijf een vraag alleen aan een analist toe als je het transcript hebt gelezen. Zijn er geen transcripts, haal de twijfel van de analist dan uit de rapporten en zeg dat erbij.
+Help mij elke analist te begrijpen die dit bedrijf volgt. Ik wil weten hoe hun model werkt, hoe betrouwbaar hun oordeel is en wat ik in mijn eigen model heb gemist. Lees de hele rapporten en noem bij elk cijfer het rapport en de pagina. Heb je alleen een samenvatting of nieuwsbericht, zeg dat dan. Houd het bij beroepsmatige informatie. Doe één stap per antwoord, in stap 2 één analist per antwoord, en wacht telkens tot ik "verder" typ.
 
-Stap 1, de lijst. Geef een tabel met elke analist: naam, huis, volgt sinds, het aantal vragen in acht calls, en het laatste oordeel en koersdoel met datum. Zet de analist met de meeste vragen bovenaan, of zonder transcripts de analist van wie het meeste te lezen is. Stel de vijf voor die ik helemaal moet leren kennen, en zeg waarom. Wacht tot ik "verder" typ.
+Stap 1, overzicht en rapporten.
+- Geef een tabel met alle analisten: naam, huis, volgt sinds, het laatste oordeel en koersdoel met datum, het vorige koersdoel, het aantal rapporten en het aantal vragen in de laatste acht calls. Zet de analist van wie het meeste te lezen is bovenaan.
+- Download de openbare rapporten van de laatste twee jaar naar Documents/Analisten. De naam is JJMMDD, analist en een korte titel in het Nederlands, zoals 260820 Song Jian Schaars luxe merk.pdf. Controleer in elk bestand de datum, de analist en het bedrijf.
+- Zeg per analist of je het hele model kunt lezen, een deel of alleen het koersdoel. Geef een link bij wat je niet kon downloaden.
 
-Stap 2, één analist per antwoord. Beantwoord het volgende:
-- Wie is het? Geef de functie, de loopbaan en opleiding voor zover openbaar, en welke andere bedrijven de analist volgt.
-- Wat vraagt de analist? Geef alle vragen in een tabel: datum, onderwerp, de vraag in één zin, naar welk cijfer de analist zoekt, of er een duidelijk antwoord kwam en of de analist doorvroeg.
-- Wat verwacht de analist? Zet omzet, marge, winst per aandeel en de gebruikte P/E of discount rate naast mijn forecast. Waar zit het grootste verschil, en wie heeft het beste bewijs?
-- Welke aanname probeert de analist in te vullen, en waar zit de twijfel?
-- Hoe veranderden het oordeel en het koersdoel in twee jaar, en liep dat voor of achter op de cijfers?
-- Hoe is het taalgebruik? Beschrijf het vaste patroon en wat er veranderde. Pas het metamodel uit NLP toe op de twee belangrijkste vragen of uitspraken: wat neemt de analist aan en wat blijft weg? Citeer maximaal twintig woorden per vraag.
-- Wat ziet deze analist dat ik nog niet zag, en welk onderwerp uit mijn hefboom ontbreekt?
+Stap 2, het onderzoek per analist. Lees eerst alle rapporten van deze analist en beantwoord dan het volgende:
+- Wie is het? Geef de functie, de loopbaan en opleiding voor zover openbaar, sinds wanneer de analist dit bedrijf volgt en welke andere bedrijven.
+- Hoe werkt het model? Bouw het na van omzet tot koersdoel: de omzet per segment met volume en prijs, de marges, elke grote kostenpost, de belasting, de kasstroom, het aantal aandelen en de waardering met P/E of discount rate. Reken het koersdoel na. Kom je er niet op uit, laat dan zien welk deel ontbreekt.
+- Waar draait het model om? Noem de twee of drie aannames die het koersdoel dragen, en zeg per aanname of ze komt uit eigen onderzoek, de historie of de verwachting van het bestuur.
+- Waarom komt de analist ergens anders uit dan ik? Zet de aannames naast mijn forecast en vervang ze één voor één in mijn model, tot je van mijn modelwaarde bij die van de analist bent. Geef per stap het effect per aandeel en zeg wie het beste bewijs heeft.
+- Hoe goed waren eerdere verwachtingen? Leg de verwachte omzet en winst per jaar naast de uitkomst. Veranderde het koersdoel vóór of na de cijfers en de koers?
+- Wat vraagt de analist? Zet elke vraag uit de calls in een tabel: datum, onderwerp, de vraag in één zin, welk cijfer de analist zoekt, of er een duidelijk antwoord kwam en of de analist doorvroeg. Zonder transcript haal je de twijfel uit de rapporten.
+- Hoe is het taalgebruik? Beschrijf het vaste patroon en wat er veranderde. Pas het metamodel uit NLP toe op de twee belangrijkste uitspraken: wat neemt de analist aan en wat blijft weg? Citeer maximaal twintig woorden per uitspraak.
+- Hoe betrouwbaar is het oordeel, van 1 tot 10? Geef 0, 1 of 2 punten voor elk onderdeel, met de reden: eerdere verwachtingen die uitkwamen, een model dat je kunt narekenen, eigen onderzoek, op tijd bijgesteld, en onafhankelijkheid met kennis van het bedrijf. Wat je niet kunt beoordelen krijgt 0 punten. De laagste score is 1.
+- Wat hebben wij gemist? Noem elke aanname, bron of berekening waarmee mijn model beter wordt, ook als mijn waarde daardoor daalt. Zet ze in de lijst met aanscherpingen: wat, van welke analist, mijn aanname nu, het voorstel en het effect op de modelwaarde. Verander mijn model nog niet.
 
-Sluit elke analist af met een profiel van vijf zinnen en wacht tot ik "verder" typ.
+Sluit elke analist af met een profiel van vijf zinnen: hoe het model werkt, waar het sterk is, waar het zwak is, de score en waarvoor ik deze analist gebruik.
 
-Stap 3, vergelijken. Zet alle profielen in één tabel. Welke aanname delen ze, waarover verschillen ze, wie kent het bedrijf het best en welk onderwerp uit mijn hefboom noemt niemand? Geef ook wie de laatste twee jaar stopte of begon met volgen.
+Stap 3, het overzicht en mijn model.
+- Zet alle analisten in één tabel: score, oordeel, koersdoel, omzetgroei, marge, waarderingsmethode en de belangrijkste aanname. Welke aanname delen ze, waarover verschillen ze en welk onderwerp uit mijn hefboom noemt niemand?
+- Reken het gewogen gemiddelde van de koersdoelen uit, met de score als gewicht. Tel alleen koersdoelen mee van na de laatste jaar- of halfjaarcijfers, één per huis en in dezelfde valuta. Geef ook het gewone gemiddelde, de hoogste en de laagste.
+- Een koersdoel geldt meestal voor over twaalf maanden. Reken het gewogen gemiddelde daarom één jaar terug met mijn discount rate en leg het dan naast mijn modelwaarde.
+- Loop de lijst met aanscherpingen langs. Kies per punt: aanpassen, zo laten of verder uitzoeken. Onderbouw elke keuze met een bron, en bij zo laten ook waarom mijn model op die manier gebouwd is.
+- Wijkt mijn modelwaarde meer dan 20 procent af, verklaar dan het hele verschil per aanname. Verander een aanname als het bewijs van de analisten beter is dan het mijne. Is mijn bewijs beter, dan blijft ze staan en schrijf je op waarom.
+- Geef mijn modelwaarde voor en na de voorgestelde aanpassingen. Wacht op mijn akkoord voordat je de forecast verandert.
 
 Sluit elk antwoord af met ### Onbeantwoorde vragen, per groep.
 
 Begin elk antwoord met ## Fase 2: analisten, [naam of onderdeel]
 ```
 
-Een vraag die niemand op een call stelt, kan een analist nog wel zelf hebben uitgezocht. De lijst en de vijf analisten staan op het tabblad analisten, elk in een eigen blok. Wil ik er meer leren kennen, dan kopieer ik een blok. Welke informatie ik verzamel staat bij [analistenonderzoek](../Analistenonderzoek.md).
+De scores, het gewogen koersdoel en de lijst met aanscherpingen staan op het tabblad analisten, met een blok per analist. Heb ik meer dan vijf analisten, dan kopieer ik een blok. Een afwijkend koersdoel bewijst niet dat ik fout zit, want analisten nemen veel van elkaar en van het bestuur over. Ik wil alleen wel kunnen uitleggen waar het verschil vandaan komt. De grens van 20 procent is een richtlijn. Welke informatie ik verzamel staat bij [analistenonderzoek](../Analistenonderzoek.md).
 
 ### 3.3 Wat de markt gelooft en mijn onderzoeksvragen
 
