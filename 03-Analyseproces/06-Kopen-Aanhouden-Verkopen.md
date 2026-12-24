@@ -12,7 +12,7 @@ Het afgeronde dossier met koopzone en verwacht rendement per scenario. De weekgr
 
 ## Template en tabblad
 
-Het werkboek van het bedrijf, tabblad besluit: de koopzone met rekendatum, mijn voorwaarden om te kopen, het cijfer dat ik volg, de verkoopregel en het kopen in delen. De grafiek lees ik in het hoofdstuk Technische analyse van het Word-document. `05-Portefeuille.xlsx`, tabblad Posities voor de positie zelf met these, verkoopregel en volgende gebeurtenis, tabblad Transacties voor elke aankoop en verkoop, tabblad Cash en inleg voor het geheel.
+Het werkboek van het bedrijf, tabblad besluit: de koopzone met rekendatum, mijn voorwaarden om te kopen, het cijfer dat ik volg, de verkoopregel en het kopen in delen. De laatste weekgrafiek met mijn zone voor een hogere bodem staat in `analyse.md` en in de conclusie van mijn rapport. `05-Portefeuille.xlsx`, tabblad Posities voor de positie zelf met these, verkoopregel en volgende gebeurtenis, tabblad Transacties voor elke aankoop en verkoop, tabblad Cash en inleg voor het geheel.
 
 ## Hoe ik beslis
 
@@ -52,4 +52,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

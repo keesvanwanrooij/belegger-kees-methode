@@ -13,6 +13,8 @@ NLP betekent hier Neuro Linguïstisch Programmeren. Deze leeswijzer is geen inst
 - [NLP-presupposities](02-Manifesto/02-NLP-Presupposities.md): tien uitgangspunten toegepast op beleggen.
 - [DCF-model](02-Manifesto/06-DCF-Model.md): tien prognosejaren, eindwaarde en intern rendement.
 - [Analyseproces](03-Analyseproces/README.md): richtlijnen en tien directe No Go checks.
+- [Het jaarverslag per fase](03-Analyseproces/Bijlagen/05-Jaarverslag-per-fase.md): welk onderdeel van een 10-K, 20-F of ander jaarverslag wanneer aan de beurt komt.
+- [Onderzoeksrapport](02-Manifesto/09-Rapportage.md): de hoofdstukken van het rapport en in welke fase ze geschreven worden.
 - [Onderzoek](04-Onderzoek/README.md): bewust gedeelde analyses en terugblikken.
 - [Natural Food International (1837.HK)](04-Onderzoek/Analyses/Natural-Food-International/README.md): aandelenanalyse van 15 december 2026.
 - [Adobe (ADBE)](04-Onderzoek/Analyses/Adobe/README.md): aandelenanalyse van 15 december 2026.
@@ -30,4 +32,4 @@ NLP betekent hier Neuro Linguïstisch Programmeren. Deze leeswijzer is geen inst
 De eigen openbare documentatie valt onder CC BY-SA 4.0; zie LICENSE.
 Deze methode is educatief en vormt geen persoonlijk beleggingsadvies.
 Interne bestanden zijn niet nodig om de openbare inhoud te begrijpen.
-Bijgewerkt: 2026-09-21.
+Bijgewerkt: 2026-12-24.

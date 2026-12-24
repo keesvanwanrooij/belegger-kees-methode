@@ -10,11 +10,21 @@ Minder dan vijftig overtuigende namen kan ook een goede uitkomst zijn. Ik vul de
 
 ## Snelle analyse
 
-Ik weet of ik moet stoppen. Blijft de kandidaat overeind, dan begrijp ik de eerste kans en de belangrijkste belemmeringen voldoende om te kiezen of ik hier mijn volgende ongeveer twintig onderzoeksuren aan wil besteden. Ik vergelijk de kandidaat met de andere mogelijkheden.
+Ik weet of ik moet stoppen. Blijft de kandidaat overeind, dan begrijp ik de eerste kans en de belangrijkste belemmeringen voldoende om te kiezen of dit aandeel een uitgebreide analyse waard is. Ik vergelijk de kandidaat met de andere mogelijkheden.
 
-De acht gebruikelijke onderdelen zijn gegevensoverzicht, lezen en overtypen, bedrijfsmodel, markt en groeiruimte, eerste waardering, prijs-kwaliteitafweging, technische analyse en bestuur. Na het overtypen staan de prestatieparameters, de jaarrekening, de aangepaste vrije kasstroom, een forecast en de omgekeerde DCF in het werkboek. Een belangrijke vroege bevinding kan verdere uitwerking overbodig maken.
+| Onderdeel | Bruikbare uitkomst |
+| --- | --- |
+| Cijfers | Zes boekjaren en acht kwartalen staan in het werkboek, en de guidance staat naast wat het werd |
+| Forecast | Een onderbouwde base, de aangepaste vrije kasstroom en de omgekeerde DCF |
+| Gevoeligheidsanalyse | Ik weet welke twee of drie aannames de waarde dragen |
+| Waardevragen | Op de vraag bij elk van die aannames heb ik een antwoord gezocht in de stukken |
+| Redenen om te stoppen | De [tien plekken](05-Jaarverslag-per-fase.md#waar-een-reden-om-te-stoppen-staat) in het jaarverslag zijn gelezen |
+| Checks | Alle zestien hebben een uitkomst. Een check staat alleen op onbekend als het antwoord niet in de stukken staat |
+| Signalen | De pre-mortem heeft meetbare signalen opgeleverd |
+| Keuze | Verder onderzoeken, later terugkomen of stoppen, met de reden en hoogstens vijf open vragen |
+| Rapport | Het korte rapport staat in Word en pdf in de map van het bedrijf |
 
-Ik sluit in `analyse.md` af met mijn afweging, belangrijkste onzekerheid, voorkeursvolgorde en volgende stap. Voor dieper onderzoek werk ik doorgaans een pre-mortem uit: een geloofwaardig bedacht verhaal waarin het tegenvalt, met gebeurtenis, periode, meetbaar gevolg en vroeg signaal.
+Een belangrijke vroege bevinding kan verdere uitwerking overbodig maken. Dan zijn de keuze en de reden genoeg, en vervallen de open vragen.
 
 ## Uitgebreide analyse
 
@@ -22,31 +32,35 @@ Ik kan mijn redenering navolgbaar uitleggen:
 
 | Onderdeel | Bruikbare uitkomst |
 | --- | --- |
-| Bronnen | De belangrijke documenten en hun verslagperioden zijn bekend |
-| Cijfers | De jaarcijfers van tien jaar en de kwartalen van vijf jaar zijn ingevuld voor zover ze er zijn en de omslagen zijn verklaard |
-| Analisten | Ik ken de analisten die het aandeel volgen en weet welke vragen ze stellen |
-| Onderzoeksvragen | Mijn maximaal drie vragen hebben een antwoord met bewijs |
-| Bedrijfsmodel | De omzet- en kostenparameters en hun samenhang zijn beschreven, met wat groei kost |
-| Markt en concurrentie | Kansen, beperkingen en relevante tegengeluiden zijn onderzocht |
-| Toelichtingen | Alle toelichtingen bij de jaarrekening zijn gelezen, met per toelichting een regel |
-| Model | Formules zijn controleerbaar en gerapporteerde invoer staat apart van aannames |
-| Waardering | Scenario's, disconteringsvoet, eindwaarde en gevoeligheden zijn uitgelegd |
-| Risico | Belangrijkste tegenvallers, financiering en vroege signalen zijn beschreven |
-| Bestuur | Beloftes, resultaten, belangen en taalobservaties zijn in context bekeken |
-| Afweging | Koopzone, verwacht rendement, risico en alternatieven zijn vergeleken |
-| Uitleg | Ik kan aangeven waarom ik tot deze afweging kom en wat haar kan veranderen |
+| Dossier | Alle documenten zijn er of staan op de lijst van wat ontbreekt, en elk onderdeel van het jaarverslag heeft een pagina en een fase |
+| Historische cijfers | De jaarcijfers van tien jaar en de kwartalen van vijf jaar zijn ingevuld voor zover ze er zijn, en de keerpunten zijn verklaard |
+| Analisten en consensus | Elke analist heeft een score, hun modellen zijn nagebouwd voor zover dat kan en ik kan het verschil met mijn waarde uitleggen |
+| Investment case | Mijn these rust op drie pijlers met bewijs voor en tegen, en mijn onderzoeksvragen hebben een antwoord met bewijs. Ik kan zeggen waar ik iets anders verwacht dan de markt, of waarom ik mijn rendement ook haal als de P/E gelijk blijft |
+| Business model | De omzet- en kostenparameters en hun samenhang zijn beschreven, met wat groei kost |
+| Markt en concurrentie | Kansen, beperkingen en relevante tegengeluiden zijn onderzocht, met drie feiten die niet van het bedrijf komen |
+| Financiële analyse | Alle toelichtingen bij de jaarrekening zijn gelezen, met per toelichting een regel, en ik weet hoeveel cash vrij is |
+| Management en governance | Beloftes, resultaten, eigenaren, beloning en taalobservaties zijn in context bekeken |
+| Risico's | De belangrijkste tegenvallers, regels, financiering en vroege signalen zijn beschreven, met wat ze per aandeel kosten |
+| Forecast en waardering | Elke wijziging in de forecast staat op het tabblad aannames, en de scenario's, disconteringsvoet, eindwaarde en gevoeligheden zijn uitgelegd |
+| Modelcontrole | AI heeft het werkboek en het rapport nagerekend in een nieuw gesprek |
+| Conclusie | Koopzone, verwacht rendement, risico en alternatieven zijn vergeleken, en ik kan zeggen wat mijn afweging kan veranderen |
+| Open vragen | Er staat geen open vraag meer met een groot effect. Wat ik niet kon beantwoorden is een aanname die ik heb getest en met een signaal volg |
+| Leeswijzer | Elk onderdeel van het jaarverslag en het prospectus is gelezen of afgevinkt |
+| Rapport | Alle hoofdstukken zijn geschreven, en de cijfers uit mijn forecast zijn overal bijgewerkt |
 
 De rekenmethoden hoeven niet geforceerd op dezelfde waarde uit te komen. Een verschil vraagt uitleg. Ook hoef ik niet na elke paragraaf een formeel besluit te nemen.
+
+Stop ik in een eerdere fase, dan zijn het hoofdstuk Conclusie en de reden genoeg, en vervallen de open vragen.
 
 Een dossier kan klaar zijn voor mijn huidige afweging en later weer onderzoek nodig hebben. Als de prijs niet past, kan het afgeronde dossier op de watchlist.
 
 ## Publicatie
 
-Een intern bruikbaar dossier is nog niet automatisch publicatieklaar. Voor een openbare versie gelden ook de controles op bronnen, belangen, rechten, privacy, status en begrijpelijkheid uit de [redactionele werkwijze](../../01-Docs/01-Redactionele-Werkwijze.md).
+Een intern bruikbaar dossier is nog niet automatisch publicatieklaar. Voor een openbare versie loop ik ook de zeven punten van de [publicatiecontrole](../../01-Docs/07-Publicatiecontrole.md) na.
 
 ## Tijd en uitzonderingen
 
-Het kiezen uit de lijst moet snel gaan en een snelle analyse kost ongeveer acht uur. Dieper onderzoek kan ongeveer twintig uur vragen en soms aanzienlijk meer. Tijdsindicaties helpen mij kiezen; zij zijn geen verplichte tijdslimieten.
+Het kiezen uit de lijst moet snel gaan en een snelle analyse kost ongeveer acht uur. Een uitgebreide analyse mag honderd uur kosten, want die is pas af als de belangrijke vragen een antwoord of een geteste aanname hebben. Tijdsindicaties helpen mij kiezen; zij zijn geen verplichte tijdslimieten.
 
 Als een andere uitkomst of volgorde beter past, leg ik uit waarom. Dan blijft de methode een bruikbaar hulpmiddel.
 

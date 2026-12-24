@@ -14,7 +14,7 @@ Ik ben opgeleid als NLP Practitioner. Naast mijn eigen beleggen werk ik met bele
 
 ## Wat ik heb geleerd van mijn eigen fouten
 
-Mijn beleggingsreis bestaat niet alleen uit bedrijven die goed uitpakken, en de methode is voor een groot deel gevormd door terugkijken. Bij Adobe zag ik dat een bedrijf kan blijven groeien terwijl de multiple daalt, en dat het aandeel dan niet mee hoeft te bewegen. Bij Novo Nordisk had ik politieke ontwikkelingen zwaarder moeten wegen, en bij Adyen wil ik beter begrijpen wat er over handelspolitiek en internationale onzekerheid bekend was toen ik mijn afweging maakte. Ieder dossier heeft een eigen tijdlijn; wat ik eruit leer staat in [hoofdstuk 1](../02-Manifesto/01-Beleggingsfilosofie.md#15-wat-ik-leer-van-adobe-novo-nordisk-en-adyen). Basic-Fit is het bedrijf waaraan ik de methode nu stap voor stap doorloop; wat dat voor de methode betekent staat in [dezelfde pagina](../02-Manifesto/01-Beleggingsfilosofie.md#14-wat-basic-fit-voor-mijn-methode-betekent).
+Mijn beleggingsreis bestaat niet alleen uit bedrijven die goed uitpakken, en de methode is voor een groot deel gevormd door terugkijken. Bij Adobe zag ik dat een bedrijf kan blijven groeien terwijl de multiple daalt, en dat het aandeel dan niet mee hoeft te bewegen. Bij Novo Nordisk had ik politieke ontwikkelingen zwaarder moeten wegen, en bij Adyen wil ik beter begrijpen wat er over handelspolitiek en internationale onzekerheid bekend was toen ik mijn afweging maakte. Ieder dossier heeft een eigen tijdlijn; wat ik eruit leer staat in [hoofdstuk 1](../02-Manifesto/01-Beleggingsfilosofie.md#15-wat-ik-leer-van-adobe-novo-nordisk-en-adyen). Basic-Fit is een voorbeeld waarmee ik mijn eigen analyseproces onderzoek. Wat dat voor de methode betekent staat op [dezelfde pagina](../02-Manifesto/01-Beleggingsfilosofie.md#14-wat-basic-fit-voor-mijn-methode-betekent).
 
 Ik schrijf deze methode ook voor mijzelf. Door mijn eigen werkwijze te modelleren zie ik beter welke vragen ik stel, welke informatie ik gebruik en waar mijn verwachtingen vandaan komen. Alles in deze repository is daardoor een werkversie: ik verbeter haar door haar te gebruiken.
 
@@ -26,7 +26,7 @@ Mijn ambitie is om met Belegger Kees een herkenbare naam te worden voor NLP voor
 
 ## Hoe ik werk en publiceer
 
-Ik screen per kwartaal in acht universums, kies met een snelle analyse waar mijn volgende twintig onderzoeksuren heen gaan, en werk een bedrijf daarna uit tot ik mijn verwachtingen kan uitleggen en verdedigen. Het rekenwerk gebeurt in [mijn eigen werkboeken](../05-Resources/Templates/README.md), het schrijfwerk volgt [hoofdstuk 9](../02-Manifesto/09-Rapportage.md). AI zoekt, ordent, rekent na en denkt tegen; de zes cijfers die een waardering dragen controleer ik zelf bij de bron, en het oordeel is van mij. Hoe ik dat verantwoord staat in [hoofdstuk 10](../02-Manifesto/10-AI-Werkwijze.md).
+Ik screen per kwartaal in acht universums, kies met een snelle analyse welk bedrijf een uitgebreide analyse waard is, en werk het daarna uit tot ik mijn verwachtingen kan uitleggen en verdedigen. Het rekenwerk gebeurt in [mijn eigen werkboeken](../05-Resources/Templates/README.md), het schrijfwerk volgt [hoofdstuk 9](../02-Manifesto/09-Rapportage.md). AI zoekt, ordent, rekent na en denkt tegen; de zes cijfers die een waardering dragen controleer ik zelf bij de bron, en het oordeel is van mij. Hoe ik dat verantwoord staat in [hoofdstuk 10](../02-Manifesto/10-AI-Werkwijze.md).
 
 Wat ik publiceer, publiceer ik als aandelenanalyse of onderzoeksrapport: navolgbaar, met bronnen en datums, met mijn positie en belangen op de publicatiedatum, zonder koopadvies, en bij een koersdoel of waardering met de methode, de aannames en de rekendatum erbij. Een fout corrigeer ik zichtbaar. Ik ben een particuliere belegger en geen geregistreerde beleggingsonderneming; mijn analyses laten zien hoe ik denk, niet wat jij moet doen.
 
@@ -52,4 +52,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 9 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

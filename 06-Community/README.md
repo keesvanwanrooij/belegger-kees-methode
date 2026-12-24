@@ -12,7 +12,7 @@ Daar komt bij dat de moeilijkste stap van beleggen niet het rekenen is, maar het
 
 Je werkt met dezelfde methode als hier: het [analyseproces](../03-Analyseproces/README.md) in zeven stappen, de [templates](../05-Resources/Templates/README.md) en de [checks](../03-Analyseproces/Bijlagen/02-NoGo-Checks.md). Wat een gesprek in de Community toevoegt, is de tweede lezer.
 
-Je legt een onderzoeksvraag voor en beschrijft waar je onzeker over bent, in plaats van een conclusie te verdedigen. Iemand anders voegt een bron toe, een andere interpretatie of een vervolgvraag. Je laat een snelle analyse tegenlezen voordat je er twintig uur in steekt: welke van de zestien checks heb ik te makkelijk op Geen belemmering gezet? Je doet een pre-mortem met anderen, want een tegenvaller bedenken lukt beter met iemand die het bedrijf niet zo aardig vindt als jij. En je bespreekt de incheck en de uitcheck: waarom liep je vast, en wat deed je toen?
+Je legt een onderzoeksvraag voor en beschrijft waar je onzeker over bent, in plaats van een conclusie te verdedigen. Iemand anders voegt een bron toe, een andere interpretatie of een vervolgvraag. Je laat een snelle analyse tegenlezen voordat je aan een uitgebreide analyse begint: welke van de zestien checks heb ik te makkelijk op Geen belemmering gezet? Je doet een pre-mortem met anderen, want een tegenvaller bedenken lukt beter met iemand die het bedrijf niet zo aardig vindt als jij. En je bespreekt de incheck en de uitcheck: waarom liep je vast, en wat deed je toen?
 
 Een beslissing om niet te beleggen of om te stoppen met onderzoek is in de Community een volwaardige uitkomst. Je hoeft geen positie te hebben om iets te leren van een bedrijf, en een dossier dat op de watchlist belandt omdat de prijs niet past, is een geslaagd dossier.
 
@@ -48,4 +48,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 14 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

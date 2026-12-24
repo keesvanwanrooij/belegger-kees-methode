@@ -10,11 +10,11 @@ Begin bij de filosofie en de NLP-uitgangspunten. Daarna volg je mijn werk van ee
 | [NLP en beleggen: tien presupposities die ik gebruik](02-NLP-Presupposities.md) | 🟡 Gevorderd | 9 min |
 | [Aandelen screenen: mijn selectie van groeibedrijven](03-Screening-Systeem.md) | 🟡 Gevorderd | 8 min |
 | [Snelle aandelenanalyse: kiezen waar ik tijd aan besteed](04-Snelle-Analyse.md) | 🟡 Gevorderd | 10 min |
-| [Uitgebreide aandelenanalyse: van bedrijfsmodel tot rapport](05-Uitgebreide-Analyse.md) | 🔴 Expert | 9 min |
+| [Uitgebreide aandelenanalyse: van bedrijfsmodel tot rapport](05-Uitgebreide-Analyse.md) | 🔴 Expert | 11 min |
 | [DCF, exit multiple en intern rendement uitgelegd](06-DCF-Model.md) | 🔴 Expert | 25 min |
 | [Het aandelenuniversum beheren](07-Universum-Beheren.md) | 🟡 Gevorderd | 5 min |
 | [Instappen, aanhouden en verkopen](08-Timing.md) | 🟡 Gevorderd | 6 min |
-| [Aandelenanalyses en onderzoeksrapporten delen](09-Rapportage.md) | 🟡 Gevorderd | 5 min |
+| [Aandelenanalyses en onderzoeksrapporten delen](09-Rapportage.md) | 🟡 Gevorderd | 7 min |
 | [AI in mijn werkwijze](10-AI-Werkwijze.md) | 🟡 Gevorderd | 5 min |
 | [De methode gebruiken en verbeteren](11-Uitvoering.md) | 🟡 Gevorderd | 6 min |
 
@@ -34,4 +34,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 21 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

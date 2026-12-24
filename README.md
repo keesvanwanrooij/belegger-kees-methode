@@ -51,7 +51,7 @@ Alles in mijn analyseproces is een richtlijn. Ik mag ervan afwijken als de situa
 
 De elf hoofdstukken, de procedures, de bronnen en de prompts zijn leesbaar in Markdown. De documentatie is een werkversie die ik verder wil verbeteren door haar te gebruiken.
 
-De werkset bestaat uit **vier Excel-werkboeken en drie Word-sjablonen**: universum, screening, de aandelenanalyse (snel en uitgebreid in één werkboek) en portefeuille, plus het oordeel bij de snelle analyse, een blogpost en een onderzoeksrapport. Ze staan bij [Templates](05-Resources/Templates/README.md) als werkversie: de formules zijn in Excel gecontroleerd, een echte doorloop van de methode moet ze nog toetsen.
+De werkset bestaat uit **vier Excel-werkboeken en drie Word-sjablonen**: universum, screening, de aandelenanalyse (snel en uitgebreid in één werkboek) en portefeuille, plus het korte rapport na een snelle analyse, het onderzoeksrapport bij een uitgebreide analyse en een blogpost. Ze staan bij [Templates](05-Resources/Templates/README.md) als werkversie: de formules zijn in Excel gecontroleerd, een echte doorloop van de methode moet ze nog toetsen.
 
 De openbare rapporten zijn de snelle analyses van [Natural Food International (1837.HK)](04-Onderzoek/Analyses/Natural-Food-International/README.md) en [Adobe (ADBE)](04-Onderzoek/Analyses/Adobe/README.md). Een uitgebreide analyse staat er nog niet. Historische voorbeelden uit mijn eigen beleggingsreis staan met context in de [beleggingsfilosofie](02-Manifesto/01-Beleggingsfilosofie.md). De [Belegger Kees Insider Screener](05-Resources/Hulpmiddelen/README.md) is in ontwikkeling en wordt hier niet als werkende koppeling aangeboden.
 
@@ -97,4 +97,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 14 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

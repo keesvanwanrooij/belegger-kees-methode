@@ -8,7 +8,7 @@ Tijd is mijn grootste bezit. Ik besteed mijn analysetijd aan vragen die mijn afw
 
 Ik hoef niet eerst ieder hulpmiddel perfect te maken. Ik kan beginnen met een kandidaat, een duidelijk geformuleerde vraag en een plek om informatie en mijn afweging vast te leggen.
 
-De werkwijze gebruikt vier Excel-werkboeken en drie Word-sjablonen: universum, screening, aandelenanalyse en portefeuille, plus het oordeel bij de snelle analyse, een blogpost en een onderzoeksrapport. De snelle en de uitgebreide analyse van een bedrijf staan in hetzelfde werkboek. Technische analyse is fase 6 van de snelle analyse.
+De werkwijze gebruikt vier Excel-werkboeken en drie Word-sjablonen: universum, screening, aandelenanalyse en portefeuille, plus het korte rapport na een snelle analyse, het onderzoeksrapport bij een uitgebreide analyse en een blogpost. De snelle en de uitgebreide analyse van een bedrijf staan in hetzelfde werkboek.
 
 Ze staan bij [Templates](../05-Resources/Templates/README.md) als werkversie. De formules zijn in Excel gecontroleerd; een echte doorloop van de methode moet nog laten zien wat er in de praktijk ontbreekt. Ik maak dat onderscheid zichtbaar, zodat een lezer weet wat al te gebruiken is en wat nog getoetst wordt.
 
@@ -26,9 +26,9 @@ Bij de start van een werksessie kijk ik wat de meeste aandacht verdient. Is er b
 
 Ik gebruik die vragen als volgorde van aandacht, niet als een lijst die altijd boven mijn eigen oordeel staat. Een nieuwe gebeurtenis kan de prioriteit veranderen.
 
-In twintig minuten kan ik een bron controleren of een concrete vraag uitwerken. Voor een snelle analyse reserveer ik ongeveer acht uur, waarvan het lezen en overtypen het grootste deel is. Daarna beslis ik of ik ongeveer twintig uur verder onderzoek aan deze kandidaat wil besteden, vergeleken met de alternatieven.
+In twintig minuten kan ik een bron controleren of een concrete vraag uitwerken. Voor een snelle analyse reserveer ik ongeveer acht uur, waarvan het lezen en overtypen het grootste deel is. Daarna beslis ik of deze kandidaat een uitgebreide analyse waard is, vergeleken met de alternatieven.
 
-Die twintig uur is geen beloofde doorlooptijd voor ieder aandeel. Een ingewikkeld bedrijf of een belangrijk open punt kan veel meer tijd vragen. Ik wil dan bewust besluiten of de extra tijd nog zinvol is.
+Een uitgebreide analyse mag honderd uur kosten, want dan wil ik een bedrijf van alle kanten begrijpen. Ik verdeel dat over veel sessies. Aan het eind van elke fase schrijf ik een hoofdstuk van mijn rapport, dus ook na een week pauze weet ik waar ik was.
 
 ## 11.4 Een eerste volledige doorloop
 
@@ -80,4 +80,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 13 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

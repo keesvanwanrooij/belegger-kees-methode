@@ -224,7 +224,7 @@ Het [werkboek van de aandelenanalyse](../05-Resources/Templates/README.md) heeft
 | Cellen | Inhoud |
 |---|---|
 | D4 tot en met N4 | De jaarnummers 0 tot en met 10, met op rij 5 het kalenderjaar |
-| C8 | Mijn discount rate, één voor alle scenario's |
+| C8 | Mijn discount rate, één voor alle scenario's. Ik typ hem op het tabblad financials en het tabblad scenario's neemt hem over |
 | Rij 12 tot en met 26 | Het midden, met de omzet en de nettowinst uit mijn forecast in financials |
 | Rij 28 tot en met 42 | Tegenvallend |
 | Rij 44 tot en met 58 | Gunstig |
@@ -277,19 +277,19 @@ Korting op berekende waarde = (berekende waarde - koers) / berekende waarde
 
 Bij een koers van 100 en een berekende waarde van 130 is de koersruimte 30 procent en de korting op waarde ongeveer 23,1 procent. Andersom: een korting van 30 procent op een berekende waarde van 100 betekent een prijs van 70, en de koersruimte naar 100 is dan ongeveer 42,9 procent. Beide getallen kunnen helpen, maar ze zijn geen synoniemen. Een marge in een model beschermt ook niet tegen iedere fout.
 
-**De gevoeligheid.** Het werkboek toont de waarde per aandeel bij vijf exit multiples en vijf discount rates. Als de uitkomst omslaat bij een verschuiving van twee punten in de multiple, weet ik waar mijn onderzoek naartoe moet.
+**De gevoeligheid.** Het werkboek toont de waarde per aandeel bij vijf exit multiples en vijf discount rates. Op het tabblad aannames verander ik daarnaast één aanname tegelijk en zie ik welke de waarde het meest beweegt. Dat doe ik in de snelle analyse met de korte route, en bij de waardering opnieuw met het winstmodel, want daar weegt de exit multiple vaak het zwaarst. Als de uitkomst omslaat bij een verschuiving van twee punten in de multiple, weet ik waar mijn onderzoek naartoe moet.
 
 **De omgekeerde waardering.** Ik reken terug welke aanname bij de huidige koers past. Ik houd alle andere aannames vast en los één variabele op, meestal de omzetgroei, met de functie Doelzoeken. Uit één koers kan ik niet tegelijk een unieke groei, marge en multiple afleiden, maar ik zie wel of de markt meer of minder inprijst dan het bedrijf historisch heeft laten zien.
 
 **De koopzone.** Ik reken elk scenario door met mijn rendementseis als discount rate. De waarde die eruit komt is de hoogste koers waarbij ik dat rendement nog haal. Het tegenvallende scenario geeft de onderkant van mijn koopzone en het middenscenario de bovenkant. Hoe verder die twee uit elkaar liggen, hoe minder zeker ik ben van het bedrijf.
 
-**De scenario's naast elkaar.** Ik vermeld bij een kansweging de gewichten, en ik weet dat een gewogen gemiddelde van losse interne rendementen niet hetzelfde is als het interne rendement van gewogen kasstromen. Wat mij het meest zegt, is het tegenvallende scenario: levert dat nog een rendement op dat ik acceptabel vind, dan heb ik een sterke zaak. Levert alleen het gunstige scenario iets op, dan heb ik een hoop.
+**De scenario's naast elkaar.** Ik vergelijk de drie scenario's zonder kanspercentages en zonder gemiddelde, want die percentages zou ik zelf verzinnen. Wat mij het meest zegt, is het tegenvallende scenario: levert dat nog een rendement op dat ik acceptabel vind, dan heb ik een sterke zaak. Levert alleen het gunstige scenario iets op, dan heb ik een hoop.
 
 Verandert er iets in de cijfers, dan werk ik het model bij en bewaar ik de aannames, bronnen en rekendatum. Het [universumoverzicht](07-Universum-Beheren.md) laat zien wanneer ik een waardering voor het laatst heb bekeken. Instappen, aanhouden en verkopen staan in [hoofdstuk 8](08-Timing.md).
 
 ## 6.9 De korte route: omgekeerde DCF op de aangepaste vrije kasstroom
 
-In de snelle analyse wil ik weten welke groei de koers vraagt. Daar is een rekensom met één kasstroom en één onbekende genoeg. Ik reken hem twee keer: een eerste keer zodra ik de jaarrekening heb overgetypt (fase 1), en opnieuw als ik mijn forecast heb bijgesteld met de markt en de groeiruimte (fase 4). Deze route waardeert het bedrijf en de kaspositie apart: de kasstromen van het bedrijf verdisconteer ik, en de netto cash tel ik één keer op.
+In de snelle analyse wil ik weten welke groei de koers vraagt. Daar is een rekensom met één kasstroom en één onbekende genoeg. Ik reken hem twee keer: een eerste keer zodra ik de jaarrekening heb overgetypt (2.1), en opnieuw als ik mijn forecast heb bijgesteld met de markt en de groeiruimte (2.4). Deze route waardeert het bedrijf en de kaspositie apart: de kasstromen van het bedrijf verdisconteer ik, en de netto cash tel ik één keer op.
 
 ### De aangepaste vrije kasstroom
 
@@ -327,7 +327,7 @@ De marktkapitalisatie reken ik met de uitstaande aandelen van de voorpagina van 
 
 ### Mijn base en de modelwaarde
 
-Naast de ingeprijsde groei zet ik mijn eigen verwachting. Die reken ik niet met één groeivoet, maar met de forecast in mijn werkboek: per jaar de prestatieparameters, de omzet, de kosten en de belasting. Van de operationele winst zonder rente maak ik de winst na belasting. Met een kasstroomconversie kom ik dan op de aangepaste FCF per jaar. Die verdisconteer ik met dezelfde r van 10 procent en g van 2 procent. De waarde per aandeel is (modelwaarde + netto cash) / verwaterde aandelen.
+Naast de ingeprijsde groei zet ik mijn eigen verwachting. Die reken ik niet met één groeivoet, maar met de forecast in mijn werkboek: per jaar de prestatieparameters, de omzet, de kosten en de belasting. Van de operationele winst zonder rente maak ik de winst na belasting. Daarna schat ik vier dingen: hoeveel van die winst als operationele kasstroom binnenkomt, en welk deel van de omzet naar investeringen, leases en aandelenbeloning gaat. Zo kom ik op de aangepaste FCF per jaar. Die verdisconteer ik met dezelfde r van 10 procent en g van 2 procent. De waarde per aandeel is (modelwaarde + netto cash) / verwaterde aandelen.
 
 Dat is één scenario: mijn base. Een bear en een bull reken ik in de snelle analyse niet (besluit, 12 december 2026), want een goede base maken is al moeilijk genoeg. Een bear en een bull worden daarna al snel willekeurig, en dan ben ik aan het gokken. Bij elke keuze in de forecast zet ik de onderbouwing en bij een eigen inschatting `[aanname]`. De uitkomst is een modelwaarde met aannames en een rekendatum, geen koersdoel. Hij laat zien of de rest van het onderzoek de moeite waard is. Bij een negatieve of heel kleine aangepaste FCF reken ik geen waarde en leg ik uit waarom. Drie scenario's, de koopzone en het rendement komen pas uit het winstmodel in de uitgebreide analyse.
 
@@ -499,8 +499,10 @@ Aanpassing van 12 december 2026: de korte route rekent niet meer met bear, base 
 
 Aanvulling van 22 december 2026: 6.1 legt nu uit wat terugrekenen betekent en 6.10 is een volledig voorbeeld. Nieuw in 6.5 is dat inkoop van eigen aandelen maar één keer mag meetellen. Eerder liet ik het aantal aandelen dalen zonder te zeggen dat het geld dan van de kasstroom af moet. Het Gordon-voorbeeld in 6.6 rekent nu met 2 procent groei in plaats van 3 procent.
 
+Aanpassing van 24 december 2026: in de korte route schat ik de kasstroom nu met vier zichtbare verhoudingen in plaats van één conversie. De gevoeligheidsanalyse staat op het tabblad aannames, en bij de scenario's staan geen kanspercentages meer.
+
 De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en vormt geen persoonlijk beleggingsadvies. Beleggen brengt risico's met zich mee. De waarde van beleggingen kan fluctueren en je kunt je inleg verliezen. Resultaten uit het verleden bieden geen garantie voor de toekomst. Raadpleeg een erkende financieel adviseur voor advies op maat. Belegger Kees is geen geregistreerde beleggingsonderneming bij de AFM.
 
 ---
 
-Bijgewerkt: 22 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

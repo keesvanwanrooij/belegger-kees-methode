@@ -14,7 +14,7 @@ Ik deel een analyse pas wanneer ik zelf kan uitleggen wat ik heb onderzocht, waa
 
 ## Wat een lezer in een rapport moet kunnen vinden
 
-Een openbaar rapport vermeldt minimaal de onderzoeksvraag, het bedrijf en de notering, de gebruikte periode, de belangrijkste bronnen, mijn afweging, risico's, onzekerheden, datum en relevante belangen. Links brengen je naar de uitleg over de gebruikte methode.
+Een openbaar rapport vermeldt minimaal de onderzoeksvraag, het bedrijf en de notering, de gebruikte periode, de belangrijkste bronnen, mijn afweging, risico's, onzekerheden, datum, relevante belangen en waar ik AI voor heb gebruikt. Noem ik een koersdoel of oordeel van een analist, dan staan het huis, de datum en de link erbij. Links brengen je naar de uitleg over de gebruikte methode.
 
 Een rapport mag duidelijk maken dat ik een bedrijf interessant vind. Het schrijft niet voor wat jij moet kopen, verkopen of aanhouden. Mijn afweging geldt voor mijn informatie, verwachtingen en situatie op dat moment.
 
@@ -30,4 +30,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 21 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

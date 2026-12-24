@@ -6,11 +6,11 @@ Ook met zorgvuldig onderzoek kan een koers na mijn aankoop verder dalen. Ik wil 
 
 ## 8.1 De rol van technische analyse
 
-In de snelle analyse is de technische analyse fase 6, direct na de prijs-kwaliteitmatrix. Ik koop het liefst op een hogere bodem: na een daling eerst een hogere top, en daarna een terugval die boven de vorige bodem blijft. Op de weekgrafiek zoek ik daarvoor de toppen en bodems, steun en weerstand, en het Fibonacci-niveau van 38,2 procent tussen de laatste bodem en de nieuwe top. Daarnaast gebruik ik onder meer de Stoch RSI, een momentumindicator die laat zien of de koers binnen zijn recente bereik relatief hoog of laag staat, en het 200-weeks voortschrijdend gemiddelde, ook wel de 200-weeks SMA. Dat helpt mij om de koersontwikkeling in een langere periode te plaatsen.
+Ik lees de grafiek twee keer: in de snelle analyse direct na de prijs-kwaliteitmatrix, en opnieuw aan het eind van een uitgebreide analyse, want dan is de eerste grafiek verouderd. Ik koop het liefst op een hogere bodem: na een daling eerst een hogere top, en daarna een terugval die boven de vorige bodem blijft. Op de weekgrafiek zoek ik daarvoor de toppen en bodems, steun en weerstand, en het Fibonacci-niveau van 38,2 procent tussen de laatste bodem en de nieuwe top. Daarnaast gebruik ik onder meer de Stoch RSI, een momentumindicator die laat zien of de koers binnen zijn recente bereik relatief hoog of laag staat, en het 200-weeks voortschrijdend gemiddelde, ook wel de 200-weeks SMA. Dat helpt mij om de koersontwikkeling in een langere periode te plaatsen.
 
 Tijdens uitgebreider onderzoek kan ik trendlijnen toevoegen. Ik zie die als manieren om koersgedrag te beschrijven. Ze vertellen mij niet met zekerheid wat de volgende beweging wordt.
 
-Indicatoren hangen af van hun instellingen. Bij Stoch RSI noteer ik de gebruikte periode en schaal: 0–1 of 0–100. Een waarde van 0,5 en een waarde van 50 kunnen dezelfde positie op verschillende schalen beschrijven.
+Indicatoren hangen af van hun instellingen. Bij Stoch RSI noteer ik de gebruikte periode en schaal: 0 tot 1 of 0 tot 100. Een waarde van 0,5 en een waarde van 50 kunnen dezelfde positie op verschillende schalen beschrijven.
 
 Een stijgende trend kan mijn vertrouwen in het moment ondersteunen. Er geldt geen verplichte combinatie van twee groene signalen of een vaste indicatorgrens waarboven ik moet kopen.
 
@@ -74,4 +74,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 13 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

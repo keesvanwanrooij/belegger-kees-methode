@@ -360,7 +360,7 @@ Met een screener breng je duizenden bedrijven terug tot een lijst die je kunt do
 
 ### 7.2 Hoe weet ik of een bedrijf een goede belegging kan zijn?
 
-Begin bij het verdienmodel: kun je in twee minuten uitleggen wie betaalt, waarvoor en waarom die klant terugkomt? Kijk daarna naar groei, marge, balans en prijs. Mijn [snelle analyse](../02-Manifesto/04-Snelle-Analyse.md) helpt kiezen waar je volgende twintig onderzoeksuren heen gaan.
+Begin bij het verdienmodel: kun je in twee minuten uitleggen wie betaalt, waarvoor en waarom die klant terugkomt? Kijk daarna naar groei, marge, balans en prijs. Mijn [snelle analyse](../02-Manifesto/04-Snelle-Analyse.md) helpt kiezen welk bedrijf een uitgebreide analyse waard is.
 
 ### 7.3 Hoe bepaal ik wat een aandeel waard is?
 
@@ -380,7 +380,7 @@ Schrijf de bear case eerst: wat moet er gebeuren om deze belegging te laten misl
 
 ### 7.7 Hoeveel tijd kost het om een aandeel goed te onderzoeken?
 
-Een eerste verkenning kost een paar uur. Een grondige analyse die je kunt verdedigen kost al snel twintig uur of meer. Dat is ook waarom ik eerst snel filter en pas daarna diep ga.
+Een eerste verkenning kost een paar uur. Een grondige analyse die je kunt verdedigen kost al snel tientallen uren, en die van mij mag honderd uur kosten. Dat is ook waarom ik eerst snel filter en pas daarna diep ga.
 
 ### 7.8 Wat heeft NLP met aandelenanalyse te maken?
 
@@ -732,4 +732,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 14 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

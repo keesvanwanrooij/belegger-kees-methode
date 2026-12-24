@@ -12,17 +12,9 @@ Ik onderscheid gerapporteerde cijfers, eigen berekeningen, verwachtingen van and
 
 ## Een publicatie voorbereiden
 
-Voor ik een aandelenanalyse publiceer, controleer ik:
+Voordat ik een aandelenanalyse publiceer, loop ik de zeven punten van de [publicatiecontrole](07-Publicatiecontrole.md) na. Ook laat ik zien waar ik AI voor heb gebruikt, en zet ik de status, de auteur, de datum en links naar de uitleg erbij.
 
-- Is het onderzochte bedrijf met de juiste notering en verslagperiode herkenbaar?
-- Zijn belangrijke feiten, bronnen en berekeningen gecontroleerd?
-- Zijn onzekerheden, risico's en mogelijke tegenargumenten begrijpelijk beschreven?
-- Is mijn positie of een ander relevant belang op de publicatiedatum bevestigd en vermeld?
-- Is zichtbaar waar ik AI voor heb gebruikt en wat ik zelf heb beoordeeld?
-- Zijn persoonsgegevens, interne notities en niet-toegestaan bronmateriaal buiten de publicatie gebleven?
-- Zijn de status, auteur, datum en vervolglinks duidelijk?
-
-Deze controles gaan over zorgvuldigheid bij publiceren. Ze zijn iets anders dan de flexibele onderzoeksrichtlijnen voor de keuze of ik een aandeel verder analyseer.
+Die controle gaat over zorgvuldigheid bij publiceren. Ze is iets anders dan de flexibele onderzoeksrichtlijnen voor de keuze of ik een aandeel verder analyseer.
 
 Ik publiceer alleen een tekst die ik zelf heb nagelezen. Ruwe notities, eerste versies en levende werkdossiers blijven buiten de openbare repository.
 
@@ -48,4 +40,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 21 september 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

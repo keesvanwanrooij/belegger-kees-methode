@@ -26,8 +26,8 @@ De reden om te volgen staat in een aparte kolom: een open onderzoeksvraag, watch
 
 ## Hoe ik het bijhoud
 
-1. **Na elke stap.** Bij stap 1 komt een kandidaat erbij. Bij stap 2 verandert de fase en komen de these en de open vraag erbij. Aan het eind van stap 3 komen koopzone, verwacht rendement en het kerncijfer erbij. Bij stap 6 verandert de reden om te volgen.
-2. **Bij nieuwe cijfers.** Bij een kwartaal- of halfjaarbericht vergelijk ik het kerncijfer met mijn verwachting, werk ik de parameters bij als het beeld verandert, en zet ik de datum van de update. Tien tot vijftien minuten per naam. Bij een overname, een financieringsprobleem of een onverwachte ontwikkeling wordt het meer, en dan is dat een bewuste keuze.
+1. **Na elke stap.** Bij stap 1 komt een kandidaat erbij. Bij stap 2 verandert de fase en komen de these en de open vraag erbij. Bij stap 3 werk ik na elke fase de belangrijkste open vraag en de volgende actie bij, en aan het eind komen de koopzone, het verwachte rendement en het kerncijfer erbij. Bij stap 6 verandert de reden om te volgen.
+2. **Bij nieuwe cijfers.** Bij een kwartaal- of halfjaarbericht vergelijk ik het kerncijfer met mijn verwachting, werk ik de parameters bij als het beeld verandert, en zet ik de datum van de update. Daarna open ik het werkboek van het bedrijf. Daar vul ik de nieuwe kolom op signalen in en zoek ik het antwoord op elke vraag die op deze cijfers wachtte. Tien tot vijftien minuten per naam. Bij een overname, een financieringsprobleem of een onverwachte ontwikkeling wordt het meer, en dan is dat een bewuste keuze.
 3. **Bij een prijsalert.** Een alert is een herinnering om opnieuw te kijken, geen koopopdracht. Ik controleer of de analyse nog actueel is en waarom de koers is veranderd, en ga dan naar [stap 6](06-Kopen-Aanhouden-Verkopen.md).
 4. **Wekelijks nieuws.** Eén keer per week laat ik [prompt 5.1](../05-Resources/AI-Prompts/prompts-library.md#51-nieuws) het nieuws samenvatten voor de sectoren, industrieën en bedrijven op mijn lijst. Belangrijke gebeurtenissen verdienen eerder aandacht; een samenvatting pikt niet alles op.
 5. **Per kwartaal.** Ik loop de hele lijst langs met drie vragen: weet ik nog waarom deze naam erop staat, is het onderzoek actueel genoeg, en staat er een zinvolle volgende stap? Een naam die ik niet meer kan uitleggen gaat naar Gestopt, met de reden.
@@ -35,7 +35,7 @@ De reden om te volgen staat in een aparte kolom: een open onderzoeksvraag, watch
 
 ## Prompts
 
-Prompt 5.1 voor het wekelijkse nieuws. Bij een kwartaalbericht dat het beeld verandert: prompt 2.0, datasnapshot, voor de nieuwe cijfers met bron en datum.
+Prompt 5.1 voor het wekelijkse nieuws. Bij een kwartaalbericht dat het beeld verandert: prompt 2.0 en 2.1 voor de nieuwe cijfers met bron en datum. Welke delen van een kwartaalbericht ik dan lees, staat bij [het jaarverslag per fase](Bijlagen/05-Jaarverslag-per-fase.md#na-elk-kwartaal-de-10-q).
 
 ## Checks
 
@@ -61,4 +61,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 2 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

@@ -1,6 +1,6 @@
 # AI-prompts voor aandelenonderzoek
 
-De [promptbibliotheek](prompts-library.md) bevat alle prompts op één pagina, per stap van mijn [analyseproces](../../03-Analyseproces/README.md): van de top 50 bij het screenen en de fasen van de snelle analyse tot de outline van een onderzoeksrapport. Elke prompt is een gewone vraag met een paar punten en de kop waarmee het antwoord begint. Ze horen bij één projectinstructie die op dezelfde pagina staat, en ze werken in een chatbot en in een AI coding agent zoals Claude Code.
+De [promptbibliotheek](prompts-library.md) bevat alle prompts op één pagina, per stap van mijn [analyseproces](../../03-Analyseproces/README.md): van de top 50 bij het screenen, de snelle analyse en de uitgebreide analyse tot de openbare versie van een onderzoeksrapport. De prompts voor de analyses noemen welke onderdelen van een jaarverslag je op dat moment leest; het overzicht staat bij [het jaarverslag per fase](../../03-Analyseproces/Bijlagen/05-Jaarverslag-per-fase.md). Elke prompt is een gewone vraag met een paar punten en de kop waarmee het antwoord begint. Ze horen bij één projectinstructie die op dezelfde pagina staat, en ze werken in een chatbot en in een AI coding agent zoals Claude Code.
 
 Vul bedrijf, ticker en de gevraagde invoer in en gebruik de prompt in een gesprek waarin de projectinstructie staat. Beoordeel eerst of je privégegevens en volledige beschermde rapporten mag delen.
 
@@ -14,4 +14,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

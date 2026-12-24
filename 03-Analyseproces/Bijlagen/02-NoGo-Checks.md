@@ -4,6 +4,8 @@ Ik wil belangrijke belemmeringen vroeg herkennen. Daarom gebruik ik tien directe
 
 Het zijn richtlijnen en geen onvoorwaardelijke afwijsregels. Ik kan verder onderzoeken of gemotiveerd afwijken. Een ontbrekend antwoord is niet hetzelfde als bewijs dat het bedrijf ongeschikt is.
 
+Waar het bewijs voor een check meestal staat, heb ik per plek in het jaarverslag op een rij gezet bij [het jaarverslag per fase](05-Jaarverslag-per-fase.md#waar-een-reden-om-te-stoppen-staat).
+
 De zes aanvullende vragen helpen mij kandidaten vergelijken. Ik gebruik geen puntentelling of verplichte totaalscore. De uitkomst is mijn onderbouwde keuze waar ik onderzoekstijd aan besteed.
 
 ## De tien directe checks
@@ -114,4 +116,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
