@@ -567,8 +567,8 @@ Sluit elke analist af met een profiel van vijf zinnen: hoe het model werkt, waar
 
 Stap 3, het overzicht en mijn model.
 - Zet alle analisten in één tabel: score, oordeel, koersdoel, omzetgroei, marge, waarderingsmethode en de belangrijkste aanname. Welke aanname delen ze, waarover verschillen ze en welk onderwerp uit mijn hefboom noemt niemand?
-- Reken het gewogen gemiddelde van de koersdoelen uit, met de score als gewicht. Tel alleen koersdoelen mee van na de laatste jaar- of halfjaarcijfers, één per huis en in dezelfde valuta. Geef ook het gewone gemiddelde, de hoogste en de laagste.
-- Een koersdoel geldt meestal voor over twaalf maanden. Reken het gewogen gemiddelde daarom één jaar terug met mijn discount rate en leg het dan naast mijn modelwaarde.
+- Reken elk koersdoel terug naar vandaag. Een koersdoel geldt voor twaalf maanden na de publicatie, tenzij het rapport iets anders zegt. Een doel van december 2026 is dus voor december 2027. Deel het door 1 plus mijn discount rate, tot de macht van het aantal jaren dat nog over is.
+- Reken daarna het gewogen gemiddelde van die teruggerekende koersdoelen uit, met de score als gewicht. Tel alleen koersdoelen mee van na de laatste jaar- of halfjaarcijfers, één per huis en in dezelfde valuta. Geef ook het gewone gemiddelde, de hoogste en de laagste, en leg het gewogen gemiddelde naast mijn modelwaarde.
 - Loop de lijst met aanscherpingen langs. Kies per punt: aanpassen, zo laten of verder uitzoeken. Onderbouw elke keuze met een bron, en bij zo laten ook waarom mijn model op die manier gebouwd is.
 - Wijkt mijn modelwaarde meer dan 20 procent af, verklaar dan het hele verschil per aanname. Verander een aanname als het bewijs van de analisten beter is dan het mijne. Is mijn bewijs beter, dan blijft ze staan en schrijf je op waarom.
 - Geef mijn modelwaarde voor en na de voorgestelde aanpassingen. Wacht op mijn akkoord voordat je de forecast verandert.
