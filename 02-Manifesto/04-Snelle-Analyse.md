@@ -93,7 +93,7 @@ Pas als ik weet wat het bedrijf volgens mijn forecast waard is, kijk ik naar de 
 
 Op de weekgrafiek zoek ik de toppen en bodems en de niveaus van steun en weerstand. Daarnaast trek ik een Fibonacci-retracement van de laatste bodem naar de nieuwe top, en het niveau van 38,2 procent is de eerste plek waar ik een hogere bodem verwacht. Staan er indicatoren in mijn grafiek, zoals de 200-weeks SMA, de RSI of de Stoch RSI, dan lees ik die mee. De uitkomst is een zone, wat die hogere bodem zou bevestigen en bij welke koers het patroon mislukt.
 
-Een hogere bodem kan lang op zich laten wachten, en in de tussentijd kan de koers verder stijgen. Die afweging maak ik per aandeel. Ik koop ook nooit alleen omdat de grafiek er goed uitziet, want de modelwaarde uit 2.4 moet boven de zone liggen. Wat de grafiek wel en niet zegt staat in [hoofdstuk 8](08-Timing.md#81-de-rol-van-technische-analyse).
+Een hogere bodem kan lang op zich laten wachten, en in de tussentijd kan de koers verder stijgen. Die afweging maak ik per aandeel. De weekgrafiek is bepalend en met de daggrafiek anticipeer ik op wat de week gaat doen. Ik koop ook nooit alleen omdat de grafiek er goed uitziet, want als richtlijn wil ik een koers die minimaal 30 procent onder de modelwaarde uit 2.4 ligt. Wat de grafiek wel en niet zegt staat in [hoofdstuk 8](08-Timing.md#81-de-rol-van-technische-analyse).
 
 ### 2.7 Management
 
@@ -161,4 +161,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

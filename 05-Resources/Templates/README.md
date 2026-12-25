@@ -8,7 +8,7 @@ Ik kopieer een template naar mijn privé werkmap, geef de kopie de naam van het 
 
 | Bestand | Stap | Wat erin zit | Staat |
 | --- | --- | --- | --- |
-| [01-Universum.xlsx](01-Universum.xlsx) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) | Eén rij per bedrijf met onderzoeksfase, reden om te volgen, gekoppelde koersdata, een mini-waardering en de koopzone bij mijn rendementseis; een overzicht met tellingen en signalen; een onderhoudslijst | Werkversie, formules gecontroleerd |
+| [01-Universum.xlsx](01-Universum.xlsx) | [Stap 5](../../03-Analyseproces/05-Universum-Bijhouden.md) | Eén rij per bedrijf met onderzoeksfase, reden om te volgen, gekoppelde koersdata, een mini-waardering en een koopzone met korting op die waarde; een overzicht met tellingen en signalen; een onderhoudslijst | Werkversie, formules gecontroleerd |
 | [02-Screening.xlsx](02-Screening.xlsx) | [Stap 1](../../03-Analyseproces/01-Screenen.md) | Kandidaten met ticker, DeGiro-code, land, screener, sector, industrie, businessmodel, reden, risico en omzetmodel, met marktgegevens via het gegevenstype Aandelen; wisselkoersen op Fiat; een automatisch overzicht op Ronde; de acht universums en drie landenlijsten uit de [screeners](../Screeners/screeners.md) | Werkversie, in gebruik bij de ronde van september 2026 |
 | [03-Snelle-Analyse.xlsx](03-Snelle-Analyse.xlsx) | [Stap 2](../../03-Analyseproces/02-Snel-Analyseren.md) en [stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) | Eén werkboek per bedrijf, met dertien tabbladen. Welk tabblad ik wanneer gebruik staat [hieronder](#het-werkboek-voor-de-aandelenanalyse) | Werkversie. De tabbladen voor de snelle analyse komen uit mijn eerste echte analyse (december 2026). De andere zijn nieuw en vooral met testcijfers gecontroleerd |
 | [05-Portefeuille.xlsx](05-Portefeuille.xlsx) | [Stap 6](../../03-Analyseproces/06-Kopen-Aanhouden-Verkopen.md) | Posities met these, verkoopregel en signalen; transacties; cash en inleg | Werkversie, formules gecontroleerd |
@@ -81,7 +81,7 @@ Onder de scenario's staan de waarde per aandeel, het rendement per jaar bij de h
 
 Ik heb het tabblad gecontroleerd met het voorbeeld uit [hoofdstuk 6.10](../../02-Manifesto/06-DCF-Model.md#610-een-volledig-voorbeeld). Vul je die cijfers in, dan hoort er 10,55, 24,37 en 38,05 per aandeel uit te komen.
 
-De koopzone op het tabblad besluit volgt uit de scenario's. De onderkant is de koers waarbij het tegenvallende scenario mijn rendementseis haalt en de bovenkant is de koers waarbij het midden dat doet. Daaronder is ruimte voor mijn eigen afweging.
+De koopzone op het tabblad besluit begint 30 procent onder de waarde in het middenscenario, met een tweede lijn op 50 procent. Die twee percentages zijn gele cellen, dus je kunt ze aanpassen. De waarde in het tegenvallende scenario staat ernaast. Onderaan schrijf ik op wat de weekgrafiek en de daggrafiek laten zien en waarom de korting voor mij genoeg is.
 
 ## De rapporten
 
@@ -103,4 +103,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

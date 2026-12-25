@@ -147,7 +147,7 @@ Regel 3. Het bedrijf moet operationele hefboom laten zien. De EBIT-marge moet st
 
 Regel 4. Ik moet het bedrijf beter kunnen begrijpen dan de analisten die het volgen. Lukt dat niet, dan heb ik geen voorsprong, en zonder voorsprong koop ik niet.
 
-Regel 5. Ik koop alleen als mijn berekende waarde minimaal dertig procent boven de huidige koers ligt. Die marge is er niet om winst te maken maar om mijn eigen fouten op te vangen.
+Regel 5. Ik koop met een ruime korting op mijn berekende waarde, want daarmee vang ik mijn eigen fouten op. Als richtlijn ligt de koers minimaal 30 procent onder die waarde en soms wil ik zelfs 50 procent. Hoeveel genoeg is hangt af van de grafiek, van hoe zeker mijn aannames zijn, van hoe diep mijn onderzoek is en van de kwaliteit en het risico van het bedrijf. Het is een ja of een nee waarbij ik dat allemaal afweeg, zonder puntentabel. In [hoofdstuk 8](08-Timing.md#83-een-koopzone-bepalen) werk ik het uit.
 
 ## 1.8 De NLP-technieken die ik echt gebruik
 
@@ -231,4 +231,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 12 november 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

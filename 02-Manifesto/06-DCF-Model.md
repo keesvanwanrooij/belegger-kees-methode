@@ -281,7 +281,7 @@ Bij een koers van 100 en een berekende waarde van 130 is de koersruimte 30 proce
 
 **De omgekeerde waardering.** Ik reken terug welke aanname bij de huidige koers past. Ik houd alle andere aannames vast en los één variabele op, meestal de omzetgroei, met de functie Doelzoeken. Uit één koers kan ik niet tegelijk een unieke groei, marge en multiple afleiden, maar ik zie wel of de markt meer of minder inprijst dan het bedrijf historisch heeft laten zien.
 
-**De koopzone.** Ik reken elk scenario door met mijn rendementseis als discount rate. De waarde die eruit komt is de hoogste koers waarbij ik dat rendement nog haal. Het tegenvallende scenario geeft de onderkant van mijn koopzone en het middenscenario de bovenkant. Hoe verder die twee uit elkaar liggen, hoe minder zeker ik ben van het bedrijf.
+**De koopzone.** Ik reken elk scenario door met mijn rendementseis als discount rate. De waarde die eruit komt is de hoogste koers waarbij ik dat rendement nog haal. Mijn koopzone begint als richtlijn 30 procent onder de waarde in het middenscenario, met een tweede lijn op 50 procent. Het tegenvallende scenario leg ik ernaast. Hoe verder die twee waarden uit elkaar liggen, hoe minder zeker ik ben van het bedrijf en hoe meer korting ik wil. De afweging staat in [hoofdstuk 8](08-Timing.md#83-een-koopzone-bepalen).
 
 **De scenario's naast elkaar.** Ik vergelijk de drie scenario's zonder kanspercentages en zonder gemiddelde, want die percentages zou ik zelf verzinnen. Wat mij het meest zegt, is het tegenvallende scenario: levert dat nog een rendement op dat ik acceptabel vind, dan heb ik een sterke zaak. Levert alleen het gunstige scenario iets op, dan heb ik een hoop.
 
@@ -342,7 +342,7 @@ Een fictief rekenvoorbeeld: een aangepaste FCF van 100, een koers van 40, 40 mil
 | Rente en cash | Rente eruit, netto cash één keer erbij | Rente zit in de winst, cash komt er niet apart bij |
 | Aandelenbeloning | Aftrekken, aantal aandelen vlak | In de nettowinst, verwatering apart in het aantal aandelen |
 | Eindwaarde | Eeuwige groei, EV/FCF als controle | Exit P/E op jaar 10, Gordon als controle |
-| Uitkomst | Ingeprijsde groei en één modelwaarde per aandeel uit mijn base | Intern rendement en koopzone uit drie scenario's |
+| Uitkomst | Ingeprijsde groei en één modelwaarde per aandeel uit mijn base | Intern rendement uit drie scenario's en een koopzone met korting op het middenscenario |
 
 Elke kolom klopt op zichzelf, en de fouten ontstaan als je ze mengt. Daarom controleer ik elke berekening op drie vragen. Zit de rente in de kasstroom en tel ik de cash ook op? Trek ik aandelenbeloning af en laat ik het aantal aandelen ook groeien of krimpen? Staat er een P/E op een kasstroom van de onderneming, of een EV/FCF op een winst voor de aandeelhouder?
 
@@ -402,7 +402,7 @@ Ik koop voor 20, krijg tien jaar de FCFE per aandeel en verkoop daarna voor 42,8
 | Rendement per jaar bij een koers van 20 | 1,7% | 12,6% | 18,3% |
 | Deel uit de eindwaarde | 54% | 68% | 74% |
 
-Mijn koopzone loopt hier van ongeveer 10,50 tot 24,50. De koers van 20 ligt erin, maar dichter bij de bovenkant. In het midden verdien ik dan genoeg en als het tegenvalt maar 1,7 procent per jaar. Of dat goed genoeg is hangt af van hoe waarschijnlijk ik het tegenvallende scenario vind en van mijn andere kansen.
+Mijn koopzone begint 30 procent onder de waarde in het midden, dus op 17,06. De tweede lijn met 50 procent korting ligt op 12,19. De koers van 20 ligt maar 18 procent onder mijn waarde en dus nog boven de zone. In het midden verdien ik dan genoeg, maar als het tegenvalt is het maar 1,7 procent per jaar. Ik zou hier dus wachten op een lagere koers.
 
 ### Stap 5: hoe gevoelig is de uitkomst?
 
@@ -505,4 +505,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

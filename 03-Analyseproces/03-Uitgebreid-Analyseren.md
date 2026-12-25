@@ -125,9 +125,9 @@ Ik laat AI mijn werkboek en mijn rapport nakijken in een nieuw gesprek, want daa
 
 ### 3.11 Conclusie
 
-Ik zoek de koers waarbij het middenscenario mijn rendementseis haalt en de koers waarbij het tegenvallende scenario dat doet. Daartussen ligt mijn koopzone. Aan de onderkant ben ik ook bij tegenvallen tevreden. Een vaste korting van 30 procent gebruik ik niet, want de zone volgt uit de scenario's.
+Mijn koopzone begint als richtlijn 30 procent onder de waarde in het middenscenario. Bij 50 procent korting trek ik een tweede lijn, want zoveel wil ik ongeveer als er nog geen bullish signaal op de grafiek staat. De waarde in het tegenvallende scenario leg ik ernaast. Of ik koop is een ja of een nee waarbij ik de grafiek, de zekerheid van mijn aannames, de diepte van mijn onderzoek en de kwaliteit en het risico afweeg. Hoe ik dat doe staat in [hoofdstuk 8](../02-Manifesto/08-Timing.md#83-een-koopzone-bepalen).
 
-Ik schrijf ook op wat er waar moet zijn om te kopen, welk cijfer ik volg en wat mijn verwachting zou veranderen. Daarna kijk ik met een nieuwe weekgrafiek naar het moment, met [dezelfde prompt als in de snelle analyse](../05-Resources/AI-Prompts/prompts-library.md#26-technische-analyse). Past de prijs niet, dan gaat het dossier naar de watchlist.
+Ik schrijf ook op wat er waar moet zijn om te kopen, welk cijfer ik volg en wat mijn verwachting zou veranderen. Daarna kijk ik met een nieuwe weekgrafiek en daggrafiek naar het moment, met [dezelfde prompt als in de snelle analyse](../05-Resources/AI-Prompts/prompts-library.md#26-technische-analyse). Past de prijs niet, dan gaat het dossier naar de watchlist.
 
 Als laatste maak ik het rapport af. Ik schrijf de conclusie en de managementsamenvatting, en werk elke tabel met cijfers uit mijn forecast bij naar de definitieve waarden.
 
@@ -165,4 +165,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

@@ -12,7 +12,7 @@ Eén rij per bedrijf, altijd actueel, met de fase, de reden om te volgen, de laa
 
 ## Template en tabblad
 
-`01-Universum.xlsx`. Het tabblad Universum heeft per bedrijf de identificatie, de fase als keuzelijst, de datums, de gekoppelde koersdata, mijn parameters en de mini-waardering die daaruit volgt: winst per aandeel in jaar 10, waarde per aandeel bij mijn target P/E, verwacht rendement per jaar bij de huidige koers, en de koopzone bij mijn rendementseis. Het tabblad Overzicht telt per fase. Het tabblad Onderhoud is de checklist van wat ik wanneer bijwerk.
+`01-Universum.xlsx`. Het tabblad Universum heeft per bedrijf de identificatie, de fase als keuzelijst, de datums, de gekoppelde koersdata, mijn parameters en de mini-waardering die daaruit volgt: winst per aandeel in jaar 10, waarde per aandeel bij mijn target P/E, verwacht rendement per jaar bij de huidige koers, en de koopzone, die 30 procent onder de waarde bij mijn rendementseis begint. Het tabblad Overzicht telt per fase. Het tabblad Onderhoud is de checklist van wat ik wanneer bijwerk.
 
 | Fase | Wat ik ermee bedoel |
 | --- | --- |
@@ -61,4 +61,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

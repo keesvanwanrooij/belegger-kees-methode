@@ -368,7 +368,7 @@ Begin je antwoord met ## 2.5 Prijs-kwaliteitmatrix
 ### 2.6 Technische analyse
 
 ```text
-Help mij een moment te kiezen om in te stappen. Mijn doel is kopen op een hogere bodem in een stijgende trend. Gebruik de koersgrafiek die ik als afbeelding meestuur, en de modelwaarde uit 2.4 of de koopzone uit 3.11.
+Help mij een moment te kiezen om in te stappen. Ik koop het liefst op een hogere bodem. Gebruik de weekgrafiek en de daggrafiek die ik als afbeelding meestuur, en de modelwaarde uit 2.4 of de koopzone uit 3.11. De weekgrafiek is bepalend. Met de daggrafiek anticipeer ik op wat de weekgrafiek gaat doen.
 
 Lees eerst af wat er op de grafiek staat: het aandeel, of het een dag-, week- of maandgrafiek is, de laatste koers met datum, en welke lijnen en indicatoren erin staan met hun instellingen. Noem alleen getallen die je op de grafiek kunt aflezen, en zeg het als iets niet leesbaar is.
 
@@ -376,12 +376,14 @@ Analyseer daarna de koers op hogere toppen en bodems (HH en HL) en lagere toppen
 
 Beantwoord het volgende:
 - Wat is de trend? Noem de toppen en bodems met koers en datum, en zeg of er na een daling al een hogere top is.
+- Welk bullish signaal staat er op de weekgrafiek: de koers draait op een steunniveau, een eerste hogere top na een daling, een hogere bodem, een lopende stijgende trend of een indicator die draait? Zeg het ook als er geen is.
+- Wat laat de daggrafiek zien, en wat kan dat betekenen voor de weekgrafiek? Spreken ze elkaar tegen, leg dan uit waarom en bij welke koers die verwachting niet klopt.
 - Waar liggen steun en weerstand, en waar ligt het niveau van 38,2 procent?
 - In welke zone kan de volgende hogere bodem ontstaan, en hoeveel procent ligt die onder de koers?
 - Wat bevestigt die hogere bodem? Denk aan een week die sluit boven de top van de week ervoor, een Stoch RSI die onder 20 omhoog kruist, of meer volume bij de stijging.
 - Bij welke koers mislukt het patroon, omdat er dan een lagere bodem ontstaat?
 - Hoe lang duurden eerdere terugvallen na een hogere top op deze grafiek?
-- Hoe verhouden de zone en de huidige koers zich tot de modelwaarde of de koopzone?
+- Hoeveel procent liggen de zone en de huidige koers onder de modelwaarde of de waarde in het midden? Als richtlijn wil ik minimaal 30 procent, en zonder bullish signaal eerder 50 procent of meer.
 
 Een grafiek laat zien hoe de koers zich tot nu toe gedroeg. Wat de volgende beweging wordt, weet niemand zeker, en de keuze om te kopen of te wachten maak ik zelf.
 
@@ -390,7 +392,7 @@ Begin je antwoord met ## 2.6 Technische analyse
 
 Ik gebruik deze prompt twee keer. In de snelle analyse, want soms koop ik dan al een eerste deel, en opnieuw bij 3.11, want na een uitgebreide analyse is de eerste grafiek verouderd.
 
-**De grafiek maken.** Ik gebruik een weekgrafiek, want daarop zie je de trend van de laatste jaren zonder de ruis van losse dagen. Open het aandeel in TradingView of in de grafiek van je broker, kies één kaars per week en zet de hele periode sinds de beursgang in beeld, het liefst met een logaritmische schaal. Kun je indicatoren toevoegen, zet dan de SMA 200, een EMA 10 of 20, de RSI 14 en de Stoch RSI erbij. Niet iedereen kan dat in de gratis versie van zijn grafiekprogramma, en dan werkt de prompt ook met alleen de koers en het volume. Zorg dat de laatste koers en de datums op de as leesbaar zijn, en maak een schermafbeelding van het hele venster.
+**De grafiek maken.** Ik begin met een weekgrafiek, want daarop zie je de trend van de laatste jaren zonder de ruis van losse dagen. Daarna maak ik op dezelfde manier een daggrafiek van ongeveer het laatste jaar. Open het aandeel in TradingView of in de grafiek van je broker, kies één kaars per week en zet de hele periode sinds de beursgang in beeld, het liefst met een logaritmische schaal. Kun je indicatoren toevoegen, zet dan de SMA 200, een EMA 10 of 20, de RSI 14 en de Stoch RSI erbij. Niet iedereen kan dat in de gratis versie van zijn grafiekprogramma, en dan werkt de prompt ook met alleen de koers en het volume. Zorg dat de laatste koers en de datums op de as leesbaar zijn, en maak een schermafbeelding van het hele venster.
 
 ### 2.7 Management (vragen 15 en 16)
 
@@ -888,7 +890,8 @@ Stap 1, het besluit. Zet op main onder Vastgezet de koers en de datum van vandaa
 - Wat dacht ik na de snelle analyse, staat elke pijler uit 3.3 nog, en welk bewijs veranderde mijn beeld het meest?
 - Wat is de uitkomst van de tien checks en zes vragen, nu met bewijs? Noem per check de bron, en zeg waar de uitkomst anders is dan in de snelle analyse. De uitleg staat op https://github.com/keesvanwanrooij/belegger-kees-methode/blob/main/03-Analyseproces/Bijlagen/02-NoGo-Checks.md.
 - Welke scores van 1 tot 10 stel je voor bij kwaliteit en prijs, met de feiten erachter?
-- Bij welke koers haalt het tegenvallende scenario mijn rendementseis, dus de discount rate op financials, en bij welke koers het middenscenario? Daartussen ligt mijn koopzone. Waar staat de koers nu?
+- Wat is de waarde in het middenscenario en in het tegenvallende scenario, bij de discount rate op financials? Mijn koopzone begint als richtlijn 30 procent onder het midden, met een tweede lijn op 50 procent. Waar staat de koers nu?
+- Hoeveel korting past bij dit aandeel? Weeg de grafiek, de zekerheid van mijn aannames, de diepte van het onderzoek en de kwaliteit en het risico in gewone zinnen af, zonder score.
 - Hoeveel kan ik verliezen in het tegenvallende scenario, en is het rendement in het midden dat waard?
 - Hoe staat dit aandeel naast de beste drie andere namen in mijn universum?
 - Wat moet er waar zijn om te kopen? Geef maximaal vijf voorwaarden die ik kan controleren.
@@ -897,7 +900,7 @@ Stap 1, het besluit. Zet op main onder Vastgezet de koers en de datum van vandaa
 - Wat pleit voor kopen, voor de watchlist en voor stoppen?
 Werk mijn these uit 3.3 bij, in vijf zinnen die ik over een jaar kan controleren. Vul daarna het tabblad besluit en de regel voor mijn universum in als voorstel. De keuze maak ik zelf.
 
-Stap 2, het moment. Lees mijn nieuwe weekgrafiek volgens prompt 2.6 en leg de zone voor een hogere bodem naast de koopzone.
+Stap 2, het moment. Lees mijn nieuwe weekgrafiek en daggrafiek volgens prompt 2.6 en leg de zone voor een hogere bodem naast de koopzone. Zeg daarna of de korting met dit beeld genoeg lijkt, met wat ervoor en wat ertegen pleit.
 
 Stap 3, het rapport afmaken.
 - Schrijf na mijn keuze het hoofdstuk Conclusie: mijn keuze met de reden, de koopzone, de voorwaarden, het cijfer dat ik volg, de scores voor prijs en kwaliteit en het technische beeld.
@@ -968,4 +971,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
