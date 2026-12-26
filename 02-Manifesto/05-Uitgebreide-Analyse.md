@@ -38,7 +38,7 @@ Voordat ik het eerste rapport open, schrijf ik op wat ik zelf verwacht. Anders n
 
 Hier schrijf ik op waarom ik dit aandeel zou kopen. Mijn these is vijf zinnen lang en rust op drie pijlers, en elke pijler is een aanname in mijn model. Dan kan ik later precies zien welk deel van mijn verhaal niet klopte. Ik schrijf haar op voordat ik kijk wat de markt gelooft.
 
-Daarna leg ik drie verwachtingen naast elkaar: wat de koers inprijst, wat analisten verwachten en wat ik verwacht. Ook vraag ik mij af wie er verkoopt en waarom. De markt hoeft van mij niet altijd ongelijk te hebben. Groeit de winst per aandeel vijf jaar lang hard genoeg, dan haal ik mijn rendement ook als de P/E gelijk blijft. Heb ik een hogere P/E nodig, dan moet ik kunnen uitleggen waarom die komt, en anders stop ik.
+Daarna leg ik drie verwachtingen naast elkaar: wat de koers inprijst, wat analisten verwachten en wat ik verwacht. Ook vraag ik mij af wie er verkoopt en waarom. De markt hoeft van mij niet altijd ongelijk te hebben. Groeit de winst per aandeel vijf jaar lang hard genoeg, dan haal ik mijn rendement ook als de P/E gelijk blijft. Heb ik een hogere P/E nodig, dan wil ik kunnen uitleggen waarom die komt. Lukt dat niet, dan is dat een sterke reden tegen het aandeel, en die weeg ik af met de rest.
 
 Uit mijn pijlers kies ik maximaal drie onderzoeksvragen. Zonder vraag ga ik verzamelen, en dan heb ik na twintig uur veel informatie en nog geen antwoord.
 
@@ -159,4 +159,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 26 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

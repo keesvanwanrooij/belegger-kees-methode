@@ -68,7 +68,7 @@ In de snelle analyse toets ik een bedrijf aan tien directe No Go checks en zes a
 | Nr. | Check of vraag | Prompt |
 | --- | --- | --- |
 | 1 | Kan ik de beoogde positie praktisch uitvoeren? | 2.0 |
-| 2 | Hoe groot kan het bedrijf worden? Alleen autonome groei telt, en die moet dubbelcijferig zijn. | 2.0 en 2.3 |
+| 2 | Hoe groot kan het bedrijf worden? Alleen autonome groei telt, met ongeveer 10 procent per jaar of meer als richtlijn. | 2.0 en 2.3 |
 | 3 | Begrijp ik hoe het bedrijf geld verdient? | 2.2 |
 | 4 | Wat levert extra omzet de aandeelhouder op? | 2.3 |
 | 5 | Wat zegt een eerste waarderingsvergelijking? | 2.4 |
@@ -121,6 +121,7 @@ Houd je bij elk antwoord aan deze afspraken:
 - Antwoord in gewoon Nederlands, kort, en begin met de kop die ik in de vraag noem.
 - Heeft een prompt stappen, doe dan één stap per antwoord. Sluit elke stap af met ### Wat opvalt en wacht tot ik "verder" typ. Verwerk eerst mijn feedback.
 - Geef onderzoek en geen advies. De beslissing is van mij.
+- Behandel elk cijfer als een richtlijn. Ik kies met een ja of een nee op basis van alle redenen samen. Noem een cijfer dus als het punt waar ik ga twijfelen en opnieuw kijk, en leg het naast de andere redenen voor en tegen.
 
 Zo lees je de verslagen:
 - Elke prompt noemt de items van een 10-K en een 20-F die erbij horen. Voor een ander jaarverslag en het prospectus staat de plek in 03-Analyseproces/Bijlagen/05-Jaarverslag-per-fase.md.
@@ -208,12 +209,12 @@ Begin je antwoord met # Top 50, [datum]
 ```text
 Help mij deze [aantal] bedrijven uit de industrie [industrie] te vergelijken, zodat ik weet welk bedrijf als eerste een snelle analyse krijgt. Ik vond ze via [bron]. Lees eerst wat ik meegeef, vul het aan met actuele openbare informatie en zeg wat je niet kon openen: [per bedrijf de naam, ticker, beurs, link naar investor relations en link naar het verslag].
 
-Ik zoek de beste verhouding tussen prijs en kwaliteit: hoeveel structurele groei en winst krijg ik voor de prijs, hoe zeker is die groei en welk risico hoort erbij? Weinig analisten is een pluspunt. Mijn groeidrempel is 12 procent omzetgroei per jaar, 15 procent is sterk en 20 procent is uitzonderlijk. Lagere groei kan winnen op kwaliteit, voorspelbaarheid, waardering en risico. Beantwoord het volgende:
+Ik zoek de beste verhouding tussen prijs en kwaliteit: hoeveel structurele groei en winst krijg ik voor de prijs, hoe zeker is die groei en welk risico hoort erbij? Weinig analisten is een pluspunt. Als richtlijn zoek ik ongeveer 12 procent omzetgroei per jaar, 15 procent is sterk en 20 procent is uitzonderlijk. Lagere groei kan winnen op kwaliteit, voorspelbaarheid, waardering en risico. Beantwoord het volgende:
 - Wat is per bedrijf de bear case, en welk deel van de recente groei komt uit prijs, de cyclus of eenmalige factoren?
 - Wat is per bedrijf het verdienmodel in maximaal 5 zinnen, met de omzetparameters en hun plafond? Denk aan klanten maal omzet per klant of winkels maal omzet per winkel.
 - Hoe verhouden de bedrijven zich op structurele groei, winstgroei, financieel risico, operationele hefboom, analistendekking en waardering? Zet dat in één tabel en zeg welk verschil de doorslag geeft.
 - Kan een van de bedrijven tien keer zijn marktkapitalisatie halen, de 10-bagger van Peter Lynch? Reken uit wat omzet, marge, aantal aandelen en multiple daarvoor moeten doen.
-- Welk cijfer moet ik per bedrijf volgen, en bij welke waarde slaat het oordeel om?
+- Welk cijfer moet ik per bedrijf volgen, en bij welke waarde ga ik twijfelen aan het oordeel?
 - Welk bedrijf komt als eerste aan de beurt, en waarom? Zet de rest op volgorde met één zin per bedrijf.
 - Welke drie vragen wil ik in de snelle analyse van dat bedrijf beantwoorden?
 
@@ -426,7 +427,7 @@ Begin je antwoord met ## 2.8 Pre-mortem
 
 **De signalen volgen.** De tabel uit de pre-mortem neem ik regel voor regel over op het tabblad signalen in het werkboek van het bedrijf, dus het verhaal blijft in het document en de signalen worden parameters die ik volg. Per signaal staan daar de drempel, de grens, de bron en per kwartaal de waarde, met een regel die zelf aangeeft of de drempel geraakt is. Waar de waarde al in financials staat, verwijs ik ernaar in plaats van haar over te typen. Na elk kwartaalbericht vul ik de volgende kolom in. Zo zie ik vroeg of mijn verhaal begint te schuiven, en niet pas als de koers het mij vertelt.
 
-Ik volg twee soorten indicatoren. Een leidende indicator loopt vooruit op de cijfers, zoals de pijplijn van nieuwe vestigingen, het aantal ondertekeningen of de groei per klant. Een volgende indicator laat zien wat er al gebeurd is, zoals de omzetgroei, de marge, de aandelenbeloning en het aantal aandelen. Een leidend signaal is mijn vroege waarschuwing en een volgend signaal bevestigt het. Een geraakte drempel is voor mij een reden om de analyse opnieuw te doen met prompt 2.0 en 2.8, en daarna kies ik of ik verkoop.
+Ik volg twee soorten indicatoren. Een leidende indicator loopt vooruit op de cijfers, zoals de pijplijn van nieuwe vestigingen, het aantal ondertekeningen of de groei per klant. Een volgende indicator laat zien wat er al gebeurd is, zoals de omzetgroei, de marge, de aandelenbeloning en het aantal aandelen. Een leidend signaal is mijn vroege waarschuwing en een volgend signaal bevestigt het. De drempel is het cijfer waarbij ik ga twijfelen. Wordt hij geraakt, dan kijk ik opnieuw met prompt 2.0 en 2.8 en weeg ik daarna alle redenen samen af.
 
 ### 2.9 Checks en keuze
 
@@ -444,7 +445,7 @@ Stap 2, de checks. De tien directe No Go checks en zes aanvullende vragen staan 
 - Is er een belemmering die groot genoeg is om te stoppen?
 - Welke checks zijn nog onbekend, en wat heb ik nodig om ze te beantwoorden?
 - Wat stel je voor: verder onderzoeken, later terugkomen of stoppen? Leg het uit in maximaal tien regels.
-- Welke hoogstens vijf open vragen bepalen of dit aandeel een uitgebreide analyse waard is, en welk antwoord betekent voor mij stoppen?
+- Welke hoogstens vijf open vragen bepalen of dit aandeel een uitgebreide analyse waard is, en welk antwoord zou mij het meest laten twijfelen?
 - Welke cijfers uit eerdere antwoorden moet ik verbeteren?
 
 Begin elk antwoord met ## 2.9 Checks en keuze, stap [nummer]
@@ -618,9 +619,9 @@ De scores, het gewogen koersdoel en de consensus staan op het tabblad analisten,
 ```text
 Help mij mijn investment case op te schrijven: wat denk ik, wat gelooft de markt en hoe zie ik straks wie gelijk heeft? Gebruik de analisten uit 3.2, de grote aandeelhouders uit 3.0, mijn open vragen en artikelen over het bedrijf van de laatste twaalf maanden. Zeg welke bronnen je niet kon openen. Wat het bestuur zelf verwacht staat in item 7 van een 10-K of item 5.A van een 20-F, en de koppen van de risico's staan in item 1A of 3.D. Werk in vier stappen.
 
-Stap 1, mijn these. Stel mij eerst drie open vragen met de cijfers erbij, en wacht op mijn antwoord: waarom zou ik dit aandeel kopen, aan welke aanname twijfel ik het meest, en bij welk cijfer in welk jaar koop ik het niet?
-- Schrijf daarna mijn these in vijf zinnen: wat het bedrijf gaat doen met een cijfer en een jaar, waarom dat lukt, wat de koers nu verwacht, wat het aandeel dan waard is, en welk cijfer mij binnen een jaar ongelijk kan geven.
-- Welke drie pijlers dragen die these? Begin bij de drie aannames die ik in 3.0 vastlegde. Geef per pijler mijn waarde, het effect per aandeel bij de slechtste waarde die ik daar opschreef, het sterkste bewijs ervoor en ertegen, en het cijfer waarbij de pijler niet meer klopt.
+Stap 1, mijn these. Stel mij eerst drie open vragen met de cijfers erbij, en wacht op mijn antwoord: waarom zou ik dit aandeel kopen, aan welke aanname twijfel ik het meest, en welk cijfer zou mij van gedachten laten veranderen?
+- Schrijf daarna mijn these in vijf zinnen: wat het bedrijf gaat doen met een cijfer en een jaar, waarom dat lukt, wat de koers nu verwacht, wat het aandeel dan waard is, en bij welk cijfer ik binnen een jaar ga twijfelen.
+- Welke drie pijlers dragen die these? Begin bij de drie aannames die ik in 3.0 vastlegde. Geef per pijler mijn waarde, het effect per aandeel bij de slechtste waarde die ik daar opschreef, het sterkste bewijs ervoor en ertegen, en het cijfer waarbij ik ga twijfelen.
 - Wat verdien ik per jaar als de P/E vijf jaar gelijk blijft? Neem de P/E op mijn winst per aandeel van het lopende jaar, en reken met de winst per aandeel van jaar 5 en het deel van de winst dat nu als dividend wordt betaald. Leg de uitkomst naast mijn rendementseis, de discount rate op financials, en zeg hoe ver de P/E mag dalen voordat ik die niet meer haal. Maakt het bedrijf nog geen gewone winst, zeg dan welke P/E het in jaar 5 nodig heeft en leg die naast volwassen concurrenten.
 
 Stap 2, wat de markt gelooft. Beantwoord het volgende:
@@ -630,11 +631,11 @@ Stap 2, wat de markt gelooft. Beantwoord het volgende:
 - Wie verkoopt er, en moet die verkopen?
 - Over welk cijfer zijn optimisten en pessimisten het oneens? Geef van elk de sterkste versie in drie zinnen, met de cijfers die ze gebruiken.
 - Welke gebeurtenissen laten in de komende achttien maanden zien wie er gelijk heeft? Geef de datum, het cijfer met mijn verwachting naast die van de markt, en bij welke uitkomst mijn these sterker of zwakker wordt.
-- Haal ik mijn rendementseis alleen met een hogere P/E, waarom zou die dan komen? Kunnen we dat niet uitleggen, stel dan voor om te stoppen.
+- Haal ik mijn rendementseis alleen met een hogere P/E, waarom zou die dan komen? Kunnen we dat niet uitleggen, noem dat dan als sterke reden tegen het aandeel en leg het naast de redenen ervoor.
 
 Stap 3, mijn onderzoeksvragen. Stel zes vragen voor die een pijler toetsen, en begin met de waardevragen uit 2.9 die nog open zijn. Een goede vraag heeft nog niemand beantwoord, is te beantwoorden uit openbare bronnen en kan mijn keuze veranderen. Zet de vraag met het grootste effect per aandeel bovenaan en werk er hoogstens drie uit:
 - de vraag met de maatstaf en de periode;
-- wat ik verwacht, en bij welk cijfer ik gelijk of ongelijk heb;
+- wat ik verwacht, welk cijfer dat steunt en bij welk cijfer ik ga twijfelen;
 - het document of de bron waar het antwoord kan staan, en de fase;
 - wat elke uitkomst met de modelwaarde doet.
 Zet daarna fase 3.4 tot en met 3.7 op volgorde, met de fase die de belangrijkste aanname test vooraan. Wacht op mijn keuze.
@@ -644,7 +645,7 @@ Stap 4, het hoofdstuk Investment case. Gebruik mijn antwoorden uit stap 1 als mi
 Begin elk antwoord met ## 3.3 Investment case, stap [nummer]
 ```
 
-De markt hoeft van mij niet altijd ongelijk te hebben. Groeit de winst per aandeel hard genoeg, dan haal ik mijn rendement ook als de P/E gelijk blijft, en dan ga ik gewoon door. Ik kijk daarvoor vijf jaar vooruit, want de tien jaar met een lagere P/E reken ik bij 3.9 door. Reken ik op een hogere P/E, dan wil ik kunnen uitleggen waarom die komt. Lukt dat niet, dan stop ik hier, want de fasen hierna kosten de meeste uren.
+De markt hoeft van mij niet altijd ongelijk te hebben. Groeit de winst per aandeel hard genoeg, dan haal ik mijn rendement ook als de P/E gelijk blijft, en dat is een sterke reden om door te gaan. Ik kijk daarvoor vijf jaar vooruit, want de tien jaar met een lagere P/E reken ik bij 3.9 door. Reken ik op een hogere P/E, dan wil ik kunnen uitleggen waarom die komt. Lukt dat niet, dan is dat een sterke reden om te stoppen, want de fasen hierna kosten de meeste uren. Ik kies met alle redenen samen.
 
 ### 3.4 Business model
 
@@ -895,7 +896,7 @@ Stap 1, het besluit. Zet op main onder Vastgezet de koers en de datum van vandaa
 - Hoeveel kan ik verliezen in het tegenvallende scenario, en is het rendement in het midden dat waard?
 - Hoe staat dit aandeel naast de beste drie andere namen in mijn universum?
 - Wat moet er waar zijn om te kopen? Geef maximaal vijf voorwaarden die ik kan controleren.
-- Welk cijfer volg ik, bij welke drempel klopt mijn idee niet meer, wat doe ik dan en wanneer komt het volgende bericht?
+- Welk cijfer volg ik, bij welke waarde ga ik twijfelen, wat zoek ik dan opnieuw uit en wanneer komt het volgende bericht?
 - Welke gebeurtenissen uit 3.3 zijn geweest, wat lieten ze zien, en welke komt nu?
 - Wat pleit voor kopen, voor de watchlist en voor stoppen?
 Werk mijn these uit 3.3 bij, in vijf zinnen die ik over een jaar kan controleren. Vul daarna het tabblad besluit en de regel voor mijn universum in als voorstel. De keuze maak ik zelf.
@@ -971,4 +972,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 26 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

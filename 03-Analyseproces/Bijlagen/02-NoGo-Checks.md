@@ -22,7 +22,7 @@ Ik schrijf de omzet uit in een beperkt aantal parameters, bijvoorbeeld vestiging
 
 Drie tot vijf keer omzet in tien jaar is een bruikbare groeivraag, geen universele ondergrens. Het komt overeen met ongeveer 11,6 tot 17,5 procent samengestelde jaarlijkse groei. Een aandeel kan ook op een andere manier aantrekkelijk zijn; ik moet dan uitleggen waarom dat bij mijn methode past.
 
-Voor deze check telt alleen autonome groei: groei zonder overnames. Ik splits de groei daarom altijd in autonoom en gekocht. Groeit het bedrijf autonoom niet dubbelcijferig, dan stop ik hier, ook als overnames de totale omzet hard laten stijgen (besluit, 13 november 2026).
+Voor deze check telt alleen autonome groei: groei zonder overnames. Ik splits de groei daarom altijd in autonoom en gekocht. Meestal zoek ik ongeveer 10 procent autonome groei per jaar of meer. Is het minder, dan is dat een zwaar minpunt, ook als overnames de totale omzet hard laten stijgen. Ik weeg het af tegen de prijs, de kwaliteit en de andere redenen (besluit, 26 december 2026).
 
 ### 3. Begrijp ik hoe het bedrijf geld verdient?
 
@@ -40,7 +40,7 @@ Een gelijkblijvende marge betekent niet dat groei niets oplevert. Meer omzet kan
 
 Bij winstgevende bedrijven kan ik de koers-winstverhouding en verwachte winstgroei naast elkaar leggen. PEG is de koers-winstverhouding gedeeld door de verwachte winstgroei als getal, dus 15 bij 15 procent groei. Het groeipercentage, de gekozen periode en de kwaliteit van de winst zijn daarbij bepalend. Rente-inkomsten op een grote kaspositie of een eenmalige belastingpost kunnen een aandeel goedkoop laten lijken, dus ik reken de koers-winstverhouding ook zonder die posten en vergelijk op dezelfde basis met sectorgenoten.
 
-Een PEG onder 1,0 vind ik aantrekkelijk, en tussen 1,0 en 1,5 kan een bedrijf ook interessant zijn. Boven 1,5 kijk ik alleen verder als de [prijs-kwaliteitmatrix](../../02-Manifesto/01-Beleggingsfilosofie.md#de-prijs-kwaliteitmatrix) laat zien dat de kwaliteit die prijs waard is; dat is regel 1 van mijn [GARP-regels](../../02-Manifesto/01-Beleggingsfilosofie.md#17-garp-in-de-praktijk). Bij negatieve, zeer lage of sterk cyclische winst kan PEG weinig bruikbaar zijn.
+Een PEG onder 1,0 vind ik aantrekkelijk, en tussen 1,0 en 1,5 kan een bedrijf ook interessant zijn. Boven 1,5 vind ik een aandeel meestal te duur, tenzij de [prijs-kwaliteitmatrix](../../02-Manifesto/01-Beleggingsfilosofie.md#de-prijs-kwaliteitmatrix) laat zien dat de kwaliteit die prijs waard is. Dat is richtlijn 1 van mijn [GARP-richtlijnen](../../02-Manifesto/01-Beleggingsfilosofie.md#17-garp-in-de-praktijk). Bij negatieve, zeer lage of sterk cyclische winst kan PEG weinig bruikbaar zijn.
 
 ### 6. Kan het bedrijf een tegenvaller financieren?
 
@@ -116,4 +116,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 24 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 26 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

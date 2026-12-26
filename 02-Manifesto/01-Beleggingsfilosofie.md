@@ -137,17 +137,17 @@ Elk aandeel dat ik analyseer, deel ik eerst in bij een categorie. Die keuze bepa
 ## 1.7 GARP in de praktijk
 GARP staat voor growth at a reasonable price, oftewel groei tegen een redelijke prijs. Het is geen compromis tussen groei en waarde. Het is de erkenning dat groei tegen elke prijs speculatie is en dat waarde zonder groei een langzame dood is.
 
-Mijn vijf regels:
+Dit zijn mijn vijf richtlijnen. Kopen is een ja of een nee, en daarvoor weeg ik alle redenen samen. Een aandeel hoeft dus niet op elk punt goed te scoren.
 
-Regel 1. Een PEG-ratio onder 1,0 vind ik aantrekkelijk, maar die grens houd ik niet streng aan: tussen 1,0 en 1,5 kan een bedrijf ook interessant zijn. Boven 1,5 koop ik normaal niet. Alleen als de [prijs-kwaliteitmatrix](#de-prijs-kwaliteitmatrix) laat zien dat de kwaliteit die prijs waard is, kijk ik verder.
+Richtlijn 1. Een PEG-ratio onder 1,0 vind ik aantrekkelijk, en tussen 1,0 en 1,5 kan een bedrijf ook interessant zijn. Boven 1,5 vind ik een aandeel meestal te duur, maar de [prijs-kwaliteitmatrix](#de-prijs-kwaliteitmatrix) kan laten zien dat de kwaliteit die prijs waard is.
 
-Regel 2. De groei moet structureel zijn en niet eenmalig. Een inhaaleffect na corona, een subsidie of een overname is geen groei maar een boekhoudkundig verschijnsel.
+Richtlijn 2. Ik zoek structurele groei die niet eenmalig is. Een inhaaleffect na corona, een subsidie of een overname is geen groei maar een boekhoudkundig verschijnsel.
 
-Regel 3. Het bedrijf moet operationele hefboom laten zien. De EBIT-marge moet stijgen als de omzet groeit. Stijgen de kosten even hard mee, dan is er geen schaalvoordeel en verdien ik als aandeelhouder niets aan de groei.
+Richtlijn 3. Ik zie graag operationele hefboom, dus een EBIT-marge die stijgt als de omzet groeit. Stijgen de kosten even hard mee, dan heeft het bedrijf nog geen schaalvoordeel. Dat is een minpunt, maar bij een gelijke marge kan de winst nog steeds met de omzet meegroeien.
 
-Regel 4. Ik moet het bedrijf beter kunnen begrijpen dan de analisten die het volgen. Lukt dat niet, dan heb ik geen voorsprong, en zonder voorsprong koop ik niet.
+Richtlijn 4. Het liefst begrijp ik een bedrijf beter dan de analisten die het volgen, want dan heb ik een voorsprong. Heb ik die niet, dan moeten de andere redenen om te kopen sterker zijn.
 
-Regel 5. Ik koop met een ruime korting op mijn berekende waarde, want daarmee vang ik mijn eigen fouten op. Als richtlijn ligt de koers minimaal 30 procent onder die waarde en soms wil ik zelfs 50 procent. Hoeveel genoeg is hangt af van de grafiek, van hoe zeker mijn aannames zijn, van hoe diep mijn onderzoek is en van de kwaliteit en het risico van het bedrijf. Het is een ja of een nee waarbij ik dat allemaal afweeg, zonder puntentabel. In [hoofdstuk 8](08-Timing.md#83-een-koopzone-bepalen) werk ik het uit.
+Richtlijn 5. Ik koop met een ruime korting op mijn berekende waarde, want daarmee vang ik mijn eigen fouten op. Als richtlijn ligt de koers minimaal 30 procent onder die waarde en soms wil ik zelfs 50 procent. Hoeveel genoeg is hangt af van de grafiek, van hoe zeker mijn aannames zijn, van hoe diep mijn onderzoek is en van de kwaliteit en het risico van het bedrijf. Het is een ja of een nee waarbij ik dat allemaal afweeg, zonder puntentabel. In [hoofdstuk 8](08-Timing.md#83-een-koopzone-bepalen) werk ik het uit.
 
 ## 1.8 De NLP-technieken die ik echt gebruik
 
@@ -231,4 +231,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 26 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

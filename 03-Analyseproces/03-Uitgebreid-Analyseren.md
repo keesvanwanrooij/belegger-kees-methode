@@ -73,11 +73,11 @@ Aan het eind reken ik elk koersdoel terug naar vandaag en neem ik het gemiddelde
 
 ### 3.3 Investment case
 
-Eerst schrijf ik mijn these op: waarom ik het aandeel zou kopen, waar ik het meest aan twijfel en bij welk cijfer ik afhaak. De these is vijf zinnen lang en rust op drie pijlers. Elke pijler is een aanname in mijn model, met het bewijs ervoor en ertegen. Daarna reken ik uit wat ik per jaar verdien als de P/E vijf jaar gelijk blijft.
+Eerst schrijf ik mijn these op: waarom ik het aandeel zou kopen, waar ik het meest aan twijfel en welk cijfer mij van gedachten kan laten veranderen. De these is vijf zinnen lang en rust op drie pijlers. Elke pijler is een aanname in mijn model, met het bewijs ervoor en ertegen. Daarna reken ik uit wat ik per jaar verdien als de P/E vijf jaar gelijk blijft.
 
 Dan pas kijk ik wat de markt gelooft. Ik leg drie verwachtingen naast elkaar: wat de koers inprijst, wat analisten verwachten en wat ik verwacht. Die reken ik om naar klanten, vestigingen of producten, want aan een percentage zie ik niet of het kan. Ook kijk ik wie er verkoopt. Een aandeel kan goedkoop zijn omdat iemand van zijn aandelen af moet.
 
-Haal ik mijn rendementseis met een gelijke P/E, dan ga ik door, ook als de markt niets verkeerd ziet. Heb ik een hogere P/E nodig en kan ik niet uitleggen waarom die komt, dan stop ik.
+Haal ik mijn rendementseis met een gelijke P/E, dan is dat een sterke reden om door te gaan, ook als de markt niets verkeerd ziet. Heb ik een hogere P/E nodig en kan ik niet uitleggen waarom die komt, dan is dat een sterke reden om te stoppen. Ik kies daarna met alle redenen samen.
 
 Als laatste kies ik maximaal drie onderzoeksvragen die een pijler toetsen. Een goede vraag heeft nog niemand beantwoord, is te beantwoorden uit openbare bronnen en kan mijn keuze veranderen. Van dit hoofdstuk schrijf ik nu de eerste versie. Bij 3.11 maak ik het af.
 
@@ -165,4 +165,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 25 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 26 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
