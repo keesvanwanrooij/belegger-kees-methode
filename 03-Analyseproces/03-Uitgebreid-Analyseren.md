@@ -14,7 +14,7 @@ Een dossier en een rapport waarmee ik mijn verwachting kan uitleggen en verdedig
 - Een kopie van het sjabloon [Onderzoeksrapport.docx](../05-Resources/Templates/Onderzoeksrapport.docx) in de map van het bedrijf, met de ticker als naam: bijvoorbeeld `ADBE rapport.docx`.
 - Een lege agenda voor de komende weken. Ik verdeel het werk over sessies met elk een eigen incheck.
 
-Is het werkboek van voor 24 december 2026, dan mist het de tabbladen aannames en leeswijzer en een aantal rijen in financials. Hoe ik die toevoeg staat bij de [templates](../05-Resources/Templates/README.md#het-werkboek-voor-de-aandelenanalyse).
+Is het werkboek van voor 26 december 2026, dan mist het de tabbladen investment case en business model. Is het van voor 24 december, dan mist het ook aannames, leeswijzer en een aantal rijen in financials. Hoe ik die toevoeg staat bij de [templates](../05-Resources/Templates/README.md#het-werkboek-voor-de-aandelenanalyse).
 
 ## De fasen
 
@@ -25,8 +25,8 @@ Een fase, haar [prompt](../05-Resources/AI-Prompts/prompts-library.md#stap-3-uit
 | 3.0 Dossier | Heb ik alles, en waar staat het? | leeswijzer, analisten, management, main, aannames, vragen | Bijlage F, de bronnen |
 | 3.1 Historische cijfers | Hoe kwam het bedrijf hier, en wanneer sloeg de groei of de marge om? | financials, notes | 4 |
 | 3.2 Analisten en consensus | Hoe werkt het model van elke analist, en wat mist er in dat van mij? | analisten | 7 en bijlage B |
-| 3.3 Investment case | Wat denk ik, wat gelooft de markt, en welke drie vragen zoek ik uit? | vragen | 1 |
-| 3.4 Business model | Wat kost groei en wat levert die op? | financials | 2 |
+| 3.3 Investment case | Wat denk ik, wat gelooft de markt, en welke drie vragen zoek ik uit? | investment case, vragen | 1 |
+| 3.4 Business model | Wat kost groei en wat levert die op? | business model, financials | 2 |
 | 3.5 Markt en concurrentie | Kan het bedrijf zijn plek houden? | concurrenten | 3 |
 | 3.6 Financiële analyse | Kan ik de cijfers vertrouwen en kan het bedrijf slechte jaren betalen? | leeswijzer, rode vlaggen, financials | 5 en bijlage C |
 | 3.7 Management en governance | Vertrouw ik dit bestuur mijn geld toe? | management, rode vlaggen | 6 |
@@ -42,7 +42,7 @@ Tussen 3.4, 3.5, 3.6 en 3.7 ligt geen vaste volgorde. Ik begin met de fase die m
 ## Zo gaat elke fase
 
 1. **De vragen.** Ik begin met de open vragen en de voorstellen die op deze fase wachten, de grootste eerst.
-2. **Het onderzoek.** Ik lees de onderdelen die bij de fase horen en vink ze af op de leeswijzer. De punten van die fase op het tabblad rode vlaggen krijgen een uitkomst. Een vraag over de eigen stukken zoek ik meteen op.
+2. **Het onderzoek.** Ik lees de onderdelen die bij de fase horen en vink ze af op de leeswijzer. Elke tabel met cijfers maak ik op het tabblad van de fase, zodat ze meerekent als mijn forecast verandert. De punten van die fase op het tabblad rode vlaggen krijgen een uitkomst. Een vraag over de eigen stukken zoek ik meteen op.
 3. **De forecast.** Aan het eind van de fase kies ik per voorstel of ik een aanname aanpas, zo laat of laat wachten op de fase waar het bewijs komt. Elke keuze staat met het effect per aandeel op het tabblad aannames.
 4. **Het hoofdstuk.** Ik schrijf het hoofdstuk van twee tot vier pagina's nu alles nog vers is. De agent vraagt mij eerst wat ik ervan vind, want het oordeel komt van mij.
 5. **De uitkomst van elke vraag.** Een vraag is dan beantwoord of vervallen, krijgt een nieuwe fase of datum, of wordt een aanname die ik test en volg. Kan ik iets in het hoofdstuk niet in gewone taal uitleggen, dan komt er een vraag bij.

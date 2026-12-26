@@ -40,11 +40,13 @@ De tabbladen voor de uitgebreide analyse staan er al in en blijven tot die tijd 
 | --- | --- | --- |
 | leeswijzer | Elk onderdeel van het jaarverslag en het prospectus, met de pagina, de fase waarin ik het lees en wat ik vond. Ook elke toelichting bij de jaarrekening heeft hier een eigen regel. | 3.0, en daarna elke fase |
 | analisten | De lijst van alle analisten met hun score, het gewogen koersdoel, de consensus en een blok per analist. | 3.0, 3.2 |
+| investment case | Mijn these in vijf zinnen, de drie pijlers, de verwachting van de koers, de analisten en mijzelf, het rendement bij een gelijke P/E, de gebeurtenissen en mijn onderzoeksvragen. | 3.3, en af bij 3.11 |
+| business model | Waar de groei vandaan kwam, de klanten per jaar en per groep, de grootste producten, wat een nieuwe klant of vestiging kost en oplevert, en waar de groei ophoudt. | 3.4 |
 | concurrenten | De cijfers van drie tot vijf concurrenten naast die van het bedrijf, en het bewijs dat ik buiten het bedrijf vond. | 3.5 |
 | management | Eigenaren en hun transacties, guidance en uitkomst, beloftes, waar het geld heen ging en de taal in acht calls. | 3.0, 3.7 |
 | rode vlaggen | De controlelijst van 28 punten en de tien belangrijkste risico's uit het jaarverslag. | 3.1 tot en met 3.9 |
 | scenario's | Tegenvallend, midden en gunstig, met het rendement per jaar, de Gordon-controle, de gevoeligheid en de controles. Het midden komt uit de forecast in financials. | 3.9, 3.10 |
-| besluit | Mijn these in vijf zinnen, de koopzone, de voorwaarden om te kopen, het cijfer dat ik volg en mijn verkoopregel. | 3.11 |
+| besluit | De koopzone, de voorwaarden om te kopen, het cijfer dat ik volg en mijn verkoopregel. | 3.11 |
 
 ## Mijn open vragen
 
@@ -147,6 +149,7 @@ In de uitgebreide analyse bouw je voort op de snelle analyse. Zeg per antwoord w
 
 Werk na elk antwoord mijn bestanden bij, zonder dat ik erom vraag:
 - Zet het antwoord onder dezelfde kop in analyse.md in de map van het bedrijf, boven de bronnenlijst. Alles over het bedrijf staat in dat ene bestand: de snelle analyse, de uitgebreide analyse, de bronnenlijst en onderaan Correcties van Kees. Vul de bronnenlijst aan met wat je las. Verbeter een eerder antwoord dat door deze stap niet meer klopt, en zet erbij wat er veranderde.
+- Reken in het werkboek. Elke tabel met cijfers komt op het tabblad van deze fase en rekent met formules mee met mijn forecast. In analyse.md en het rapport staan de uitkomst en de uitleg. Moet je mijn model tijdelijk veranderen, doe dat dan in een kopie en zet de uitkomst met een rekendatum op het tabblad. Is er geen plek voor een tabel, meld dat dan meteen.
 - Werk in het werkboek het tabblad van deze fase bij. Zet daarnaast op vragen elke nieuwe vraag en elke uitkomst, op aannames mijn keuzes over de forecast, en op notes de gekozen bronnen en mijn andere keuzes. In de uitgebreide analyse komt op leeswijzer wat je las en vond, en op rode vlaggen een uitkomst bij elk punt van deze fase.
 - Het werkboek telt met vaste woorden, dus neem die precies over. Vragen, Effect: groot (meer dan 5 procent van de modelwaarde), midden (1 tot 5) of klein. Vragen, Status: open, gevraagd, beantwoord, aanname of vervallen. Aannames, Besluit: aangepast, zo laten of wacht op 3.5, met het nummer van de fase. Leeswijzer, Gelezen: ja, nee of n.v.t. Rode vlaggen, Uitkomst: in orde, verdacht, ernstig of onbekend.
 - Begint er een nieuw gesprek, lees dan eerst analyse.md, het werkboek en het rapport van het bedrijf. Weet je niet welk bedrijf het is, vraag het dan.
@@ -176,8 +179,8 @@ Maak na prompt 2.9 en mijn keuze altijd het beleggingsrapport volgens prompt 2.1
 | [3.0 Dossier](#30-dossier) | [Stap 3](../../03-Analyseproces/03-Uitgebreid-Analyseren.md) | De map Documents, leeswijzer, analisten, management, main, aannames en vragen |
 | [3.1 Historische cijfers](#31-historische-cijfers) | Stap 3 | financials, en het hoofdstuk Historische cijfers |
 | [3.2 Analisten en consensus](#32-analisten-en-consensus) | Stap 3 | analisten, en het hoofdstuk Analisten en consensus |
-| [3.3 Investment case](#33-investment-case) | Stap 3 | vragen, en het hoofdstuk Investment case |
-| [3.4 Business model](#34-business-model) | Stap 3 | financials, en het hoofdstuk Business model |
+| [3.3 Investment case](#33-investment-case) | Stap 3 | investment case en vragen, en het hoofdstuk Investment case |
+| [3.4 Business model](#34-business-model) | Stap 3 | business model en financials, en het hoofdstuk Business model |
 | [3.5 Markt en concurrentie](#35-markt-en-concurrentie) | Stap 3 | concurrenten, en het hoofdstuk Markt en concurrentie |
 | [3.6 Financiële analyse](#36-financiële-analyse) | Stap 3 | leeswijzer, rode vlaggen en financials, en het hoofdstuk Financiële analyse |
 | [3.7 Management en governance](#37-management-en-governance) | Stap 3 | management en rode vlaggen, en het hoofdstuk Management en governance |
@@ -899,7 +902,7 @@ Stap 1, het besluit. Zet op main onder Vastgezet de koers en de datum van vandaa
 - Welk cijfer volg ik, bij welke waarde ga ik twijfelen, wat zoek ik dan opnieuw uit en wanneer komt het volgende bericht?
 - Welke gebeurtenissen uit 3.3 zijn geweest, wat lieten ze zien, en welke komt nu?
 - Wat pleit voor kopen, voor de watchlist en voor stoppen?
-Werk mijn these uit 3.3 bij, in vijf zinnen die ik over een jaar kan controleren. Vul daarna het tabblad besluit en de regel voor mijn universum in als voorstel. De keuze maak ik zelf.
+Werk mijn these op het tabblad investment case bij, in vijf zinnen die ik over een jaar kan controleren. Vul daarna het tabblad besluit en de regel voor mijn universum in als voorstel. De keuze maak ik zelf.
 
 Stap 2, het moment. Lees mijn nieuwe weekgrafiek en daggrafiek volgens prompt 2.6 en leg de zone voor een hogere bodem naast de koopzone. Zeg daarna of de korting met dit beeld genoeg lijkt, met wat ervoor en wat ertegen pleit.
 
