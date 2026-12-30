@@ -41,7 +41,7 @@ De tabbladen voor de uitgebreide analyse staan er al in en blijven tot die tijd 
 | leeswijzer | Elk onderdeel van het jaarverslag en het prospectus, met de pagina, de fase waarin ik het lees en wat ik vond. Ook elke toelichting bij de jaarrekening heeft hier een eigen regel. | 3.0, en daarna elke fase |
 | analisten | De lijst van alle analisten met hun score, het gewogen koersdoel, de consensus en een blok per analist. | 3.0, 3.2 |
 | investment case | Mijn these in vijf zinnen, de drie pijlers, de verwachting van de koers, de analisten en mijzelf, het rendement bij een gelijke P/E, de gebeurtenissen en mijn onderzoeksvragen. | 3.3, en af bij 3.11 |
-| business model | Waar de groei vandaan kwam, de klanten per jaar en per groep, de grootste producten, wat een nieuwe klant of vestiging kost en oplevert, waar elke extra 100 omzet heen gaat, wat het extra kapitaal opleverde en waar de groei ophoudt. | 3.4 |
+| business model | Waar de groei vandaan kwam, de klanten per jaar en per groep, de grootste producten, wat een nieuwe klant of vestiging kost en oplevert, waar elke extra 100 omzet heen gaat, wat het extra kapitaal opleverde en waar de groei ophoudt. Ook de toets of mijn forecast past bij het aantal vestigingen en klanten, en de proeven als het anders loopt. | 3.4 |
 | concurrenten | De cijfers van drie tot vijf concurrenten naast die van het bedrijf, en het bewijs dat ik buiten het bedrijf vond. | 3.5 |
 | management | Eigenaren en hun transacties, guidance en uitkomst, beloftes, waar het geld heen ging en de taal in acht calls. | 3.0, 3.7 |
 | rode vlaggen | De controlelijst van 28 punten en de tien belangrijkste risico's uit het jaarverslag. | 3.1 tot en met 3.9 |
@@ -975,4 +975,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 26 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 30 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.

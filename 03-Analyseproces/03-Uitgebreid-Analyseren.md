@@ -85,6 +85,8 @@ Als laatste kies ik maximaal drie onderzoeksvragen die een pijler toetsen. Een g
 
 Ik leg het laatste jaarverslag naast dat van een, drie en vijf jaar geleden, want dan zie ik wat het bedrijf anders is gaan vertellen. Ook probeer ik het product zelf uit als dat kan. Daarna reken ik uit wat één nieuwe klant of vestiging kost en oplevert, en welke groep klanten het meest betaalt. Het rendement op het geïnvesteerde kapitaal hoort hier ook bij, want groei die meer kost dan ze oplevert maakt een aandeel niet meer waard.
 
+Reken ik de omzet per product, dan toets ik die forecast ook aan de vestigingen. Hoeveel vestigingen horen erbij, hoeveel verkoopt elke vestiging en hoeveel moet er dan van online komen? De omzet verandert daar niet door, maar zo zie ik wel in welk jaar de vestigingen vol raken.
+
 ### 3.5 Markt en concurrentie
 
 Het eigen jaarverslag zegt over de markt maar een of twee pagina's. Daarom begin ik bij de hele bedrijfstak: wie verdient er in de keten, en komt er meer aanbod bij dan de vraag aankan? Daarna lees ik de verslagen en calls van de concurrenten en zet ik hun cijfers over vijf jaar naast die van mijn bedrijf. Bij klanten en leveranciers kijk ik of het verhaal klopt. Ik wil drie feiten die niet van het bedrijf zelf komen.
@@ -165,4 +167,4 @@ De content op Belegger Kees is uitsluitend bedoeld voor educatieve doeleinden en
 
 ---
 
-Bijgewerkt: 26 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
+Bijgewerkt: 30 december 2026. Auteur: Kees van Wanrooij, Belegger Kees. Status: Openbare werkversie; ik verbeter deze methode door haar te gebruiken en helder uit te leggen.
