@@ -41,7 +41,7 @@ De tabbladen voor de uitgebreide analyse staan er al in en blijven tot die tijd 
 | leeswijzer | Elk onderdeel van het jaarverslag en het prospectus, met de pagina, de fase waarin ik het lees en wat ik vond. Ook elke toelichting bij de jaarrekening heeft hier een eigen regel. | 3.0, en daarna elke fase |
 | analisten | De lijst van alle analisten met hun score, het gewogen koersdoel, de consensus en een blok per analist. | 3.0, 3.2 |
 | investment case | Mijn these in vijf zinnen, de drie pijlers, de verwachting van de koers, de analisten en mijzelf, het rendement bij een gelijke P/E, de gebeurtenissen en mijn onderzoeksvragen. | 3.3, en af bij 3.11 |
-| business model | Waar de groei vandaan kwam, de klanten per jaar en per groep, de grootste producten, wat een nieuwe klant of vestiging kost en oplevert, en waar de groei ophoudt. | 3.4 |
+| business model | Waar de groei vandaan kwam, de klanten per jaar en per groep, de grootste producten, wat een nieuwe klant of vestiging kost en oplevert, waar elke extra 100 omzet heen gaat, wat het extra kapitaal opleverde en waar de groei ophoudt. | 3.4 |
 | concurrenten | De cijfers van drie tot vijf concurrenten naast die van het bedrijf, en het bewijs dat ik buiten het bedrijf vond. | 3.5 |
 | management | Eigenaren en hun transacties, guidance en uitkomst, beloftes, waar het geld heen ging en de taal in acht calls. | 3.0, 3.7 |
 | rode vlaggen | De controlelijst van 28 punten en de tien belangrijkste risico's uit het jaarverslag. | 3.1 tot en met 3.9 |
@@ -666,10 +666,10 @@ Stap 2, klant en product.
 - Maak per jaar een tabel: klanten aan het begin, nieuw, gestopt en aan het eind, aankopen en omzet per klant, en de kosten van een nieuwe klant. Geeft het bedrijf er een paar, reken de rest dan uit en laat zien hoe.
 - Welke groep klanten betaalt het meest, en groeit die groep? Wat gebeurt er met mijn plafond als ik met die groepen reken in plaats van met één gemiddelde klant?
 
-Stap 3, wat kost groei? Kies de kleinste eenheid waarmee het bedrijf groeit, zoals een klant, een vestiging, een machine of een contract.
+Stap 3, wat kost groei? Kies de kleinste eenheid waarmee het bedrijf groeit, zoals een klant, een vestiging, een machine of een contract. Groeit het op twee manieren, zoals met winkels en online, reken ze dan allebei uit.
 - Wat kost één nieuwe eenheid, wat brengt ze per jaar op na de directe kosten, hoe lang blijft ze en na hoeveel tijd is ze terugverdiend? Laat de berekening zien. Geeft het bedrijf het niet, reken dan met een lage en een hoge schatting.
 - Wordt een nieuwe eenheid beter of slechter dan die van drie jaar geleden?
-- Waar gaat elke extra 100 aan omzet heen? Vergelijk per kostenpost de stijging van de kosten met de stijging van de omzet over drie jaar.
+- Waar gaat elke extra 100 aan omzet heen? Vergelijk per kostenpost de stijging van de kosten met de stijging van de omzet over drie jaar en over de laatste twaalf maanden, en leg mijn forecast voor volgend jaar ernaast.
 - Wat is het rendement op het geïnvesteerde kapitaal per jaar, en wat leverde het extra kapitaal van de laatste vijf jaar op?
 
 Stap 4, wat betekent dit voor mijn forecast?

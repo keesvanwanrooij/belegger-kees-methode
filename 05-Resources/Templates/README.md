@@ -33,7 +33,7 @@ Ik vul het werkboek in twee keer. In de snelle analyse gebruik ik de eerste groe
 | leeswijzer | Uitgebreide analyse, 3.0 | Elk onderdeel van het jaarverslag en het prospectus met de pagina en de fase, en een regel per toelichting bij de jaarrekening |
 | analisten | 3.0 en 3.2 | De lijst met scores en koersdoelen, de consensus en een blok per analist |
 | investment case | 3.3 en 3.11 | Mijn these, de drie pijlers, drie verwachtingen naast elkaar, het rendement bij een gelijke P/E, de gebeurtenissen en mijn onderzoeksvragen |
-| business model | 3.4 | Waar de groei vandaan kwam, de klanten, de grootste producten en wat een nieuwe klant of vestiging kost en oplevert |
+| business model | 3.4 | Waar de groei vandaan kwam, de klanten, de grootste producten, wat een nieuwe klant of vestiging kost en oplevert, en wat het extra kapitaal opleverde |
 | concurrenten | 3.5 | De cijfers van concurrenten naast die van het bedrijf |
 | management | 3.0 en 3.7 | Eigenaren, beloftes, waar het geld heen ging en de taal in acht calls |
 | rode vlaggen | 3.1 tot en met 3.9 | De controlelijst van 28 punten en de tien belangrijkste risico's |
