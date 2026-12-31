@@ -34,7 +34,7 @@ Ik vul het werkboek in twee keer. In de snelle analyse gebruik ik de eerste groe
 | analisten | 3.0 en 3.2 | De lijst met scores en koersdoelen, de consensus en een blok per analist |
 | investment case | 3.3 en 3.11 | Mijn these, de drie pijlers, drie verwachtingen naast elkaar, het rendement bij een gelijke P/E, de gebeurtenissen en mijn onderzoeksvragen |
 | business model | 3.4 | Waar de groei vandaan kwam, de klanten, de grootste producten, wat een nieuwe klant of vestiging kost en oplevert, wat het extra kapitaal opleverde, en of mijn forecast past bij het aantal vestigingen en klanten |
-| concurrenten | 3.5 | De cijfers van concurrenten naast die van het bedrijf |
+| concurrenten | 3.5 | De cijfers van concurrenten naast die van het bedrijf, de grootte van de markt, het marktaandeel dat mijn forecast nodig heeft, wie er won en verloor, en hoe het afliep met bedrijven die eerder op deze plek stonden |
 | management | 3.0 en 3.7 | Eigenaren, beloftes, waar het geld heen ging en de taal in acht calls |
 | rode vlaggen | 3.1 tot en met 3.9 | De controlelijst van 28 punten en de tien belangrijkste risico's |
 | scenario's | 3.9 | Tegenvallend, midden en gunstig, met de controles |
@@ -43,6 +43,8 @@ Ik vul het werkboek in twee keer. In de snelle analyse gebruik ik de eerste groe
 Heb je nog een werkboek van voor 24 december 2026, voeg dan eerst de nieuwe rijen toe in financials. Dat zijn er veertien tussen de oude rijen, zoals de leasebetalingen en de winst en het dividend per aandeel, en onderaan twee blokken met het rendement, de dagen en de splitsing van de groei. Een rij die je zelf al had toegevoegd sla je over. Kopieer daarna de tabbladen aannames en leeswijzer uit dit sjabloon. De formules op aannames lezen vaste rijen, dus verwijs ze in jouw werkboek naar de rij met hetzelfde label en controleer of de kolom Nu klopt. Neem ook de nieuwe rijen op main en de nieuwe kolommen op vragen, analisten en rode vlaggen over.
 
 Heb je een werkboek van voor 26 december 2026, kopieer dan ook de tabbladen investment case en business model. Hun formules lezen vaste rijen van financials, dus controleer of die in jouw werkboek op dezelfde plek staan. Op investment case zie je bovenaan of de modelwaarde klopt.
+
+Heb je een werkboek van voor 31 december 2026, kopieer dan ook de onderste tabellen van het tabblad concurrenten, vanaf Hoe groot is de markt.
 
 Op investment case staan een paar modelwaarden die ik kreeg door mijn model tijdelijk te veranderen in een kopie. Die bewegen niet mee. Daarom staat er een rekendatum bij, en zegt een cel of ze nog bij mijn forecast horen. De omzetgroei die de koers inprijst zoek ik onderaan met Doelzoeken.
 
